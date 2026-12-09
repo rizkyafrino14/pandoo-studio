@@ -15,11 +15,11 @@ export default function HeroPreview() {
       <div className="group mr-[7%] overflow-hidden rounded-xl bg-white shadow-[0_40px_80px_-40px_rgb(0_0_0/0.9)]">
         <div className="flex items-center justify-between gap-3 border-b border-line px-4 py-2.5 text-ink">
           <p className="truncate text-sm font-semibold">{project.name}</p>
-          <a href={`/demo/${project.id}.html`} target="_blank" rel="noopener" className="flex shrink-0 items-center gap-1.5 text-sm font-semibold text-accent hover:underline">
+          <a href={`/demo/${project.id}`} target="_blank" rel="noopener" className="flex shrink-0 items-center gap-1.5 text-sm font-semibold text-accent hover:underline">
             Buka demo <ArrowUpRight className="size-4" aria-hidden="true" />
           </a>
         </div>
-        <a href={`/demo/${project.id}.html`} target="_blank" rel="noopener" tabIndex={-1} aria-hidden="true" className="rise block">
+        <a href={`/demo/${project.id}`} target="_blank" rel="noopener" tabIndex={-1} aria-hidden="true" className="rise block">
           <DemoFrame key={project.id} id={project.id} title={`Tampilan laptop ${project.name}`} eager />
         </a>
       </div>

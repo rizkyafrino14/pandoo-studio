@@ -179,7 +179,7 @@ export default function OrderWizard() {
                       <span className="mt-1 block text-sm text-muted">{p.type}</span>
                     </span>
                   </Choice>
-                  <a href={`/demo/${p.id}.html`} target="_blank" rel="noopener" className="text-link mt-3">
+                  <a href={`/demo/${p.id}`} target="_blank" rel="noopener" className="text-link mt-3">
                     Lihat demo penuh<span className="sr-only"> {p.name}</span> <ArrowUpRight className="size-4" aria-hidden="true" />
                   </a>
                 </div>

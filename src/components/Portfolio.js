@@ -42,7 +42,7 @@ export default function Portfolio() {
         {visible.map((p) => (
           <li key={p.id} className="rise">
             <article className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition-shadow duration-500 hover:shadow-[0_30px_60px_-30px_rgb(7_11_22/0.35)]">
-              <a href={`/demo/${p.id}.html`} target="_blank" rel="noopener" aria-label={`Buka demo ${p.name}`} className="block border-b border-line">
+              <a href={`/demo/${p.id}`} target="_blank" rel="noopener" aria-label={`Buka demo ${p.name}`} className="block border-b border-line">
                 <DemoFrame id={p.id} title={`Pratinjau desain ${p.name}`} />
               </a>
               <div className="flex flex-1 flex-col p-6">
@@ -53,7 +53,7 @@ export default function Portfolio() {
                   <Link href={`/pesan?desain=${p.id}`} className="btn btn-primary min-h-11 flex-1">
                     Pilih Desain Ini <ArrowRight className="size-4" aria-hidden="true" />
                   </Link>
-                  <a href={`/demo/${p.id}.html`} target="_blank" rel="noopener" className="btn btn-outline min-h-11">
+                  <a href={`/demo/${p.id}`} target="_blank" rel="noopener" className="btn btn-outline min-h-11">
                     Lihat Demo<span className="sr-only"> {p.name}</span>
                   </a>
                 </div>

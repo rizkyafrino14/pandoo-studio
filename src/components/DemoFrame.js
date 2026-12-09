@@ -33,7 +33,7 @@ export default function DemoFrame({ id, title, auto = false, eager = auto, width
     <div ref={boxRef} className={`overflow-hidden bg-mist [contain:inline-size] ${className}`}>
       <div className={auto ? 'demo-auto' : 'demo-hover'} style={{ '--shift': `${size.shift}px` }}>
         <iframe
-          src={`/demo/${id}.html`}
+          src={`/demo/${id}`}
           title={title}
           loading={eager ? 'eager' : 'lazy'}
           tabIndex={-1}
