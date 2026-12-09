@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Logo from './Logo';
-import { defaultWaMessage, navLinks, serviceLinks, site, socialLinks, waLink } from '@/lib/site';
+import { articleLinks, defaultWaMessage, navLinks, serviceLinks, site, socialLinks, waLink } from '@/lib/site';
 
 function LinkColumn({ title, links }) {
   return (
@@ -56,7 +56,10 @@ export default function Footer() {
             </ul>
           </div>
           <LinkColumn title="Navigasi" links={navLinks} />
-          <LinkColumn title="Layanan" links={serviceLinks} />
+          <div className="space-y-10">
+            <LinkColumn title="Layanan" links={serviceLinks} />
+            <LinkColumn title="Artikel" links={articleLinks} />
+          </div>
           <div>
             <p className="font-semibold text-white">Pembayaran</p>
             <ul className="mt-5 space-y-3 leading-relaxed">

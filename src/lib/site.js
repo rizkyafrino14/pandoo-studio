@@ -41,6 +41,10 @@ export const navLinks = [
   { href: '/#faq', label: 'FAQ' },
 ];
 
+export const articleLinks = [
+  { href: '/artikel/kenapa-umkm-perlu-website', label: 'Kenapa UMKM Perlu Website' },
+];
+
 export const serviceLinks = [
   { href: '/jasa-website-umkm', label: 'Jasa Website UMKM' },
   { href: '/jasa-company-profile', label: 'Jasa Company Profile' },

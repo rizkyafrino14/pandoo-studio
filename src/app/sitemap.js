@@ -1,4 +1,4 @@
-import { serviceLinks, site } from '@/lib/site';
+import { articleLinks, serviceLinks, site } from '@/lib/site';
 
 export const dynamic = 'force-static';
 
@@ -12,6 +12,12 @@ export default function sitemap() {
       lastModified,
       changeFrequency: 'monthly',
       priority: 0.8,
+    })),
+    ...articleLinks.map((l) => ({
+      url: `${site.url}${l.href}`,
+      lastModified: new Date('2026-12-09'),
+      changeFrequency: 'yearly',
+      priority: 0.6,
     })),
   ];
 }
