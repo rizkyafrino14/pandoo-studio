@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Demo Desain: Batik Lestari</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/demo/demo.css">
+<script src="/demo/demo.js"></script>
+<style>
+body { font: 400 17px/1.65 Karla, system-ui, sans-serif; color: #2a2118; background: #faf6ef; }
+h1, h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; line-height: 1.05; }
+h1 { font-size: 80px; } h2 { font-size: 46px; }
+.top { display: flex; justify-content: space-between; align-items: center; height: 84px; border-bottom: 1px solid #e4d9c6; }
+.top b { font: 700 26px 'Cormorant Garamond', serif; letter-spacing: .06em; } .top ul { display: flex; gap: 30px; }
+.cart { font-weight: 700; }
+.btn { display: inline-block; background: #7a2e1d; color: #fff; font-weight: 700; padding: 14px 28px; }
+.hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 560px; }
+.hero .teks { display: flex; flex-direction: column; justify-content: center; padding: 56px 56px 56px max(24px, calc((100vw - 1160px) / 2 + 24px)); }
+.hero p { margin: 22px 0 32px; max-width: 420px; }
+.motif { background: #7a2e1d; position: relative; overflow: hidden; }
+.motif::before { content: ""; position: absolute; inset: 0; background:
+  radial-gradient(circle at 50% 50%, transparent 0 14px, #e8c27a 14px 18px, transparent 18px 34px, #e8c27a 34px 38px, transparent 38px),
+  #7a2e1d; background-size: 76px 76px; opacity: .9; }
+.motif::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 50% 50%, transparent 0 40%, #7a2e1d 100%); }
+section { padding: 84px 0; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 36px; }
+.kain { display: block; }
+.kain i { display: block; aspect-ratio: 4 / 5; margin-bottom: 14px; }
+.kain:nth-child(1) i { background: repeating-linear-gradient(45deg, #1f3b5c 0 10px, #29507b 10px 20px); }
+.kain:nth-child(2) i { background: radial-gradient(circle, #e8c27a 0 6px, transparent 7px) 0 0/24px 24px, #5a3a22; }
+.kain:nth-child(3) i { background: repeating-linear-gradient(90deg, #7a2e1d 0 8px, #a34a32 8px 16px, #e8c27a 16px 18px); }
+.kain:nth-child(4) i { background: radial-gradient(circle at 50% 50%, #f3e3c3 0 5px, transparent 6px) 0 0/20px 20px, #355b46; }
+.kain b { display: block; font: 700 22px 'Cormorant Garamond', serif; } .kain span { color: #7a2e1d; font-weight: 700; }
+.kain small { display: block; color: #85766a; }
+.cerita { background: #2a2118; color: #f3e8d6; }
+.cerita .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.cerita p { color: #cdbfa9; }
+.jaminan { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 32px; }
+.jaminan div { border-top: 2px solid #7a2e1d; padding-top: 16px; }
+footer { padding: 28px 0; font-size: 14px; color: #85766a; }
+@media (max-width: 800px) {
+  h1 { font-size: 48px; } .top ul { display: none; }
+  .hero, .cerita .wrap, .grid, .jaminan { grid-template-columns: 1fr 1fr; }
+  .hero, .cerita .wrap, .jaminan { grid-template-columns: 1fr; }
+  .hero .teks { padding: 40px 24px; } .motif { min-height: 240px; }
+}
+</style>
+</head>
+<body>
+<div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/#portofolio">Kembali</a><a class="go" href="/pesan?desain=batik-lestari">Pesan desain ini</a></nav></div>
+
+<div class="wrap top"><b>BATIK LESTARI</b><ul><li><a href="#">Koleksi</a></li><li><a href="#">Cerita</a></li><li><a href="#">Cara pesan</a></li></ul><a class="cart" href="#">Keranjang (0)</a></div>
+
+<div class="hero">
+  <div class="teks">
+    <h1>Batik tulis dari pengrajin Pekalongan.</h1>
+    <p>Setiap kain dikerjakan tangan selama 2–4 minggu. Dikirim ke seluruh Indonesia dengan bungkus aman.</p>
+    <div><a class="btn" href="#">Lihat koleksi</a></div>
+  </div>
+  <div class="motif" aria-hidden="true"></div>
+</div>
+
+<section><div class="wrap">
+  <h2>Koleksi terbaru</h2>
+  <div class="grid">
+    <a class="kain" href="#"><i></i><b>Kain Parang Biru</b><small>Batik tulis · 2,5 m</small><span>Rp 650.000</span></a>
+    <a class="kain" href="#"><i></i><b>Kain Kawung Cokelat</b><small>Batik tulis · 2,5 m</small><span>Rp 720.000</span></a>
+    <a class="kain" href="#"><i></i><b>Sarimbit Lereng</b><small>Batik cap · sepasang</small><span>Rp 380.000</span></a>
+    <a class="kain" href="#"><i></i><b>Selendang Hijau</b><small>Batik cap · 2 m</small><span>Rp 210.000</span></a>
+  </div>
+</div></section>
+
+<section class="cerita"><div class="wrap">
+  <div>
+    <h2>Dibuat pelan, tahan lama</h2>
+    <p style="margin-top:18px">Kami bekerja langsung dengan 14 pengrajin di Pekalongan. Pewarna dipilih agar tidak mudah luntur, dan setiap kain diperiksa sebelum dikirim.</p>
+  </div>
+  <div class="jaminan">
+    <div><b>Cek stok</b><br>Langsung di halaman</div>
+    <div><b>Ongkir otomatis</b><br>Sesuai kota tujuan</div>
+    <div><b>Bayar QRIS</b><br>Atau transfer bank</div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© Batik Lestari · Contoh desain, data fiktif</div></footer>
+</body>
+</html>
