@@ -12,7 +12,9 @@ const icons = { users: Users, wallet: Wallet, help: HelpCircle, file: FileText, 
 // Kartu pratinjau di kolom kanan menu. Isinya mengikuti alur, artikel, dan paket yang memang ada di situs.
 function Preview({ data }) {
   const pkg = data.kind === 'paket' ? packages[data.package] : null;
-  const photo = articleLinks[0]?.image;
+  const latest = articleLinks[0];
+  const photo = latest?.image;
+  const latestDate = latest && new Date(latest.date).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   return (
     <div>
       <div className="relative min-h-56 overflow-hidden rounded-3xl bg-gradient-to-b from-[#eef1ff] to-[#6f8cf0] p-6 max-xl:p-4">
@@ -21,8 +23,8 @@ function Preview({ data }) {
             <img src={photo.src} alt="" width="1600" height="900" loading="lazy" className="absolute inset-0 size-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" aria-hidden="true" />
             <div className="relative flex h-full min-h-48 flex-col justify-end text-white">
-              <p className="text-xs font-medium text-white/75">Artikel · 9 Desember 2026</p>
-              <p className="mt-1.5 text-lg leading-snug font-bold tracking-[-0.02em]">Kenapa UMKM Perlu Website, Bukan Hanya Instagram</p>
+              <p className="text-xs font-medium text-white/75">Artikel · {latestDate}</p>
+              <p className="mt-1.5 text-lg leading-snug font-bold tracking-[-0.02em]">{latest.title}</p>
             </div>
           </>
         )}

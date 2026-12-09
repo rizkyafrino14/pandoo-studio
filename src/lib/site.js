@@ -41,10 +41,20 @@ export const navLinks = [
   { href: '/#faq', label: 'FAQ' },
 ];
 
+// Urutan: terbaru di atas. Kartu pratinjau di menu header memakai artikel pertama.
 export const articleLinks = [
+  {
+    href: '/artikel/biaya-membuat-website-umkm',
+    label: 'Biaya Membuat Website untuk UMKM',
+    title: 'Berapa Biaya Membuat Website untuk UMKM? Ini Rinciannya',
+    desc: 'Komponen biaya, hal yang membuat harga naik atau turun, dan pertanyaan yang perlu diajukan sebelum memesan.',
+    date: '2026-12-10',
+    image: { src: '/images/artikel/biaya-website.webp', alt: 'Daftar rincian biaya website: domain, hosting, SSL, desain, konten, SEO dasar, dan perawatan' },
+  },
   {
     href: '/artikel/kenapa-umkm-perlu-website',
     label: 'Kenapa UMKM Perlu Website',
+    title: 'Kenapa UMKM Perlu Website, Bukan Hanya Instagram',
     desc: 'Instagram bagus untuk promosi, tetapi bukan milik Anda. Ini alasan usaha tetap perlu website sendiri.',
     date: '2026-12-09',
     image: { src: '/images/artikel/sampul-google.webp', alt: 'Seseorang mengetik di laptop dengan halaman pencarian Google terbuka' },
