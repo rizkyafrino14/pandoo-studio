@@ -202,7 +202,7 @@ const basePackages = [
   {
     id: 'company',
     name: 'Company Profile',
-    price: 'Rp 2.450.000',
+    price: 'Rp 2.000.000',
     launch: { price: 'Rp 1.500.000', specs: { pages: 'Hingga 5 halaman' } },
     badge: 'Rekomendasi',
     tagline: 'Wajah resmi perusahaan yang bisa Anda perbarui sendiri.',
@@ -224,8 +224,8 @@ const basePackages = [
   {
     id: 'toko',
     name: 'Toko Online & Custom',
-    price: 'Rp 4.900.000',
-    launch: { price: 'Rp 2.500.000', specs: { pages: 'Katalog dan sistem order dasar; fitur tambahan dihitung terpisah' } },
+    price: 'Rp 3.500.000',
+    launch: { price: 'Rp 1.750.000', specs: { pages: 'Katalog dan sistem order dasar; fitur tambahan dihitung terpisah' } },
     prefix: 'Mulai',
     tagline: 'Katalog, pemesanan, atau sistem yang mengikuti alur bisnis Anda.',
     specs: {
@@ -240,7 +240,7 @@ const basePackages = [
       seo: 'SEO produk, Search Console, pelacakan konversi',
       revision: '3 putaran per tahap',
       warranty: '90 hari + prioritas dukungan',
-      renewal: 'Mulai Rp 1.500.000 per tahun',
+      renewal: 'Mulai Rp 1.200.000 per tahun',
     },
   },
 ];
@@ -280,6 +280,14 @@ export const maintenancePlans = [
 // Paket tambahan di luar tiga paket utama (urutan `packages` dipakai di banyak halaman, jangan disisipi).
 const baseExtraPackages = [
   {
+    id: 'template',
+    name: 'Paket Template',
+    price: 'Rp 850.000',
+    launch: { price: 'Rp 650.000' },
+    tagline: 'Pilih satu dari 8 desain siap pakai, Anda kirim teks dan foto.',
+    items: ['Domain dan hosting gratis 1 tahun', 'Teks dan foto dari Anda, kami pasang', 'Selesai 2–3 hari kerja', 'Perpanjangan Rp 450.000 per tahun'],
+  },
+  {
     id: 'kartu',
     name: 'Kartu Nama Digital',
     price: 'Rp 500.000',
@@ -307,8 +315,8 @@ const baseExtraPackages = [
     id: 'toko-pro',
     name: 'Toko Online Pro',
     prefix: 'Mulai',
-    price: 'Rp 7.500.000',
-    launch: { price: 'Rp 4.500.000' },
+    price: 'Rp 5.000.000',
+    launch: { price: 'Rp 3.000.000' },
     tagline: 'Toko dengan pembayaran otomatis dan ongkos kirim terintegrasi.',
     items: ['Semua isi Toko Online', 'Payment gateway dan cek ongkir', 'Hingga 100 produk awal', 'Pelatihan pengelolaan toko'],
   },
@@ -365,7 +373,7 @@ export const steps = [
 export const faqs = [
   {
     q: 'Berapa biaya perpanjangan di tahun ke-2?',
-    a: 'Perpanjangan domain, hosting, dan SSL adalah Rp 550.000 per tahun untuk Landing Page, Rp 950.000 untuk Company Profile, dan mulai Rp 1.500.000 untuk Toko Online. Tagihan kami informasikan sebelum jatuh tempo.',
+    a: 'Perpanjangan domain, hosting, dan SSL adalah Rp 550.000 per tahun untuk Landing Page, Rp 950.000 untuk Company Profile, dan mulai Rp 1.200.000 untuk Toko Online. Tagihan kami informasikan sebelum jatuh tempo.',
   },
   {
     q: 'Apakah Pandoo membantu membuat konten atau copywriting?',

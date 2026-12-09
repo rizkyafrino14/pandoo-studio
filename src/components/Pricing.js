@@ -77,7 +77,7 @@ export default function Pricing() {
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
           Lebih ringkas, atau lebih lengkap dari tiga paket di atas. Pemesanan lewat WhatsApp.
         </p>
-        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {extraPackages.map((p) => (
             <article data-reveal key={p.id} className="flex flex-col rounded-2xl border border-line bg-white px-6 py-8">
               <h4 className="text-lg font-semibold">{p.name}</h4>
