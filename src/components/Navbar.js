@@ -2,28 +2,31 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { ArrowRight, BookOpen, ChevronDown, FileText, HelpCircle, Menu, Users, Wallet, X } from 'lucide-react';
+import { ArrowRight, BookOpen, ChevronDown, FileText, HelpCircle, Layers, Menu, Send, Users, Wallet, X } from 'lucide-react';
 import Logo from './Logo';
-import { navMenu, site } from '@/lib/site';
+import { packages } from '@/lib/content';
+import { articleLinks, navMenu, site } from '@/lib/site';
 
-const icons = { users: Users, wallet: Wallet, help: HelpCircle, file: FileText, book: BookOpen };
+const icons = { users: Users, wallet: Wallet, help: HelpCircle, file: FileText, book: BookOpen, layers: Layers, send: Send };
 
-// Kartu pratinjau di kolom kanan menu. Isinya mengikuti alur dan artikel yang memang ada di situs.
+// Kartu pratinjau di kolom kanan menu. Isinya mengikuti alur, artikel, dan paket yang memang ada di situs.
 function Preview({ data }) {
+  const pkg = data.kind === 'paket' ? packages[data.package] : null;
+  const photo = articleLinks[0]?.image;
   return (
     <div>
-      <div className="relative min-h-56 overflow-hidden rounded-3xl max-xl:p-4 bg-gradient-to-b from-[#eef1ff] to-[#6f8cf0] p-6">
-        {data.kind === 'artikel' ? (
-          <div className="rounded-2xl bg-white p-5 text-ink shadow-xl shadow-black/10">
-            <p className="text-xs font-medium text-muted">Artikel · 9 Desember 2026</p>
-            <p className="mt-2 text-lg leading-snug font-bold tracking-[-0.02em]">Kenapa UMKM Perlu Website, Bukan Hanya Instagram</p>
-            <div className="mt-4 space-y-2" aria-hidden="true">
-              <div className="h-2 w-full rounded bg-ink/10" />
-              <div className="h-2 w-5/6 rounded bg-ink/10" />
-              <div className="h-2 w-2/3 rounded bg-ink/10" />
+      <div className="relative min-h-56 overflow-hidden rounded-3xl bg-gradient-to-b from-[#eef1ff] to-[#6f8cf0] p-6 max-xl:p-4">
+        {data.kind === 'artikel' && photo && (
+          <>
+            <img src={photo.src} alt="" width="1600" height="900" loading="lazy" className="absolute inset-0 size-full object-cover" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" aria-hidden="true" />
+            <div className="relative flex h-full min-h-48 flex-col justify-end text-white">
+              <p className="text-xs font-medium text-white/75">Artikel · 9 Desember 2026</p>
+              <p className="mt-1.5 text-lg leading-snug font-bold tracking-[-0.02em]">Kenapa UMKM Perlu Website, Bukan Hanya Instagram</p>
             </div>
-          </div>
-        ) : (
+          </>
+        )}
+        {data.kind === 'alur' && (
           <ol className="space-y-3 text-ink">
             {['Pilih contoh desain', 'Kami hubungi untuk membahas arah', 'Website dikerjakan dan online'].map((s, i) => (
               <li key={s} className="flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-sm font-semibold shadow-lg shadow-black/10">
@@ -33,13 +36,48 @@ function Preview({ data }) {
             ))}
           </ol>
         )}
+        {pkg && (
+          <div className="rounded-2xl bg-white p-5 text-ink shadow-xl shadow-black/10">
+            <p className="text-xs font-medium text-muted">Paket {pkg.name}</p>
+            <p className="mt-1 text-3xl font-bold tracking-[-0.04em] whitespace-nowrap max-xl:text-2xl">
+              {pkg.prefix && <span className="mr-1.5 text-sm font-medium tracking-normal text-muted">{pkg.prefix}</span>}
+              {pkg.price}
+            </p>
+            {pkg.normalPrice && (
+              <p className="mt-1 text-xs text-muted">
+                Normal <s>{pkg.normalPrice}</s> · harga perkenalan
+              </p>
+            )}
+            <dl className="mt-4 space-y-2 border-t border-line pt-3 text-xs">
+              {[
+                ['Halaman', pkg.specs.pages],
+                ['Pengerjaan', pkg.specs.duration],
+                ['Domain', 'Gratis 1 tahun'],
+              ].map(([k, v]) => (
+                <div key={k} className="flex justify-between gap-4">
+                  <dt className="text-muted">{k}</dt>
+                  <dd className="text-right font-medium">{v}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        )}
       </div>
-      <p className="mt-5 font-semibold text-white">{data.title}</p>
-      <p className="mt-1 text-sm leading-relaxed text-white/60">{data.text}</p>
+      {data.title && (
+        <>
+          <p className="mt-5 font-semibold text-white">{data.title}</p>
+          <p className="mt-1 text-sm leading-relaxed text-white/60">{data.text}</p>
+        </>
+      )}
+      {pkg && (
+        <>
+          <p className="mt-5 font-semibold text-white">{pkg.tagline}</p>
+          <p className="mt-1 text-sm leading-relaxed text-white/60">Pembayaran bertahap: DP 50%, pelunasan setelah website siap.</p>
+        </>
+      )}
     </div>
   );
 }
-
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [menu, setMenu] = useState(null); // label menu yang terbuka
@@ -136,7 +174,7 @@ export default function Navbar() {
         className={`${current ? 'hidden lg:block' : 'hidden'} absolute inset-x-0 top-full border-b border-white/10 bg-[#0b1120] shadow-2xl shadow-black/50`}
       >
         {current && card && (
-          <div className="container-page grid gap-8 py-9 xl:gap-10 lg:grid-cols-[14rem_minmax(0,1fr)_14rem] xl:grid-cols-[19rem_minmax(0,1fr)_22rem]">
+          <div key={current.label} className="menu-in container-page grid gap-8 py-9 xl:gap-10 lg:grid-cols-[14rem_minmax(0,1fr)_14rem] xl:grid-cols-[19rem_minmax(0,1fr)_22rem]">
             <div>
               <p className="text-xs font-semibold tracking-wider text-white/50 uppercase">{current.label}</p>
               <ul className="mt-4 space-y-2.5">
@@ -162,7 +200,7 @@ export default function Navbar() {
               </ul>
             </div>
 
-            <div>
+            <div key={`${card.label}-links`} className="fade-in">
               <p className="text-xs font-semibold tracking-wider text-white/50 uppercase">{card.heading}</p>
               <ul className="mt-4 space-y-1">
                 {card.links.map((l) => {
@@ -184,7 +222,9 @@ export default function Navbar() {
               </ul>
             </div>
 
-            <Preview data={card.preview} />
+            <div key={`${card.label}-preview`} className="fade-in">
+              <Preview data={card.preview} />
+            </div>
           </div>
         )}
       </div>

@@ -178,6 +178,23 @@ html:has(dialog[open]) {
     transform: translateY(var(--shift));
   }
 }
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+.menu-in {
+  animation: menu-in 180ms ease-out;
+}
+.fade-in {
+  animation: fade-in 220ms ease-out;
+}
 @keyframes fill-x {
   from {
     transform: scaleX(0);
