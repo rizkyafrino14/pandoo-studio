@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Demo Desain: Karya Mandiri Kontraktor</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400;75..125,600;75..125,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/demo/demo.css">
+<script src="/demo/demo.js"></script>
+<style>
+body { font: 400 17px/1.6 Archivo, system-ui, sans-serif; color: #1b1c1e; background: #f1efea; }
+h1, h2 { font-weight: 800; font-stretch: 115%; text-transform: uppercase; line-height: 1; letter-spacing: -.02em; }
+h1 { font-size: 74px; } h2 { font-size: 40px; }
+.top { display: flex; justify-content: space-between; align-items: center; height: 88px; }
+.top b { font-weight: 800; font-stretch: 125%; } .top ul { display: flex; gap: 32px; font-weight: 600; }
+.btn { display: inline-block; background: #d9501e; color: #fff; font-weight: 600; padding: 15px 28px; }
+.hero { padding-top: 40px; }
+.hero .row { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; margin-bottom: 44px; }
+.hero p { max-width: 340px; margin-bottom: 20px; }
+.gambar { display: block; width: 100%; height: 420px; object-fit: cover; object-position: 50% 45%; }
+.angka { background: #1b1c1e; color: #fff; }
+.angka ul { display: grid; grid-template-columns: repeat(4, 1fr); padding-top: 36px; padding-bottom: 40px; border-top: 1px solid #45474b; }
+.angka b { display: block; font-size: 40px; font-weight: 800; color: #f08a5d; } .angka li { font-size: 15px; }
+section { padding: 88px 0; }
+.jasa { margin-top: 40px; border-top: 3px solid #1b1c1e; }
+.jasa li { display: grid; grid-template-columns: 1fr 1.6fr auto; gap: 32px; padding: 28px 0; border-bottom: 1px solid #c9c5bc; }
+.jasa b { font-size: 24px; text-transform: uppercase; }
+.proyek { margin-top: 40px; border-top: 3px solid #1b1c1e; }
+.proyek li { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: 24px; padding: 22px 0; border-bottom: 1px solid #c9c5bc; }
+.proyek b { font-size: 20px; } .proyek span { color: #6c6a64; }
+.minta { background: #d9501e; color: #fff; padding: 72px 0; }
+.minta .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; }
+.minta .btn { background: #1b1c1e; }
+footer { padding: 32px 0; font-size: 14px; color: #6c6a64; }
+@media (max-width: 800px) {
+  h1 { font-size: 40px; } h2 { font-size: 28px; } .top ul { display: none; }
+  .hero .row { display: block; } .hero p { margin-top: 20px; }
+  .gambar { height: 220px; } .angka ul { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .jasa li, .proyek li { grid-template-columns: 1fr; gap: 6px; }
+}
+</style>
+</head>
+<body>
+<div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/#portofolio">Kembali</a><a class="go" href="/pesan?desain=karya-mandiri">Pesan desain ini</a></nav></div>
+
+<div class="wrap top"><b>KARYA MANDIRI</b><ul><li><a href="#">Layanan</a></li><li><a href="#">Proyek</a></li><li><a href="#">Legalitas</a></li></ul><a class="btn" href="#">Minta Penawaran</a></div>
+
+<div class="wrap hero"><div class="row">
+  <h1>Dibangun<br>dengan teliti.</h1>
+  <div><p>Kontraktor rumah tinggal, ruko, dan gudang. Anggaran dirinci di awal, progres dilaporkan setiap minggu.</p><a class="btn" href="#">Lihat Proyek Kami</a></div>
+</div></div>
+
+<img class="gambar" src="/demo/img/karya-mandiri.webp" width="1600" height="900" fetchpriority="high" alt="Tampak depan rumah modern berdinding beton dan kaca">
+
+<div class="angka"><ul class="wrap">
+  <li><b>12 th</b>Pengalaman lapangan</li><li><b>140+</b>Proyek diselesaikan</li><li><b>28</b>Tenaga tetap</li><li><b>6 bln</b>Garansi struktur ringan</li>
+</ul></div>
+
+<section><div class="wrap">
+  <h2>Yang kami kerjakan</h2>
+  <ul class="jasa">
+    <li><b>Bangun baru</b><span>Rumah tinggal, ruko, dan gudang dari gambar kerja sampai serah terima kunci.</span><span>mulai Rp 3,8 jt/m²</span></li>
+    <li><b>Renovasi</b><span>Penambahan lantai, perombakan ruang, dan perbaikan atap bocor.</span><span>survei gratis</span></li>
+    <li><b>Desain &amp; RAB</b><span>Gambar arsitektur dan rencana anggaran yang bisa Anda periksa per item.</span><span>mulai Rp 50 rb/m²</span></li>
+  </ul>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Proyek terbaru</h2>
+  <ul class="proyek">
+    <li><b>Rumah dua lantai, Ungaran</b><span>Bangun baru · 180 m²</span><span>7 bulan</span></li>
+    <li><b>Gudang distribusi, Demak</b><span>Struktur baja · 600 m²</span><span>5 bulan</span></li>
+    <li><b>Ruko tiga unit, Semarang Barat</b><span>Bangun baru · 3 × 84 m²</span><span>8 bulan</span></li>
+  </ul>
+</div></section>
+
+<div class="minta"><div class="wrap"><h2>Punya rencana bangun?</h2><a class="btn" href="#">Minta Penawaran Gratis</a></div></div>
+
+<footer><div class="wrap">© CV Karya Mandiri · Contoh desain, data fiktif · Foto: Aalo Lens / Unsplash</div></footer>
+</body>
+</html>

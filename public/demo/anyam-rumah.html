@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Demo Desain: Toko Online Anyam Rumah</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/demo/demo.css">
+<script src="/demo/demo.js"></script>
+<style>
+body { font: 400 17px/1.6 Karla, system-ui, sans-serif; color: #23301f; background: #fbfaf6; }
+h1, h2 { font-family: 'Libre Caslon Display', Georgia, serif; font-weight: 400; line-height: 1.05; }
+h1 { font-size: 68px; } h2 { font-size: 42px; }
+.info { background: #23301f; color: #f1ecdd; text-align: center; font-size: 14px; padding: 8px 16px; }
+.top { display: flex; justify-content: space-between; align-items: center; height: 84px; }
+.top b { font: 400 28px 'Libre Caslon Display', serif; } .top ul { display: flex; gap: 32px; font-weight: 600; }
+.btn { display: inline-block; background: #23301f; color: #fff; font-weight: 700; padding: 14px 26px; border-radius: 4px; }
+.hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 460px; }
+.hero > div:first-child { background: #e6dfcb; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 64px max(24px, calc((100vw - 1160px) / 2 + 24px)); padding-right: 48px; }
+.hero p { margin: 20px 0 30px; max-width: 420px; }
+.hero img { display: block; width: 100%; height: 100%; min-height: 320px; object-fit: cover; }
+section { padding: 80px 0; }
+.judul { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.produk { display: grid; grid-template-columns: repeat(4, 1fr); gap: 36px 20px; margin-top: 36px; }
+.produk i { display: block; width: 100%; aspect-ratio: 4 / 5; border-radius: 6px; margin-bottom: 14px; background: repeating-linear-gradient(45deg, var(--a) 0 7px, var(--b) 7px 14px), var(--a); box-shadow: inset 0 0 0 1px rgb(35 48 31 / .08); }
+.produk b { display: block; } .produk span { color: #67705f; }
+.produk a { display: block; text-align: center; border: 1px solid #23301f; border-radius: 4px; padding: 9px; margin-top: 12px; font-weight: 700; font-size: 15px; }
+.cara { background: #23301f; color: #f1ecdd; }
+.cara ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 36px; list-style: none; }
+.cara li { border-top: 1px solid #6d7a66; padding-top: 20px; } .cara b { display: block; font-size: 20px; }
+footer { padding: 32px 0; font-size: 14px; color: #67705f; }
+@media (max-width: 800px) {
+  h1 { font-size: 44px; } .top ul { display: none; }
+  .hero, .cara ol { grid-template-columns: 1fr; }
+  .produk { grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+<body>
+<div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/#portofolio">Kembali</a><a class="go" href="/pesan?desain=anyam-rumah">Pesan desain ini</a></nav></div>
+
+<div class="info">Gratis ongkir Pulau Jawa untuk belanja di atas Rp 300.000</div>
+<div class="wrap top"><b>Anyam Rumah</b><ul><li><a href="#">Keranjang &amp; Wadah</a></li><li><a href="#">Meja Makan</a></li><li><a href="#">Dekorasi</a></li></ul><a class="btn" href="#">Keranjang (2)</a></div>
+
+<div class="hero">
+  <div>
+    <h1>Anyaman tangan untuk rumah yang hangat.</h1>
+    <p>Dibuat perajin bambu dan pandan, dikirim langsung dari bengkel kami ke rumah Anda.</p>
+    <a class="btn" href="#">Belanja Koleksi</a>
+  </div>
+  <img src="/demo/img/anyam-rumah.webp" width="933" height="1400" fetchpriority="high" alt="Anyaman rotan dilihat dari dekat">
+</div>
+
+<section><div class="wrap">
+  <div class="judul"><h2>Paling sering dipesan</h2><a href="#"><b>Lihat semua</b></a></div>
+  <ul class="produk">
+    <li><i style="--a:#c9a46a;--b:#b98a4e"></i><b>Keranjang Serbaguna</b><span>Rp 145.000</span><a href="#">Tambah</a></li>
+    <li><i style="--a:#d8c39a;--b:#c9b184"></i><b>Tatakan Piring (4 pcs)</b><span>Rp 98.000</span><a href="#">Tambah</a></li>
+    <li><i style="--a:#a97b4a;--b:#926437"></i><b>Kap Lampu Bambu</b><span>Rp 235.000</span><a href="#">Tambah</a></li>
+    <li><i style="--a:#8f8467;--b:#7c7155"></i><b>Kotak Penyimpanan</b><span>Rp 175.000</span><a href="#">Tambah</a></li>
+  </ul>
+</div></section>
+
+<section class="cara"><div class="wrap">
+  <h2>Cara memesan</h2>
+  <ol>
+    <li><b>Pilih produk</b>Masukkan ke keranjang dan tentukan jumlahnya.</li>
+    <li><b>Isi alamat</b>Ongkos kirim dihitung sesuai tujuan.</li>
+    <li><b>Bayar dan pantau</b>Transfer atau QRIS, lalu nomor resi dikirim ke WhatsApp.</li>
+  </ol>
+</div></section>
+
+<footer><div class="wrap">© Anyam Rumah · Contoh desain, data fiktif · Foto: Jocelyn Morales / Unsplash</div></footer>
+</body>
+</html>

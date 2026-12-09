@@ -1,0 +1,259 @@
+export const values = [
+  {
+    title: 'Bahasa yang jelas',
+    text: 'Setiap keputusan teknis kami jelaskan dalam bahasa bisnis, sehingga Anda tahu apa yang dibayar dan alasannya.',
+  },
+  {
+    title: 'Performa dan SEO sejak awal',
+    text: 'Kecepatan dan struktur pencarian dirancang bersama desainnya, bukan ditambal setelah website jadi.',
+  },
+  {
+    title: 'Didampingi sampai bisa sendiri',
+    text: 'Kami menemani dari penyusunan materi hingga serah terima, lengkap dengan panduan pengelolaan.',
+  },
+];
+
+export const services = [
+  {
+    title: 'Desain antarmuka',
+    text: 'Tampilan dirancang khusus mengikuti identitas bisnis Anda, dimulai dari layar ponsel.',
+    deliverables: ['Struktur halaman', 'Desain mobile dan desktop', 'Arahan konten'],
+  },
+  {
+    title: 'Pengembangan website',
+    text: 'Dibangun ringan dan rapi agar cepat dibuka, aman, dan mudah dikembangkan.',
+    deliverables: ['Halaman responsif', 'Formulir dan WhatsApp', 'Domain, hosting, SSL'],
+  },
+  {
+    title: 'Optimasi pencarian',
+    text: 'Fondasi SEO on-page agar halaman siap dirayapi dan dipahami mesin pencari.',
+    deliverables: ['Judul dan meta description', 'Sitemap dan data terstruktur', 'Google Search Console'],
+  },
+  {
+    title: 'Pendampingan',
+    text: 'Setelah online, Anda tidak ditinggal. Kami bantu merawat dan membaca hasilnya.',
+    deliverables: ['Panduan kelola konten', 'Garansi perbaikan', 'Perawatan bulanan (opsional)'],
+  },
+];
+
+export const portfolioCategories = ['Semua', 'UMKM', 'Company Profile', 'Landing Page', 'Toko Online'];
+
+// Studi kasus contoh/konsep. Ganti dengan proyek dan angka nyata begitu tersedia.
+export const projects = [
+  {
+    id: 'klinik-gigi',
+    tab: 'Klinik',
+    packageId: 'company',
+    name: 'Klinik Gigi Senyum Sehat',
+    type: 'Company Profile & Integrasi Booking WhatsApp',
+    categories: ['Company Profile'],
+    challenge:
+      'Calon pasien sulit menemukan jadwal dokter dan daftar layanan, sehingga pertanyaan yang sama berulang di chat.',
+    solution:
+      'Profil klinik berisi layanan, jadwal praktik, dan lokasi, dengan tombol booking yang mengisi pesan WhatsApp otomatis.',
+    results: [
+      'Target skor PageSpeed mobile 90+',
+      'Booking cukup dari satu tombol',
+      'Layanan dan jadwal terbaca dalam satu halaman',
+    ],
+  },
+  {
+    id: 'kopi-senja',
+    tab: 'Kedai kopi',
+    packageId: 'landing',
+    name: 'Kopi Senja Nusantara',
+    type: 'Landing Page Katalog Menu & Lokasi Outlet',
+    categories: ['UMKM', 'Landing Page'],
+    challenge:
+      'Menu hanya tersebar sebagai foto di media sosial dan pelanggan sering menanyakan harga serta alamat outlet.',
+    solution:
+      'Satu halaman berisi katalog menu berharga, daftar outlet dengan tautan peta, dan tombol pesan via WhatsApp.',
+    results: [
+      'Target skor PageSpeed mobile 90+',
+      'Menu dan harga bisa dibagikan lewat satu tautan',
+      'Rute ke outlet terbuka langsung di peta',
+    ],
+  },
+  {
+    id: 'karya-mandiri',
+    tab: 'Kontraktor',
+    packageId: 'company',
+    name: 'Karya Mandiri Kontraktor',
+    type: 'Profil Perusahaan & Galeri Proyek',
+    categories: ['Company Profile'],
+    challenge:
+      'Calon klien tender meminta bukti pengalaman, sementara dokumentasi proyek tercecer di banyak ponsel.',
+    solution:
+      'Profil perusahaan dengan galeri proyek terkelompok, daftar layanan, legalitas, dan formulir minta penawaran.',
+    results: [
+      'Target skor PageSpeed mobile 90+',
+      'Portofolio proyek siap dikirim sebagai satu tautan',
+      'Struktur halaman siap diindeks Google',
+    ],
+  },
+  {
+    id: 'anyam-rumah',
+    tab: 'Toko online',
+    packageId: 'toko',
+    name: 'Anyam Rumah',
+    type: 'Toko Online Produk Kerajinan',
+    categories: ['UMKM', 'Toko Online'],
+    challenge:
+      'Pesanan masuk lewat chat satu per satu, sehingga harga, stok, dan ongkos kirim harus dijawab berulang.',
+    solution:
+      'Katalog produk berharga dengan keranjang, perhitungan ongkos kirim, dan pembayaran transfer atau QRIS.',
+    results: [
+      'Target skor PageSpeed mobile 90+',
+      'Pelanggan memilih produk tanpa harus bertanya dulu',
+      'Alur pesan tiga langkah',
+    ],
+  },
+];
+
+// Urutan baris tabel paket. Setiap paket wajib mengisi semua kunci ini di `specs`.
+export const specRows = [
+  ['pages', 'Jumlah halaman'],
+  ['duration', 'Waktu pengerjaan'],
+  ['design', 'Desain'],
+  ['domain', 'Domain, hosting & SSL'],
+  ['email', 'Email bisnis'],
+  ['setup', 'Biaya setup awal'],
+  ['assets', 'Logo & gambar'],
+  ['content', 'Konten'],
+  ['seo', 'SEO & Google'],
+  ['revision', 'Revisi desain'],
+  ['warranty', 'Garansi perbaikan'],
+  ['renewal', 'Perpanjangan tahun ke-2'],
+];
+
+// Harga perkenalan. Setelah kuota klien terpenuhi, ubah `active` menjadi false lalu build ulang:
+// harga normal dan fasilitas normal otomatis dipakai di seluruh situs.
+export const launch = {
+  active: true,
+  note: 'Harga perkenalan untuk 10 klien pertama, dengan imbalan testimoni dan izin menampilkan website Anda di portofolio kami.',
+};
+
+const basePackages = [
+  {
+    id: 'landing',
+    name: 'Landing Page',
+    price: 'Rp 950.000',
+    launch: { price: 'Rp 750.000' },
+    tagline: 'Satu halaman yang meyakinkan untuk produk, jasa, atau kampanye.',
+    specs: {
+      pages: '1 halaman, hingga 7 bagian',
+      duration: '3 hari kerja',
+      design: 'Disesuaikan dengan brand, mobile-first',
+      domain: '.com, .my.id, atau .web.id, gratis 1 tahun',
+      email: '2 akun',
+      setup: 'Gratis',
+      assets: 'Favicon dan penyuntingan 5 gambar',
+      content: 'Penyuntingan teks dari materi Anda',
+      seo: 'SEO on-page dan pendaftaran indeks Google',
+      revision: '2 putaran',
+      warranty: '30 hari',
+      renewal: 'Rp 550.000 per tahun',
+    },
+  },
+  {
+    id: 'company',
+    name: 'Company Profile',
+    price: 'Rp 2.450.000',
+    launch: { price: 'Rp 1.500.000', specs: { pages: 'Hingga 5 halaman' } },
+    badge: 'Rekomendasi',
+    tagline: 'Wajah resmi perusahaan yang bisa Anda perbarui sendiri.',
+    specs: {
+      pages: 'Hingga 10 halaman',
+      duration: '7 hari kerja',
+      design: 'Dirancang khusus, bukan template jadi',
+      domain: '.com, .id, atau .co.id, gratis 1 tahun',
+      email: '10 akun',
+      setup: 'Gratis',
+      assets: 'Logo sederhana, favicon, 20 gambar, 1 banner',
+      content: 'Copywriting halaman utama dan panel kelola konten',
+      seo: 'SEO on-page, Search Console, Analytics, Google Business Profile',
+      revision: '3 putaran',
+      warranty: '60 hari + 1 sesi pelatihan',
+      renewal: 'Rp 950.000 per tahun',
+    },
+  },
+  {
+    id: 'toko',
+    name: 'Toko Online & Custom',
+    price: 'Rp 4.900.000',
+    launch: { price: 'Rp 2.500.000', specs: { pages: 'Katalog dan sistem order dasar; fitur tambahan dihitung terpisah' } },
+    prefix: 'Mulai',
+    tagline: 'Katalog, pemesanan, atau sistem yang mengikuti alur bisnis Anda.',
+    specs: {
+      pages: 'Hingga 20 halaman + katalog dan keranjang',
+      duration: '14–21 hari kerja',
+      design: 'Dirancang khusus, termasuk alur transaksi',
+      domain: '.com, .id, atau .co.id, gratis 1 tahun',
+      email: '15 akun',
+      setup: 'Gratis',
+      assets: 'Logo sederhana, favicon, 50 gambar, 3 banner',
+      content: 'Dashboard admin dan unggah 30 produk awal',
+      seo: 'SEO produk, Search Console, pelacakan konversi',
+      revision: '3 putaran per tahap',
+      warranty: '90 hari + prioritas dukungan',
+      renewal: 'Mulai Rp 1.500.000 per tahun',
+    },
+  },
+];
+
+export const packages = basePackages.map(({ launch: offer, ...pkg }) =>
+  launch.active
+    ? { ...pkg, price: offer.price, normalPrice: pkg.price, specs: { ...pkg.specs, ...offer.specs } }
+    : pkg,
+);
+
+export const addOns = [
+  ['Perawatan bulanan', 'Rp 150.000 / bulan'],
+  ['Halaman tambahan', 'Rp 150.000 / halaman'],
+  ['Payment gateway / ongkir', 'Mulai Rp 750.000'],
+  ['Artikel SEO', 'Rp 100.000 / artikel'],
+];
+
+export function packageMessage(pkg) {
+  const price = pkg.prefix ? `${pkg.prefix.toLowerCase()} ${pkg.price}` : pkg.price;
+  return `Halo Pandoo Studio, saya tertarik dengan paket ${pkg.name} (${price}). Boleh minta info lebih lanjut?`;
+}
+
+export const steps = [
+  {
+    title: 'Konsultasi',
+    text: 'Kita petakan tujuan, calon pelanggan, dan kebutuhan halaman. Anda menerima usulan lingkup dan biaya.',
+  },
+  {
+    title: 'DP 50% & Kirim Materi',
+    text: 'Uang muka dibayar, lalu Anda mengirim logo, foto, dan informasi bisnis.',
+  },
+  {
+    title: 'Desain & Coding',
+    text: 'Kami merancang tampilan, mengumpulkan masukan, lalu membangun website.',
+  },
+  {
+    title: 'Review, Pelunasan & Online',
+    text: 'Anda memeriksa hasil akhir, melunasi sisa 50%, dan website kami luncurkan.',
+  },
+];
+
+// Dipakai untuk tampilan FAQ sekaligus JSON-LD FAQPage, jadi keduanya selalu sama.
+export const faqs = [
+  {
+    q: 'Berapa biaya perpanjangan di tahun ke-2?',
+    a: 'Perpanjangan domain, hosting, dan SSL adalah Rp 550.000 per tahun untuk Landing Page, Rp 950.000 untuk Company Profile, dan mulai Rp 1.500.000 untuk Toko Online. Tagihan kami informasikan sebelum jatuh tempo.',
+  },
+  {
+    q: 'Apakah Pandoo membantu membuat konten atau copywriting?',
+    a: 'Ya. Pada paket Landing Page kami menyunting teks dari materi Anda. Pada paket Company Profile, copywriting halaman utama sudah termasuk: Anda cukup menyampaikan informasi bisnis, kami yang menyusunnya.',
+  },
+  {
+    q: 'Apakah saya bisa meminta invoice resmi?',
+    a: 'Bisa. Invoice resmi kami kirimkan untuk setiap pembayaran, baik DP maupun pelunasan. Beri tahu nama usaha yang ingin dicantumkan.',
+  },
+  {
+    q: 'Apakah ada garansi maintenance setelah website online?',
+    a: 'Ada. Garansi perbaikan error berlaku minimal 30 hari: 30 hari untuk Landing Page, 60 hari untuk Company Profile, dan 90 hari untuk Toko Online. Fitur atau halaman baru di luar kesepakatan dihitung terpisah.',
+  },
+];
