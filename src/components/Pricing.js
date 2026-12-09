@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
-import { addOns, launch, packages, specRows } from '@/lib/content';
+import { addOns, launch, maintenanceMessage, maintenancePlans, packages, specRows } from '@/lib/content';
+import { waLink } from '@/lib/site';
 
 // Satu markup untuk dua tampilan: bertumpuk di HP, tabel sejajar (CSS subgrid) di desktop.
 export default function Pricing() {
@@ -69,6 +70,49 @@ export default function Pricing() {
             </article>
           );
         })}
+      </div>
+
+      <div className="mt-20">
+        <h3 className="text-2xl font-bold tracking-[-0.03em]">Perawatan bulanan setelah website online</h3>
+        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+          Opsional. Website tetap aktif, aman, dan terus diperbarui tanpa Anda harus mengurusnya sendiri. Bisa berhenti kapan saja.
+        </p>
+        <div className="mt-8 grid gap-6 lg:grid-cols-3">
+          {maintenancePlans.map((m) => {
+            const dark = Boolean(m.badge);
+            const soft = dark ? 'text-white/60' : 'text-muted';
+            return (
+              <article
+                data-reveal
+                key={m.id}
+                className={`flex flex-col rounded-2xl px-6 py-8 ${dark ? 'bg-ink text-white ring-2 ring-accent' : 'border border-line bg-white'}`}
+              >
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <h4 className="text-lg font-semibold">{m.name}</h4>
+                  {m.badge && <p className="rounded-full bg-accent px-3 py-1 text-xs font-semibold">{m.badge}</p>}
+                </div>
+                <p className={`mt-1 text-sm lg:min-h-10 ${soft}`}>{m.note}</p>
+                <p className="mt-6 text-3xl font-bold tracking-[-0.04em] tabular-nums">
+                  {m.price}
+                  <span className={`ml-1 text-sm font-normal tracking-normal ${soft}`}>/ bulan</span>
+                </p>
+                <ul className={`mt-6 flex-1 divide-y text-sm ${dark ? 'divide-white/15' : 'divide-line'}`}>
+                  {m.items.map((item) => (
+                    <li key={item} className="py-3">{item}</li>
+                  ))}
+                </ul>
+                <a
+                  href={waLink(maintenanceMessage(m))}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`btn mt-6 w-full ${dark ? 'btn-primary' : 'btn-outline'}`}
+                >
+                  Tanya paket {m.name}
+                </a>
+              </article>
+            );
+          })}
+        </div>
       </div>
 
       <div className="mt-14 grid gap-6 lg:grid-cols-[1fr_2fr]">

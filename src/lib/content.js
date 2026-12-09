@@ -207,13 +207,46 @@ export const packages = basePackages.map(({ launch: offer, ...pkg }) =>
     : pkg,
 );
 
-export const addOns = [
-  ['Perawatan bulanan', 'Rp 150.000 / bulan'],
-  ['Halaman tambahan', 'Rp 150.000 / halaman'],
-  ['Payment gateway / ongkir', 'Mulai Rp 750.000'],
-  ['Artikel SEO', 'Rp 100.000 / artikel'],
+// Paket perawatan bulanan: pendapatan berulang setelah website online. Ubah isi dan harga di sini.
+export const maintenancePlans = [
+  {
+    id: 'dasar',
+    name: 'Dasar',
+    price: 'Rp 150.000',
+    note: 'Untuk website yang jarang berubah',
+    items: ['Pemantauan website tetap aktif', 'Cadangan berkala', 'Perbaikan galat teknis', '2 perubahan kecil per bulan (teks atau foto)'],
+  },
+  {
+    id: 'tumbuh',
+    name: 'Tumbuh',
+    price: 'Rp 350.000',
+    badge: 'Rekomendasi',
+    note: 'Untuk usaha yang ingin ditemukan di Google',
+    items: ['Semua isi paket Dasar', '5 perubahan per bulan', '1 artikel SEO per bulan', 'Laporan Search Console bulanan'],
+  },
+  {
+    id: 'pro',
+    name: 'Pro',
+    price: 'Rp 650.000',
+    note: 'Untuk usaha yang aktif berkembang',
+    items: ['Semua isi paket Tumbuh', '2 artikel SEO per bulan', '1 halaman baru per bulan', 'Optimasi kecepatan berkala', 'Respons prioritas'],
+  },
 ];
 
+export const addOns = [
+  ['Halaman tambahan', 'Rp 150.000 / halaman'],
+  ['Penulisan teks (copywriting)', 'Rp 100.000 / halaman'],
+  ['Artikel SEO', 'Rp 100.000 / artikel'],
+  ['Pengaturan Profil Bisnis Google', 'Rp 250.000 (sudah termasuk di Company Profile)'],
+  ['Formulir pesanan tercatat otomatis ke Google Sheet', 'Rp 350.000'],
+  ['Logo sederhana', 'Rp 250.000'],
+  ['Payment gateway / ongkir', 'Mulai Rp 750.000'],
+  ['Pengerjaan kilat (selesai separuh waktu)', '+30% dari harga paket'],
+];
+
+export function maintenanceMessage(plan) {
+  return `Halo Pandoo Studio, saya tertarik dengan paket perawatan ${plan.name} (${plan.price} per bulan). Boleh minta info lebih lanjut?`;
+}
 export function packageMessage(pkg) {
   const price = pkg.prefix ? `${pkg.prefix.toLowerCase()} ${pkg.price}` : pkg.price;
   return `Halo Pandoo Studio, saya tertarik dengan paket ${pkg.name} (${price}). Boleh minta info lebih lanjut?`;
