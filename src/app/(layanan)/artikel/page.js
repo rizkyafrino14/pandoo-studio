@@ -44,13 +44,25 @@ export default function Page() {
           <ul className="max-w-3xl border-t border-line">
             {articleLinks.map((a) => (
               <li key={a.href} className="border-b border-line">
-                <Link href={a.href} className="group block py-8">
-                  <time dateTime={a.date} className="text-sm text-muted">{formatDate(a.date)}</time>
-                  <h2 className="mt-2 flex items-start justify-between gap-4 text-2xl font-semibold tracking-[-0.02em] group-hover:text-accent">
-                    {a.label}
-                    <ArrowUpRight className="mt-1 size-5 shrink-0" aria-hidden="true" />
-                  </h2>
-                  <p className="mt-3 leading-relaxed text-muted">{a.desc}</p>
+                <Link href={a.href} className="group grid gap-6 py-8 sm:grid-cols-[16rem_1fr]">
+                  {a.image && (
+                    <img
+                      src={a.image.src}
+                      alt={a.image.alt}
+                      width="1600"
+                      height="900"
+                      loading="lazy"
+                      className="aspect-video w-full rounded-xl object-cover"
+                    />
+                  )}
+                  <div>
+                    <time dateTime={a.date} className="text-sm text-muted">{formatDate(a.date)}</time>
+                    <h2 className="mt-2 flex items-start justify-between gap-4 text-2xl font-semibold tracking-[-0.02em] group-hover:text-accent">
+                      {a.label}
+                      <ArrowUpRight className="mt-1 size-5 shrink-0" aria-hidden="true" />
+                    </h2>
+                    <p className="mt-3 leading-relaxed text-muted">{a.desc}</p>
+                  </div>
                 </Link>
               </li>
             ))}

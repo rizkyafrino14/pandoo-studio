@@ -47,6 +47,7 @@ export const articleLinks = [
     label: 'Kenapa UMKM Perlu Website',
     desc: 'Instagram bagus untuk promosi, tetapi bukan milik Anda. Ini alasan usaha tetap perlu website sendiri.',
     date: '2026-12-09',
+    image: { src: '/images/artikel/sampul-google.webp', alt: 'Seseorang mengetik di laptop dengan halaman pencarian Google terbuka' },
   },
 ];
 

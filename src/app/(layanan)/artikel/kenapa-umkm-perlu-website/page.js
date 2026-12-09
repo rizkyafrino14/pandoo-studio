@@ -70,7 +70,7 @@ const articleSchema = {
   dateModified: published,
   inLanguage: 'id-ID',
   mainEntityOfPage: `${site.url}${path}`,
-  image: `${site.url}/images/og-pandoo.png`,
+  image: `${site.url}/images/artikel/sampul-google.webp`,
   author: { '@type': 'Organization', name: site.name, url: site.url },
   publisher: { '@type': 'Organization', name: site.name, url: site.url },
 };
@@ -109,13 +109,35 @@ export default function Page() {
 
       <div className="section">
         <div className="container-page">
+          <figure className="mb-16 max-w-4xl">
+            <img
+              src="/images/artikel/sampul-google.webp"
+              width="1600"
+              height="900"
+              alt="Seseorang mengetik di laptop dengan halaman pencarian Google terbuka, secangkir kopi di sampingnya"
+              fetchPriority="high"
+              className="aspect-video w-full rounded-2xl object-cover"
+            />
+          </figure>
           <div className="max-w-2xl space-y-14">
-            {sections.map((s) => (
+            {sections.map((s, i) => (
               <section key={s.heading}>
                 <h2 className="text-2xl font-semibold tracking-[-0.02em]">{s.heading}</h2>
                 {s.body.map((p) => (
                   <p key={p} className="mt-4 leading-relaxed text-muted">{p}</p>
                 ))}
+                {i === 0 && (
+                  <figure className="mt-8">
+                    <img
+                      src="/images/artikel/instagram.webp"
+                      width="1200"
+                      height="800"
+                      alt="Ponsel di atas meja menampilkan beranda Instagram"
+                      loading="lazy"
+                      className="aspect-[3/2] w-full rounded-2xl object-cover"
+                    />
+                  </figure>
+                )}
               </section>
             ))}
           </div>
@@ -176,7 +198,12 @@ export default function Page() {
             </section>
           </div>
 
-          <aside className="mt-16 max-w-2xl rounded-2xl bg-ink p-8 text-white">
+          <p className="mt-16 max-w-2xl text-xs leading-relaxed text-muted">
+            Foto: Firmbee.com (sampul) dan Gema Saputera (Instagram), melalui{' '}
+            <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer" className="underline">Unsplash</a>.
+          </p>
+
+          <aside className="mt-8 max-w-2xl rounded-2xl bg-ink p-8 text-white">
             <h2 className="text-xl font-semibold">Ingin melihat contohnya dulu?</h2>
             <p className="mt-3 leading-relaxed text-white/70">
               Pilih desain yang paling mendekati usaha Anda. Setelah itu kami hubungi untuk membahas arah websitenya. Konsultasi awal gratis.
