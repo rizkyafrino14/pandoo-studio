@@ -2,71 +2,70 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { ArrowRight, ChevronDown, Menu, X } from 'lucide-react';
+import { ArrowRight, BookOpen, ChevronDown, FileText, HelpCircle, Menu, Users, Wallet, X } from 'lucide-react';
 import Logo from './Logo';
 import { navMenu, site } from '@/lib/site';
 
-const linkClass = 'transition-colors hover:text-white';
+const icons = { users: Users, wallet: Wallet, help: HelpCircle, file: FileText, book: BookOpen };
 
-function DropdownItem({ item, active, onToggle, onClose }) {
-  const id = `submenu-${item.label.toLowerCase().replace(/\W+/g, '-')}`;
+// Kartu pratinjau di kolom kanan menu. Isinya mengikuti alur dan artikel yang memang ada di situs.
+function Preview({ data }) {
   return (
-    <li
-      className="relative"
-      onMouseEnter={() => onToggle(item.label, true)}
-      onMouseLeave={() => onToggle(item.label, false)}
-    >
-      <button
-        type="button"
-        aria-expanded={active}
-        aria-controls={id}
-        onClick={() => onToggle(item.label)}
-        className={`flex cursor-pointer items-center gap-1.5 ${linkClass} ${active ? 'text-white' : ''}`}
-      >
-        {item.label}
-        <ChevronDown className={`size-4 transition-transform duration-200 ${active ? 'rotate-180' : ''}`} aria-hidden="true" />
-      </button>
-      {/* pt-3 menjaga area hover tetap menyambung antara tombol dan panel. */}
-      <div id={id} className={`${active ? 'block' : 'hidden'} absolute top-full left-0 z-10 w-80 pt-3`}>
-        <ul className="rounded-xl border border-white/10 bg-ink p-2 shadow-2xl shadow-black/40">
-          {item.children.map((c) => (
-            <li key={c.href}>
-              <Link href={c.href} onClick={onClose} className="block rounded-lg p-3 transition-colors hover:bg-white/5 focus-visible:bg-white/5">
-                <span className="block font-semibold text-white">{c.label}</span>
-                <span className="mt-0.5 block text-xs leading-relaxed font-normal text-white/60">{c.desc}</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+    <div>
+      <div className="relative min-h-56 overflow-hidden rounded-3xl max-xl:p-4 bg-gradient-to-b from-[#eef1ff] to-[#6f8cf0] p-6">
+        {data.kind === 'artikel' ? (
+          <div className="rounded-2xl bg-white p-5 text-ink shadow-xl shadow-black/10">
+            <p className="text-xs font-medium text-muted">Artikel · 9 Desember 2026</p>
+            <p className="mt-2 text-lg leading-snug font-bold tracking-[-0.02em]">Kenapa UMKM Perlu Website, Bukan Hanya Instagram</p>
+            <div className="mt-4 space-y-2" aria-hidden="true">
+              <div className="h-2 w-full rounded bg-ink/10" />
+              <div className="h-2 w-5/6 rounded bg-ink/10" />
+              <div className="h-2 w-2/3 rounded bg-ink/10" />
+            </div>
+          </div>
+        ) : (
+          <ol className="space-y-3 text-ink">
+            {['Pilih contoh desain', 'Kami hubungi untuk membahas arah', 'Website dikerjakan dan online'].map((s, i) => (
+              <li key={s} className="flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-sm font-semibold shadow-lg shadow-black/10">
+                <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-accent text-xs text-white">{i + 1}</span>
+                {s}
+              </li>
+            ))}
+          </ol>
+        )}
       </div>
-    </li>
+      <p className="mt-5 font-semibold text-white">{data.title}</p>
+      <p className="mt-1 text-sm leading-relaxed text-white/60">{data.text}</p>
+    </div>
   );
 }
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
-  const [menu, setMenu] = useState(null);
-  const navRef = useRef(null);
+  const [menu, setMenu] = useState(null); // label menu yang terbuka
+  const [pinned, setPinned] = useState(false); // dibuka lewat klik/papan ketik
+  const [active, setActive] = useState(0); // kartu aktif di kolom kiri
+  const headerRef = useRef(null);
 
-  // `pinned`: dibuka lewat klik atau papan ketik, jadi tidak ikut tertutup saat kursor pergi.
-  const [pinned, setPinned] = useState(false);
-  const toggle = (label, hover) => {
-    if (hover === undefined) {
-      const closing = menu === label && pinned;
-      setMenu(closing ? null : label);
-      setPinned(!closing);
-    } else if (!pinned) {
-      setMenu(hover ? label : null);
-    }
+  const closeMenu = () => {
+    setMenu(null);
+    setPinned(false);
+  };
+  const hoverMenu = (label, on) => {
+    if (pinned) return;
+    setMenu(on ? label : null);
+    if (on) setActive(0);
+  };
+  const clickMenu = (label) => {
+    const closing = menu === label && pinned;
+    setMenu(closing ? null : label);
+    setPinned(!closing);
+    setActive(0);
   };
 
   useEffect(() => {
-    const close = () => {
-      setMenu(null);
-      setPinned(false);
-    };
-    const onKey = (e) => e.key === 'Escape' && close();
-    const onDown = (e) => navRef.current && !navRef.current.contains(e.target) && close();
+    const onKey = (e) => e.key === 'Escape' && closeMenu();
+    const onDown = (e) => headerRef.current && !headerRef.current.contains(e.target) && closeMenu();
     document.addEventListener('keydown', onKey);
     document.addEventListener('pointerdown', onDown);
     return () => {
@@ -81,28 +80,37 @@ export default function Navbar() {
     </Link>
   );
 
+  const current = navMenu.find((l) => l.label === menu);
+  const card = current?.children[active] ?? current?.children[0];
+
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-ink/92 text-white backdrop-blur-xl">
-      <nav ref={navRef} aria-label="Navigasi utama" className="container-page flex h-18 items-center justify-between gap-4">
+    <header
+      ref={headerRef}
+      onMouseLeave={() => !pinned && setMenu(null)}
+      className="sticky top-0 z-50 border-b border-white/10 bg-ink/92 text-white backdrop-blur-xl"
+    >
+      <nav aria-label="Navigasi utama" className="container-page flex h-18 items-center justify-between gap-4">
         <Link href="/" aria-label={`${site.name}, ke beranda`} className="shrink-0 whitespace-nowrap">
           <Logo light />
         </Link>
         <ul className="hidden items-center gap-5 text-sm font-medium whitespace-nowrap text-white/65 lg:flex xl:gap-7">
           {navMenu.map((l) =>
             l.children ? (
-              <DropdownItem
-                key={l.label}
-                item={l}
-                active={menu === l.label}
-                onToggle={toggle}
-                onClose={() => {
-                  setMenu(null);
-                  setPinned(false);
-                }}
-              />
+              <li key={l.label} onMouseEnter={() => hoverMenu(l.label, true)}>
+                <button
+                  type="button"
+                  aria-expanded={menu === l.label}
+                  aria-controls="menu-besar"
+                  onClick={() => clickMenu(l.label)}
+                  className={`flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-2 transition-colors hover:text-white ${menu === l.label ? 'bg-white/10 text-white' : ''}`}
+                >
+                  {l.label}
+                  <ChevronDown className={`size-4 transition-transform duration-200 ${menu === l.label ? 'rotate-180' : ''}`} aria-hidden="true" />
+                </button>
+              </li>
             ) : (
-              <li key={l.href}>
-                <Link href={l.href} className={linkClass}>
+              <li key={l.href} onMouseEnter={() => hoverMenu(null, false)}>
+                <Link href={l.href} className="transition-colors hover:text-white">
                   {l.label}
                 </Link>
               </li>
@@ -121,6 +129,66 @@ export default function Navbar() {
           {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
       </nav>
+
+      {/* Menu besar (desktop): kartu di kiri, tautan di tengah, pratinjau di kanan. */}
+      <div
+        id="menu-besar"
+        className={`${current ? 'hidden lg:block' : 'hidden'} absolute inset-x-0 top-full border-b border-white/10 bg-[#0b1120] shadow-2xl shadow-black/50`}
+      >
+        {current && card && (
+          <div className="container-page grid gap-8 py-9 xl:gap-10 lg:grid-cols-[14rem_minmax(0,1fr)_14rem] xl:grid-cols-[19rem_minmax(0,1fr)_22rem]">
+            <div>
+              <p className="text-xs font-semibold tracking-wider text-white/50 uppercase">{current.label}</p>
+              <ul className="mt-4 space-y-2.5">
+                {current.children.map((c, i) => (
+                  <li key={c.href}>
+                    <Link
+                      href={c.href}
+                      onClick={closeMenu}
+                      onMouseEnter={() => setActive(i)}
+                      onFocus={() => setActive(i)}
+                      className={`flex items-center justify-between gap-3 rounded-xl border p-4 transition-colors ${
+                        i === active ? 'border-white/20 bg-white/10' : 'border-transparent bg-black/30 hover:bg-white/5'
+                      }`}
+                    >
+                      <span>
+                        <span className="block font-semibold text-white">{c.label}</span>
+                        <span className="mt-1 block text-sm leading-snug text-white/60">{c.desc}</span>
+                      </span>
+                      {i === active && <ArrowRight className="size-4 shrink-0" aria-hidden="true" />}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div>
+              <p className="text-xs font-semibold tracking-wider text-white/50 uppercase">{card.heading}</p>
+              <ul className="mt-4 space-y-1">
+                {card.links.map((l) => {
+                  const Icon = icons[l.icon] ?? FileText;
+                  return (
+                    <li key={l.label}>
+                      <Link href={l.href} onClick={closeMenu} className="flex items-start gap-4 rounded-xl p-3 transition-colors hover:bg-white/5">
+                        <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-white/10 text-accent-soft">
+                          <Icon className="size-5" aria-hidden="true" />
+                        </span>
+                        <span>
+                          <span className="block font-semibold text-white">{l.label}</span>
+                          <span className="mt-0.5 block text-sm leading-snug text-white/60">{l.desc}</span>
+                        </span>
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+
+            <Preview data={card.preview} />
+          </div>
+        )}
+      </div>
+
       <div
         id="menu-mobile"
         className={`${open ? 'block' : 'hidden'} max-h-[calc(100dvh-4.5rem)] overflow-y-auto border-t border-white/10 bg-ink lg:hidden`}

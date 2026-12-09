@@ -55,9 +55,39 @@ export const navMenu = navLinks.map((l) =>
   l.label === 'Tentang Kami'
     ? {
         ...l,
+        // Tiap child: kartu di kolom kiri; `links` mengisi kolom tengah; `preview` kartu di kolom kanan.
         children: [
-          { href: '/#tentang', label: 'Tentang Pandoo', desc: 'Siapa kami dan cara kami bekerja' },
-          { href: '/artikel', label: 'Artikel', desc: 'Panduan website untuk UMKM dan bisnis lokal' },
+          {
+            href: '/#tentang',
+            label: 'Tentang Pandoo',
+            desc: 'Siapa kami dan cara kami bekerja',
+            heading: 'Tentang Pandoo',
+            links: [
+              { href: '/#tentang', label: 'Siapa Kami', desc: 'Studio website untuk UMKM dan bisnis lokal', icon: 'users' },
+              { href: '/#pembayaran', label: 'Cara Pembayaran', desc: 'DP 50% sebelum desain, pelunasan setelah jadi', icon: 'wallet' },
+              { href: '/#faq', label: 'Pertanyaan Umum', desc: 'Jawaban singkat sebelum Anda memesan', icon: 'help' },
+            ],
+            preview: {
+              kind: 'alur',
+              title: 'Dari memilih desain sampai online',
+              text: 'Pilih contoh desain, kami hubungi untuk membahas arahnya, lalu website Anda dikerjakan.',
+            },
+          },
+          {
+            href: '/artikel',
+            label: 'Artikel',
+            desc: 'Panduan website untuk UMKM dan bisnis lokal',
+            heading: 'Artikel terbaru',
+            links: [
+              ...articleLinks.map((a) => ({ href: a.href, label: a.label, desc: a.desc, icon: 'file' })),
+              { href: '/artikel', label: 'Lihat semua artikel', desc: 'Panduan singkat tanpa istilah rumit', icon: 'book' },
+            ],
+            preview: {
+              kind: 'artikel',
+              title: 'Panduan tanpa istilah rumit',
+              text: 'Alasan, biaya, dan langkah awal membuat website untuk usaha Anda.',
+            },
+          },
         ],
       }
     : l,
