@@ -58,6 +58,21 @@ Pesanan disimpan ke Google Sheet milik Anda.
 
 "Siapa saja" berarti siapa pun bisa mengirim pesanan, bukan membaca sheet. Jika skrip diubah, perbarui lewat **Deploy > Kelola deployment > Edit > Versi baru** agar URL tetap sama.
 
+## Kode diskon
+
+Kode disimpan di tab **Kode** pada Google Sheet yang sama, bukan di kode situs, jadi tidak bisa dibaca dari "lihat sumber". Situs hanya bertanya "apakah kode ini sah?"; daftar kode tidak pernah dikirim keluar.
+
+1. Perbarui skrip: tempel ulang `integrasi/pencatat-pesanan.gs`, lalu **Deploy > Kelola deployment > Edit > Versi baru > Deploy**. URL tidak berubah.
+2. Di editor Apps Script pilih fungsi `buatTabKode`, klik **Jalankan** (sekali saja). Tab **Kode** muncul berisi satu contoh.
+3. Isi baris kode. Kolom: `Kode`, `Jenis` (`persen` atau `nominal`), `Nilai`, `Maks potongan` (Rp, boleh kosong), `Berlaku sampai` (tanggal, boleh kosong), `Kuota` (boleh kosong), `Terpakai` (otomatis), `Aktif` (`Ya` atau `Tidak`), `Catatan`.
+4. Saat pesanan masuk, skrip menghitung ulang potongan dari tab Kode, menambah `Terpakai`, dan mengisi kolom **Kode**, **Potongan**, dan **Total** di tab Pesanan. Harga yang dikirim pelanggan tidak dipercaya untuk menentukan potongan.
+
+Kode diskon berlaku di atas harga perkenalan yang sedang tampil. Hanya ada di jalur pemesanan yang tercatat ke Google Sheet.
+
+## Cek domain
+
+Formulir `/pesan` memeriksa domain lewat DNS publik Google (`dns.google`). Nama yang tidak punya catatan DNS ditampilkan "Kemungkinan tersedia", yang punya ditampilkan "Sudah dipakai". Ini perkiraan, bukan data pendaftar resmi: domain yang terdaftar tetapi belum diarahkan ke mana pun bisa terbaca tersedia. Selalu cek ulang di registrar sebelum menjanjikannya ke pelanggan. Jika `dns.google` dihapus dari `connect-src` di `vercel.json` dan `public/_headers`, pengecekan berhenti.
+
 ## Website demo
 
 Ada di `public/demo/*.html` (HTML biasa, `noindex`, bisnis fiktif). Untuk menambah demo: buat file HTML baru, lalu tambahkan entri dengan `id` yang sama di `projects` (`src/lib/content.js`). Tombol "Pesan desain ini" mengarah ke `/pesan?desain=<id>`.

@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, ArrowUpRight, Check } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, Check, Search } from 'lucide-react';
 import DemoFrame from './DemoFrame';
 import { launch, packages, projects } from '@/lib/content';
 import { site, waLink } from '@/lib/site';
@@ -17,7 +17,7 @@ const fields = [
   ...(recording
     ? [{ name: 'wa', label: 'Nomor WhatsApp', type: 'tel', required: true, autoComplete: 'tel', placeholder: '0812 3456 7890', pattern: '[+]?[0-9 .\\-]{9,18}', title: 'Isi 9 sampai 15 angka', maxLength: 18 }]
     : []),
-  { name: 'domain', label: 'Nama domain yang diinginkan', placeholder: 'contoh: kopisenja.com', hint: 'Ketersediaannya kami cek saat menghubungi Anda.', maxLength: 63 },
+  { name: 'domain', label: 'Nama domain yang diinginkan' },
   { name: 'email', label: 'Email', type: 'email', autoComplete: 'email', maxLength: 80 },
 ];
 
@@ -27,9 +27,104 @@ function priceText(pkg) {
   return pkg.prefix ? `${pkg.prefix} ${pkg.price}` : pkg.price;
 }
 
-function downPayment(pkg) {
-  const half = Number(pkg.price.replace(/\D/g, '')) / 2;
-  return `${pkg.prefix ? 'Mulai ' : ''}Rp ${half.toLocaleString('id-ID')}`;
+const basePrice = (pkg) => Number(pkg.price.replace(/\D/g, ''));
+const rupiah = (n) => `Rp ${n.toLocaleString('id-ID')}`;
+
+// Sama dengan hitungan di Apps Script. Di sini hanya untuk tampilan; angka resmi dicatat server.
+function discountOf(promo, base) {
+  if (!promo) return 0;
+  let cut = promo.jenis === 'persen' ? Math.floor((base * Math.min(promo.nilai, 100)) / 100) : promo.nilai;
+  if (promo.maks > 0) cut = Math.min(cut, promo.maks);
+  return Math.max(0, Math.min(cut, base));
+}
+
+function downPayment(pkg, cut = 0) {
+  const half = (basePrice(pkg) - cut) / 2;
+  return `${pkg.prefix ? 'Mulai ' : ''}${rupiah(half)}`;
+}
+
+// Pengecekan lewat DNS publik: nama yang tidak punya catatan DNS (NXDOMAIN) hampir pasti belum didaftarkan.
+const tlds = ['.com', '.id', '.web.id', '.my.id'];
+const validName = /^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?(\.[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?)*$/;
+
+async function lookup(name) {
+  try {
+    const response = await fetch(`https://dns.google/resolve?name=${encodeURIComponent(name)}&type=NS`, { signal: AbortSignal.timeout(8000) });
+    const result = await response.json();
+    if (result.Status === 3) return 'tersedia';
+    if (result.Status === 0) return 'dipakai';
+    return 'gagal';
+  } catch {
+    return 'gagal';
+  }
+}
+
+const domainLabel = { tersedia: 'Kemungkinan tersedia', dipakai: 'Sudah dipakai', gagal: 'Tidak bisa dicek' };
+
+function DomainField({ value, onChange }) {
+  const [results, setResults] = useState(null); // null | 'checking' | 'invalid' | [{ name, state }]
+
+  const check = async () => {
+    const typed = value.trim().toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/[/?#].*$/, '');
+    if (!typed || !validName.test(typed)) return setResults('invalid');
+    setResults('checking');
+    const names = typed.includes('.') ? [typed] : tlds.map((t) => typed + t);
+    setResults(await Promise.all(names.map(async (name) => ({ name, state: await lookup(name) }))));
+  };
+
+  return (
+    <div>
+      <label htmlFor="domain" className="text-sm font-semibold">
+        Nama domain yang diinginkan <span className="font-normal text-muted">(boleh dikosongkan)</span>
+      </label>
+      <div className="mt-2 flex gap-2">
+        <input
+          id="domain"
+          className={`${input} mt-0 min-w-0 flex-1`}
+          value={value}
+          maxLength={63}
+          placeholder="contoh: kopisenja atau kopisenja.com"
+          onChange={(e) => {
+            onChange(e.target.value);
+            setResults(null);
+          }}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter') {
+              e.preventDefault();
+              check();
+            }
+          }}
+        />
+        <button type="button" onClick={check} disabled={results === 'checking'} className="btn btn-outline shrink-0 disabled:cursor-wait disabled:opacity-60">
+          <Search className="size-4" aria-hidden="true" /> Cek
+        </button>
+      </div>
+      <p className="mt-1.5 text-sm text-muted">
+        Tulis namanya saja untuk memeriksa .com, .id, .web.id, dan .my.id sekaligus. Hasil ini perkiraan awal; kepastian kami konfirmasi saat mendaftarkan.
+      </p>
+      <div role="status" aria-live="polite">
+        {results === 'checking' && <p className="mt-3 text-sm text-muted">Memeriksa…</p>}
+        {results === 'invalid' && <p className="mt-3 text-sm font-medium">Gunakan huruf, angka, dan tanda hubung saja, tanpa spasi.</p>}
+        {Array.isArray(results) && (
+          <ul className="mt-3 divide-y divide-line rounded-lg border border-line bg-white text-sm">
+            {results.map(({ name, state }) => (
+              <li key={name} className="flex items-center justify-between gap-3 px-4 py-2.5">
+                <span className="font-medium break-all">{name}</span>
+                <span className="flex shrink-0 items-center gap-3">
+                  <span className={state === 'tersedia' ? 'font-semibold text-accent' : 'text-muted'}>{domainLabel[state]}</span>
+                  {state === 'tersedia' && value.trim().toLowerCase() !== name && (
+                    <button type="button" onClick={() => onChange(name)} className="text-link cursor-pointer">
+                      Pakai
+                    </button>
+                  )}
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </div>
+  );
 }
 
 function Choice({ name, value, checked, onChange, children }) {
@@ -58,11 +153,35 @@ export default function OrderWizard() {
   const [agreed, setAgreed] = useState(false);
   const [sent, setSent] = useState(false);
   const [status, setStatus] = useState('idle'); // idle | sending | saved | failed
+  const [promo, setPromo] = useState(null);
+  const [codeInput, setCodeInput] = useState('');
+  const [codeState, setCodeState] = useState('idle'); // idle | checking | ok | invalid | busy | error
+  const [recorded, setRecorded] = useState(null);
   const headingRef = useRef(null);
   const moved = useRef(false);
 
   const chosenDesign = [...projects, custom].find((p) => p.id === design);
   const pkg = packages.find((p) => p.id === packageId);
+  const cut = pkg ? discountOf(promo, basePrice(pkg)) : 0;
+
+  const applyCode = async () => {
+    const kode = codeInput.toUpperCase().replace(/[^A-Z0-9_-]/g, '');
+    if (!kode) return;
+    setCodeState('checking');
+    setPromo(null);
+    try {
+      const response = await fetch(`${site.orderEndpoint}?kode=${encodeURIComponent(kode)}`, { signal: AbortSignal.timeout(15000) });
+      const result = await response.json();
+      if (result.sah) {
+        setPromo({ kode, jenis: result.jenis, nilai: result.nilai, maks: result.maks });
+        setCodeState('ok');
+      } else {
+        setCodeState(result.galat ? 'busy' : 'invalid');
+      }
+    } catch {
+      setCodeState('error');
+    }
+  };
 
   // Pilihan dari tombol di beranda atau halaman demo, mis. /pesan?desain=kopi-senja
   useEffect(() => {
@@ -102,10 +221,19 @@ export default function OrderWizard() {
       // Tanpa header Content-Type khusus, agar Apps Script menerimanya tanpa preflight CORS.
       const response = await fetch(site.orderEndpoint, {
         method: 'POST',
-        body: JSON.stringify({ ...data, desain: chosenDesign?.name, paket: pkg?.name, harga: pkg && priceText(pkg), setuju: agreed }),
+        body: JSON.stringify({
+          ...data,
+          desain: chosenDesign?.name,
+          paket: pkg?.name,
+          harga: pkg && priceText(pkg),
+          hargaDasar: pkg && basePrice(pkg),
+          kode: promo?.kode,
+          setuju: agreed,
+        }),
         signal: AbortSignal.timeout(20000),
       });
       const result = await response.json();
+      setRecorded(result);
       setStatus(result.ok ? 'saved' : 'failed');
     } catch {
       setStatus('failed');
@@ -134,6 +262,7 @@ export default function OrderWizard() {
     '',
     ...summary.map(([key, value]) => `${key}: ${value.trim()}`),
     pkg ? `Harga paket: ${priceText(pkg)}` : '',
+    promo && cut ? `Kode diskon: ${promo.kode} (potongan ${rupiah(cut)})` : '',
     '',
     'Mohon dihubungi untuk membahas detailnya.',
   ].join('\n');
@@ -218,7 +347,10 @@ export default function OrderWizard() {
 
           {step === 2 && (
             <div className="mt-6 space-y-5">
-              {fields.map(({ name, label, hint, ...props }) => (
+              {fields.map(({ name, label, hint, ...props }) =>
+                name === 'domain' ? (
+                  <DomainField key={name} value={data.domain} onChange={(domain) => setData((d) => ({ ...d, domain }))} />
+                ) : (
                 <div key={name}>
                   <label htmlFor={name} className="text-sm font-semibold">
                     {label} {!props.required && <span className="font-normal text-muted">(boleh dikosongkan)</span>}
@@ -226,7 +358,8 @@ export default function OrderWizard() {
                   <input id={name} className={input} value={data[name]} onChange={(e) => setData({ ...data, [name]: e.target.value })} {...props} />
                   {hint && <p className="mt-1.5 text-sm text-muted">{hint}</p>}
                 </div>
-              ))}
+                ),
+              )}
               <div>
                 <label htmlFor="catatan" className="text-sm font-semibold">
                   Website ini ingin dipakai untuk apa? <span className="font-normal text-muted">(boleh dikosongkan)</span>
@@ -242,6 +375,14 @@ export default function OrderWizard() {
                 Terima kasih, {data.nama.trim()}. Admin kami akan menghubungi Anda lewat WhatsApp di {data.wa} untuk memperjelas arah
                 website. Belum ada pembayaran di tahap ini.
               </p>
+              {recorded?.kode && (
+                <p className="mt-4 max-w-xl font-medium">
+                  Kode {recorded.kode} diterapkan. Potongan {rupiah(recorded.potongan)}, total {pkg?.prefix ? 'mulai ' : ''}{rupiah(recorded.total)}.
+                </p>
+              )}
+              {promo && !recorded?.kode && (
+                <p className="mt-4 max-w-xl font-medium">Kode {promo.kode} sudah tidak berlaku saat pesanan masuk. Admin akan memastikannya saat menghubungi Anda.</p>
+              )}
               <a href={waLink(message)} target="_blank" rel="noopener noreferrer" className="btn btn-outline mt-6">
                 Chat admin sekarang <ArrowUpRight className="size-4" aria-hidden="true" />
               </a>
@@ -258,6 +399,44 @@ export default function OrderWizard() {
                   </div>
                 ))}
               </dl>
+              {recording && (
+                <div className="mt-6">
+                  <label htmlFor="kode" className="text-sm font-semibold">
+                    Punya kode diskon? <span className="font-normal text-muted">(boleh dikosongkan)</span>
+                  </label>
+                  <div className="mt-2 flex gap-2">
+                    <input
+                      id="kode"
+                      className={`${input} mt-0 min-w-0 flex-1 uppercase`}
+                      value={codeInput}
+                      maxLength={20}
+                      autoComplete="off"
+                      onChange={(e) => {
+                        setCodeInput(e.target.value);
+                        setPromo(null);
+                        setCodeState('idle');
+                      }}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter') {
+                          e.preventDefault();
+                          applyCode();
+                        }
+                      }}
+                    />
+                    <button type="button" onClick={applyCode} disabled={codeState === 'checking'} className="btn btn-outline shrink-0 disabled:cursor-wait disabled:opacity-60">
+                      Terapkan
+                    </button>
+                  </div>
+                  <p role="status" className="mt-2 text-sm font-medium">
+                    {codeState === 'checking' && 'Memeriksa kode…'}
+                    {codeState === 'ok' && cut > 0 && `Kode berlaku. Potongan ${rupiah(cut)}.`}
+                    {codeState === 'ok' && !cut && 'Kode berlaku. Pilih paket untuk melihat potongannya.'}
+                    {codeState === 'invalid' && 'Kode tidak ditemukan atau sudah tidak berlaku.'}
+                    {codeState === 'busy' && 'Terlalu banyak percobaan. Coba lagi beberapa menit lagi.'}
+                    {codeState === 'error' && 'Kode belum bisa diperiksa. Coba lagi, atau sebutkan kode ke admin lewat WhatsApp.'}
+                  </p>
+                </div>
+              )}
               {recording ? (
                 <label className="mt-5 flex cursor-pointer items-start gap-3 leading-relaxed">
                   <input type="checkbox" required checked={agreed} onChange={(e) => setAgreed(e.target.checked)} className="mt-1 size-5 shrink-0 accent-accent" />
@@ -327,8 +506,18 @@ export default function OrderWizard() {
           {pkg && (
             <div className="border-t border-white/15 pt-4">
               <p className="text-sm text-white/55">Total</p>
-              <p className="text-2xl font-bold tracking-[-0.02em] tabular-nums">{priceText(pkg)}</p>
-              <p className="mt-2 text-sm text-white/65">DP 50% setelah disepakati: {downPayment(pkg)}</p>
+              {cut > 0 && (
+                <>
+                  <p className="text-sm text-white/55 tabular-nums">
+                    <s>{priceText(pkg)}</s>
+                  </p>
+                  <p className="text-sm font-semibold tabular-nums">Kode {promo.kode}: −{rupiah(cut)}</p>
+                </>
+              )}
+              <p className="text-2xl font-bold tracking-[-0.02em] tabular-nums">
+                {cut > 0 ? `${pkg.prefix ? `${pkg.prefix} ` : ''}${rupiah(basePrice(pkg) - cut)}` : priceText(pkg)}
+              </p>
+              <p className="mt-2 text-sm text-white/65">DP 50% setelah disepakati: {downPayment(pkg, cut)}</p>
             </div>
           )}
         </aside>
