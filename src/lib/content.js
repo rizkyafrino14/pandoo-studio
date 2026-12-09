@@ -256,26 +256,72 @@ export const maintenancePlans = [
   {
     id: 'dasar',
     name: 'Dasar',
-    price: 'Rp 150.000',
+    price: 'Rp 75.000',
     note: 'Untuk website yang jarang berubah',
-    items: ['Pemantauan website tetap aktif', 'Cadangan berkala', 'Perbaikan galat teknis', '2 perubahan kecil per bulan (teks atau foto)'],
+    items: ['Pemantauan website tetap aktif', 'Cadangan berkala', 'Perbaikan galat teknis', '1 perubahan kecil per bulan (teks atau foto)'],
   },
   {
     id: 'tumbuh',
     name: 'Tumbuh',
-    price: 'Rp 350.000',
+    price: 'Rp 175.000',
     badge: 'Rekomendasi',
     note: 'Untuk usaha yang ingin ditemukan di Google',
-    items: ['Semua isi paket Dasar', '5 perubahan per bulan', '1 artikel SEO per bulan', 'Laporan Search Console bulanan'],
+    items: ['Semua isi paket Dasar', '3 perubahan per bulan', '1 artikel SEO per bulan', 'Laporan Search Console bulanan'],
   },
   {
     id: 'pro',
     name: 'Pro',
-    price: 'Rp 650.000',
+    price: 'Rp 350.000',
     note: 'Untuk usaha yang aktif berkembang',
-    items: ['Semua isi paket Tumbuh', '2 artikel SEO per bulan', '1 halaman baru per bulan', 'Optimasi kecepatan berkala', 'Respons prioritas'],
+    items: ['Semua isi paket Tumbuh', '5 perubahan per bulan', '2 artikel SEO per bulan', 'Optimasi kecepatan berkala', 'Respons prioritas'],
   },
 ];
+
+// Paket tambahan di luar tiga paket utama (urutan `packages` dipakai di banyak halaman, jangan disisipi).
+const baseExtraPackages = [
+  {
+    id: 'kartu',
+    name: 'Kartu Nama Digital',
+    price: 'Rp 500.000',
+    launch: { price: 'Rp 350.000' },
+    tagline: 'Satu layar ringkas berisi profil, tautan sosial, dan tombol WhatsApp.',
+    items: ['1 halaman singkat', 'Domain .my.id atau .web.id gratis 1 tahun', '1 email bisnis', 'Selesai 1–2 hari kerja'],
+  },
+  {
+    id: 'landing-plus',
+    name: 'Landing Page Plus',
+    price: 'Rp 1.750.000',
+    launch: { price: 'Rp 1.250.000' },
+    tagline: 'Landing page yang langsung disiapkan untuk ditemukan di Google.',
+    items: ['Semua isi Landing Page', 'Profil Bisnis Google disiapkan', '3 artikel SEO pertama', '3 putaran revisi'],
+  },
+  {
+    id: 'umkm-lengkap',
+    name: 'Paket UMKM Lengkap',
+    price: 'Rp 3.250.000',
+    launch: { price: 'Rp 2.250.000' },
+    tagline: 'Company Profile ditambah bekal tiga bulan pertama.',
+    items: ['Semua isi Company Profile (hingga 5 halaman)', 'Perawatan Dasar gratis 3 bulan', '2 artikel SEO pertama', 'Formulir pesanan ke Google Sheet'],
+  },
+  {
+    id: 'toko-pro',
+    name: 'Toko Online Pro',
+    prefix: 'Mulai',
+    price: 'Rp 7.500.000',
+    launch: { price: 'Rp 4.500.000' },
+    tagline: 'Toko dengan pembayaran otomatis dan ongkos kirim terintegrasi.',
+    items: ['Semua isi Toko Online', 'Payment gateway dan cek ongkir', 'Hingga 100 produk awal', 'Pelatihan pengelolaan toko'],
+  },
+];
+
+export const extraPackages = baseExtraPackages.map(({ launch: offer, ...pkg }) =>
+  launch.active ? { ...pkg, price: offer.price, normalPrice: pkg.price } : pkg,
+);
+
+export function extraPackageMessage(pkg) {
+  const price = pkg.prefix ? `${pkg.prefix.toLowerCase()} ${pkg.price}` : pkg.price;
+  return `Halo Pandoo Studio, saya tertarik dengan paket ${pkg.name} (${price}). Boleh minta info lebih lanjut?`;
+}
 
 export const addOns = [
   ['Halaman tambahan', 'Rp 150.000 / halaman'],

@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
-import { addOns, launch, maintenanceMessage, maintenancePlans, packages, specRows } from '@/lib/content';
+import { addOns, extraPackageMessage, extraPackages, launch, maintenanceMessage, maintenancePlans, packages, specRows } from '@/lib/content';
 import { waLink } from '@/lib/site';
 
 // Satu markup untuk dua tampilan: bertumpuk di HP, tabel sejajar (CSS subgrid) di desktop.
@@ -73,9 +73,44 @@ export default function Pricing() {
       </div>
 
       <div className="mt-20">
+        <h3 className="text-2xl font-bold tracking-[-0.03em]">Paket lain untuk kebutuhan berbeda</h3>
+        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+          Lebih ringkas, atau lebih lengkap dari tiga paket di atas. Pemesanan lewat WhatsApp.
+        </p>
+        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {extraPackages.map((p) => (
+            <article data-reveal key={p.id} className="flex flex-col rounded-2xl border border-line bg-white px-6 py-8">
+              <h4 className="text-lg font-semibold">{p.name}</h4>
+              <p className="mt-1 text-sm text-muted lg:min-h-20">{p.tagline}</p>
+              <p className="mt-6">
+                <span className="block h-5 text-sm text-muted">
+                  {p.prefix}
+                  {p.normalPrice && (
+                    <>
+                      {p.prefix && ' · '}
+                      Normal <s>{p.normalPrice}</s>
+                    </>
+                  )}
+                </span>
+                <span className="text-2xl font-bold tracking-[-0.04em] whitespace-nowrap tabular-nums">{p.price}</span>
+              </p>
+              <ul className="mt-6 flex-1 divide-y divide-line text-sm">
+                {p.items.map((item) => (
+                  <li key={item} className="py-3">{item}</li>
+                ))}
+              </ul>
+              <a href={waLink(extraPackageMessage(p))} target="_blank" rel="noopener noreferrer" className="btn btn-outline mt-6 w-full">
+                Tanya paket<span className="sr-only"> {p.name}</span>
+              </a>
+            </article>
+          ))}
+        </div>
+      </div>
+
+      <div className="mt-20">
         <h3 className="text-2xl font-bold tracking-[-0.03em]">Perawatan bulanan setelah website online</h3>
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
-          Opsional. Website tetap aktif, aman, dan terus diperbarui tanpa Anda harus mengurusnya sendiri. Bisa berhenti kapan saja.
+          Opsional. Website tetap aktif, aman, dan terus diperbarui tanpa Anda harus mengurusnya sendiri. Bisa berhenti kapan saja. Bayar 12 bulan sekaligus, gratis 2 bulan.
         </p>
         <div className="mt-8 grid gap-6 lg:grid-cols-3">
           {maintenancePlans.map((m) => {
