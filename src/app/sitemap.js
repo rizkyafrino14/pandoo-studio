@@ -13,9 +13,10 @@ export default function sitemap() {
       changeFrequency: 'monthly',
       priority: 0.8,
     })),
+    { url: `${site.url}/artikel`, lastModified: new Date('2026-12-09'), changeFrequency: 'monthly', priority: 0.6 },
     ...articleLinks.map((l) => ({
       url: `${site.url}${l.href}`,
-      lastModified: new Date('2026-12-09'),
+      lastModified: new Date(l.date),
       changeFrequency: 'yearly',
       priority: 0.6,
     })),

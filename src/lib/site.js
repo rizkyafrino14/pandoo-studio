@@ -42,8 +42,26 @@ export const navLinks = [
 ];
 
 export const articleLinks = [
-  { href: '/artikel/kenapa-umkm-perlu-website', label: 'Kenapa UMKM Perlu Website' },
+  {
+    href: '/artikel/kenapa-umkm-perlu-website',
+    label: 'Kenapa UMKM Perlu Website',
+    desc: 'Instagram bagus untuk promosi, tetapi bukan milik Anda. Ini alasan usaha tetap perlu website sendiri.',
+    date: '2026-12-09',
+  },
 ];
+
+// Menu header. Item dengan `children` tampil sebagai menu turun di desktop dan sebagai daftar di HP.
+export const navMenu = navLinks.map((l) =>
+  l.label === 'Tentang Kami'
+    ? {
+        ...l,
+        children: [
+          { href: '/#tentang', label: 'Tentang Pandoo', desc: 'Siapa kami dan cara kami bekerja' },
+          { href: '/artikel', label: 'Artikel', desc: 'Panduan website untuk UMKM dan bisnis lokal' },
+        ],
+      }
+    : l,
+);
 
 export const serviceLinks = [
   { href: '/jasa-website-umkm', label: 'Jasa Website UMKM' },
