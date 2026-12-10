@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Check, Search } from 'lucide-react';
 import DemoFrame from './DemoFrame';
-import { launch, packages, projects } from '@/lib/content';
+import { featuredProjects, launch, packages, portfolioCategories, projects } from '@/lib/content';
 import { site, waLink } from '@/lib/site';
 
 const stepNames = ['Desain', 'Paket', 'Data usaha', 'Kirim'];
@@ -148,6 +148,7 @@ function Choice({ name, value, checked, onChange, children }) {
 export default function OrderWizard() {
   const [step, setStep] = useState(0);
   const [design, setDesign] = useState('');
+  const [filter, setFilter] = useState('Semua');
   const [packageId, setPackageId] = useState('');
   const [data, setData] = useState({ nama: '', usaha: '', wa: '', domain: '', email: '', catatan: '' });
   const [agreed, setAgreed] = useState(false);
@@ -162,6 +163,9 @@ export default function OrderWizard() {
 
   const chosenDesign = [...projects, custom].find((p) => p.id === design);
   const pkg = packages.find((p) => p.id === packageId);
+  // "Semua" hanya menampilkan enam terbaik; desain yang sudah dipilih tetap terlihat.
+  const shown = filter === 'Semua' ? featuredProjects : projects.filter((p) => p.categories.includes(filter));
+  const designs = chosenDesign && chosenDesign !== custom && !shown.includes(chosenDesign) ? [chosenDesign, ...shown] : shown;
   const cut = pkg ? discountOf(promo, basePrice(pkg)) : 0;
 
   const applyCode = async () => {
@@ -299,7 +303,14 @@ export default function OrderWizard() {
           {step === 0 && (
             <fieldset className="mt-6 grid gap-5 sm:grid-cols-2">
               <legend className="sr-only">Desain website</legend>
-              {projects.map((p) => (
+              <div role="group" aria-label="Filter kategori desain" className="flex flex-wrap gap-2 sm:col-span-2">
+                {portfolioCategories.map((c) => (
+                  <button key={c} type="button" aria-pressed={filter === c} onClick={() => setFilter(c)} className={`min-h-10 cursor-pointer rounded-lg px-4 text-sm font-semibold ${filter === c ? 'bg-ink text-white' : 'bg-mist text-muted hover:text-ink'}`}>
+                    {c}
+                  </button>
+                ))}
+              </div>
+              {designs.map((p) => (
                 <div key={p.id}>
                   <Choice name="desain" value={p.id} checked={design === p.id} onChange={chooseDesign}>
                     <DemoFrame id={p.id} title={`Pratinjau desain ${p.name}`} />

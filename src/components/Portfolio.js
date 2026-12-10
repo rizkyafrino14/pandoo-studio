@@ -4,13 +4,13 @@ import { useRef, useState } from 'react';
 import Link from 'next/link';
 import { ArrowRight, X } from 'lucide-react';
 import DemoFrame from './DemoFrame';
-import { portfolioCategories, projects } from '@/lib/content';
+import { featuredProjects, portfolioCategories, projects } from '@/lib/content';
 
 export default function Portfolio() {
   const [filter, setFilter] = useState('Semua');
   const [active, setActive] = useState(null);
   const dialogRef = useRef(null);
-  const visible = projects.filter((p) => filter === 'Semua' || p.categories.includes(filter));
+  const visible = filter === 'Semua' ? featuredProjects : projects.filter((p) => p.categories.includes(filter));
 
   // <dialog> bawaan browser sudah menangani fokus dan tombol Esc.
   const open = (project) => {

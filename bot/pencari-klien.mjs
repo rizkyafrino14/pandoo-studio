@@ -28,7 +28,10 @@ const DATA = process.env.DATA_FILE || join(dir, 'data', 'prospek.json');
 export const JENIS = {
   klinik: [['amenity=dentist', 'amenity=clinic'], 'klinik-gigi'],
   kafe: [['amenity=cafe'], 'kopi-senja'],
-  restoran: [['amenity=restaurant'], 'kopi-senja'],
+  restoran: [['amenity=restaurant'], 'restoran-sagara'],
+  salon: [['shop=beauty', 'leisure=spa'], 'spa-ayu'],
+  properti: [['office=estate_agent'], 'properti-griya'],
+  travel: [['shop=travel_agency'], 'travel-safar'],
   katering: [['craft=caterer', 'shop=caterer'], 'katering-bu-sari'],
   barbershop: [['shop=hairdresser'], 'barbershop-rapi'],
   bimbel: [['amenity=prep_school', 'amenity=language_school'], 'bimbel-cerdas'],

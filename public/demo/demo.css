@@ -8,3 +8,21 @@ ul { list-style: none; }
 .pd a { padding: 7px 14px; border-radius: 6px; border: 1px solid rgb(255 255 255 / .3); }
 .pd a.go { background: #fff; border-color: #fff; color: #070b16; }
 .embed .pd { display: none; }
+
+/* Berlaku untuk semua demo: aman di layar kecil dan menu HP. */
+img { max-width: 100%; }
+h1, h2, h3 { overflow-wrap: break-word; }
+.btn { transition: transform .2s, filter .2s; text-align: center; }
+.btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
+.top { position: relative; }
+.menu-hp { display: none; margin-left: auto; width: 44px; height: 44px; border: 0; border-radius: 8px; background: none; color: inherit; font-size: 24px; cursor: pointer; }
+@media (max-width: 800px) {
+  .menu-hp { display: block; }
+  .top.buka ul { display: flex; flex-direction: column; gap: 0; position: absolute; left: 0; right: 0; top: 100%; z-index: 15; padding: 8px 24px 16px; background: #fff; color: #17202a; box-shadow: 0 24px 40px -20px rgb(0 0 0 / .4); }
+  .top.buka ul a { display: block; padding: 12px 0; }
+}
+@media (max-width: 600px) {
+  .top > .btn { display: none; }
+  .wrap { padding-left: 18px; padding-right: 18px; }
+}
+@media (max-width: 380px) { h1 { font-size: 32px !important; } }

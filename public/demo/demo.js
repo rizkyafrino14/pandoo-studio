@@ -5,6 +5,21 @@ document.addEventListener('click', (e) => {
   if (e.target.closest('a[href="#"]')) e.preventDefault();
 });
 
+// Tombol menu untuk layar kecil.
+document.addEventListener('DOMContentLoaded', () => {
+  const atas = document.querySelector('.top');
+  if (!atas || !atas.querySelector('ul')) return;
+  const tombol = document.createElement('button');
+  tombol.className = 'menu-hp';
+  tombol.type = 'button';
+  tombol.textContent = '\u2630';
+  tombol.setAttribute('aria-label', 'Buka menu');
+  tombol.setAttribute('aria-expanded', 'false');
+  tombol.addEventListener('click', () => tombol.setAttribute('aria-expanded', atas.classList.toggle('buka')));
+  atas.append(tombol);
+  atas.querySelector('ul').addEventListener('click', () => atas.classList.remove('buka'));
+});
+
 // ?nama=... mengganti nama usaha contoh dengan nama calon klien, mis. /demo/klinik-gigi?nama=Klinik+Sehat
 // Nama yang lebih panjang ditulis lebih dulu.
 const NAMA_CONTOH = {
@@ -16,6 +31,10 @@ const NAMA_CONTOH = {
   'katering-bu-sari': ['Katering Bu Sari'],
   'klinik-gigi': ['Klinik Gigi Senyum Sehat', 'Senyum Sehat'],
   'kopi-senja': ['Kopi Senja Nusantara', 'Kopi Senja', 'KOPI SENJA'],
+  'restoran-sagara': ['Sagara Dining'],
+  'spa-ayu': ['Ayu Beauty Care', 'Ayu Beauty'],
+  'properti-griya': ['Griya Asri Properti', 'Griya Asri'],
+  'travel-safar': ['Safar Berkah Tour', 'Safar Berkah'],
 };
 
 document.addEventListener('DOMContentLoaded', () => {

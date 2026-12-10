@@ -14,86 +14,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/demo/demo.css">
+<link rel="stylesheet" href="/demo/tema.css">
 <script src="/demo/demo.js"></script>
-<style>
-body { font: 400 17px/1.65 Poppins, system-ui, sans-serif; color: #1c2541; background: #fff; }
-h1, h2 { font-weight: 700; line-height: 1.15; }
-h1 { font-size: 56px; } h2 { font-size: 36px; }
-.top { display: flex; justify-content: space-between; align-items: center; height: 84px; }
-.top b { font-size: 20px; color: #3a56d4; } .top ul { display: flex; gap: 30px; font-weight: 600; }
-.btn { display: inline-block; background: #3a56d4; color: #fff; font-weight: 600; padding: 14px 26px; border-radius: 12px; }
-.btn.alt { background: #ffc93c; color: #1c2541; }
-.hero { background: #eef1ff; }
-.hero .wrap { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center; padding-top: 72px; padding-bottom: 72px; }
-.hero p { margin: 20px 0 30px; max-width: 470px; }
-.hero em { font-style: normal; color: #3a56d4; }
-.stat { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.stat div { background: #fff; border-radius: 16px; padding: 26px; box-shadow: 0 18px 36px -24px rgb(58 86 212 / .6); }
-.stat b { display: block; font-size: 38px; color: #3a56d4; line-height: 1.1; }
-.stat div:nth-child(2) { background: #ffc93c; } .stat div:nth-child(2) b { color: #1c2541; }
-section { padding: 84px 0; }
-.kelas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 36px; }
-.kelas div { border: 1px solid #dfe4fb; border-radius: 16px; padding: 24px; }
-.kelas h3 { font-size: 18px; } .kelas small { color: #6a7399; display: block; margin: 4px 0 14px; }
-.kelas strong { color: #3a56d4; }
-.jadwal { background: #1c2541; color: #fff; }
-.jadwal table { width: 100%; border-collapse: collapse; margin-top: 32px; }
-.jadwal th, .jadwal td { text-align: left; padding: 16px 12px; border-bottom: 1px solid rgb(255 255 255 / .18); }
-.jadwal th { font-weight: 600; color: #ffc93c; }
-.daftar { text-align: center; }
-.daftar p { margin: 14px auto 28px; max-width: 480px; color: #55608a; }
-footer { border-top: 1px solid #e6e9f8; padding: 28px 0; font-size: 14px; color: #6a7399; }
-@media (max-width: 800px) {
-  h1 { font-size: 36px; } .top ul { display: none; }
-  .hero .wrap, .kelas { grid-template-columns: 1fr; }
-  .jadwal table { font-size: 14px; } .jadwal th, .jadwal td { padding: 12px 6px; }
-}
-</style>
+<style>:root { --judul: 'Poppins'; --teks: 'Poppins'; --tinta:#1c2541; --dasar:#fff; --lembut:#eef1ff; --gelap:#1c2541; --kartu:#fff; --aksen:#3a56d4; --di-aksen:#fff; --lengkung:12px; }</style>
 </head>
 <body>
 <div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/#portofolio">Kembali</a><a class="go" href="/pesan?desain=bimbel-cerdas">Pesan desain ini</a></nav></div>
-
-<div class="wrap top"><b>Cerdas Mandiri</b><ul><li><a href="#">Program</a></li><li><a href="#">Jadwal</a></li><li><a href="#">Daftar</a></li></ul><a class="btn" href="#">Daftar</a></div>
-
-<div class="hero"><div class="wrap">
-  <div>
-    <h1>Belajar jadi <em>lebih paham,</em> bukan sekadar hafal.</h1>
-    <p>Bimbingan belajar SD sampai SMA dengan kelas kecil maksimal 8 siswa. Orang tua menerima laporan perkembangan tiap bulan.</p>
-    <a class="btn alt" href="#">Coba kelas gratis</a>
-  </div>
-  <div class="stat">
-    <div><b>8</b>siswa per kelas</div><div><b>12 th</b>pengalaman mengajar</div>
-    <div><b>SD–SMA</b>semua jenjang</div><div><b>Gratis</b>kelas percobaan</div>
-  </div>
-</div></div>
-
-<section><div class="wrap">
-  <h2>Program belajar</h2>
-  <div class="kelas">
-    <div><h3>SD</h3><small>Kelas 1–6</small>Calistung, matematika dasar, bahasa Inggris.<br><br><strong>Rp 250.000 / bulan</strong></div>
-    <div><h3>SMP</h3><small>Kelas 7–9</small>Matematika, IPA, persiapan ujian sekolah.<br><br><strong>Rp 350.000 / bulan</strong></div>
-    <div><h3>SMA</h3><small>Kelas 10–12</small>Mapel inti dan persiapan UTBK.<br><br><strong>Rp 450.000 / bulan</strong></div>
-    <div><h3>Privat</h3><small>Semua jenjang</small>Jadwal fleksibel, di rumah atau daring.<br><br><strong>Rp 120.000 / sesi</strong></div>
-  </div>
-</div></section>
-
-<section class="jadwal"><div class="wrap">
-  <h2>Jadwal kelas</h2>
-  <table>
-    <tr><th>Hari</th><th>Jam</th><th>Kelas</th></tr>
-    <tr><td>Senin & Rabu</td><td>15.00–16.30</td><td>SD 4–6</td></tr>
-    <tr><td>Selasa & Kamis</td><td>16.00–17.30</td><td>SMP</td></tr>
-    <tr><td>Selasa & Kamis</td><td>18.30–20.00</td><td>SMA</td></tr>
-    <tr><td>Sabtu</td><td>09.00–11.00</td><td>Privat & remedial</td></tr>
-  </table>
-</div></section>
-
-<section class="daftar"><div class="wrap">
-  <h2>Mulai dengan kelas percobaan</h2>
-  <p>Anak mencoba satu pertemuan tanpa biaya, lalu orang tua memutuskan.</p>
-  <a class="btn" href="#">Daftar via WhatsApp</a>
-</div></section>
-
-<footer><div class="wrap">© Bimbel Cerdas Mandiri · Contoh desain, data fiktif</div></footer>
+<header class="wrap top"><b>Cerdas Mandiri</b><ul><li><a href="#isi">Program</a></li><li><a href="#isi">Jadwal</a></li><li><a href="#isi">Daftar</a></li></ul><a class="btn" href="#">Daftar</a></header>
+<div class="hero-belah"><div class="wrap"><div><h1>Belajar jadi lebih paham, bukan sekadar hafal.</h1><p class="lead">Bimbingan belajar SD sampai SMA dengan kelas kecil. Orang tua menerima laporan perkembangan tiap bulan.</p><div class="aksi"><a class="btn" href="#">Coba kelas gratis</a><a class="btn garis" href="#isi">Lihat program</a></div></div><figure><img src="/demo/img/bimbel-1.webp" alt="Pengajar mendampingi siswi belajar di meja" fetchpriority="high"></figure></div></div>
+<main id="isi">
+<div class="fakta"><div><b>8</b><span>siswa per kelas</span></div><div><b>SD–SMA</b><span>semua jenjang</span></div><div><b>1×</b><span>laporan tiap bulan</span></div><div><b>Gratis</b><span>kelas percobaan</span></div></div>
+<section class="alt"><div class="wrap"><div class="kepala"><h2>Program dan biaya</h2><p>Biaya per bulan, dua pertemuan seminggu.</p></div><ul class="daftar"><li><div><b>SD</b><small>Calistung, matematika, bahasa Inggris</small></div><strong>Rp 250.000</strong></li><li><div><b>SMP</b><small>Matematika, IPA, persiapan ujian</small></div><strong>Rp 350.000</strong></li><li><div><b>SMA</b><small>Mapel inti dan persiapan UTBK</small></div><strong>Rp 450.000</strong></li><li><div><b>Privat</b><small>Di rumah atau daring</small></div><strong>Rp 120.000 / sesi</strong></li></ul></div></section>
+<section class=""><div class="wrap dua"><figure><img src="/demo/img/bimbel-2.webp" alt="Pengajar memeriksa pekerjaan siswa di laptop" loading="lazy"></figure><div><h2>Mulai dari mana anak berada</h2><ol class="langkah"><li><div><b>Kelas percobaan</b><br>Satu pertemuan tanpa biaya.</div></li><li><div><b>Pemetaan</b><br>Kami cek bagian yang belum dikuasai.</div></li><li><div><b>Belajar terarah</b><br>Materi disesuaikan, lalu dilaporkan.</div></li></ol></div></div></section>
+<section class="ajak gelap"><div class="wrap"><h2>Mulai dengan kelas percobaan</h2><p>Anak mencoba satu pertemuan, lalu orang tua yang memutuskan.</p><div class="aksi"><a class="btn" href="#">Daftar via WhatsApp</a></div></div></section>
+</main>
+<footer><div class="wrap">© Bimbel Cerdas Mandiri · Contoh desain, data fiktif · Foto: sofatutor, Centre for Ageing Better / Unsplash</div></footer>
 </body>
 </html>

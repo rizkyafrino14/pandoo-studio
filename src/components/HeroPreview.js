@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import DemoFrame from './DemoFrame';
-import { projects } from '@/lib/content';
+import { featuredProjects as projects } from '@/lib/content';
 
 // Satu desain ditampilkan di dua layar: laptop (diam, menggulir saat disorot) dan ponsel (menggulir pelan).
 export default function HeroPreview() {

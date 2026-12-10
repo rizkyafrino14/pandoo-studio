@@ -152,7 +152,55 @@ export const projects = [
     solution: 'Katalog kain berharga dengan keranjang, ongkos kirim sesuai kota, dan pembayaran QRIS atau transfer.',
     results: ['Target skor PageSpeed mobile 90+', 'Pembeli memilih kain tanpa harus bertanya', 'Ongkos kirim terlihat sebelum bayar'],
   },
+  {
+    id: 'restoran-sagara',
+    tab: 'Restoran',
+    packageId: 'company',
+    name: 'Sagara Dining',
+    type: 'Company Profile Restoran, Menu & Reservasi',
+    categories: ['UMKM', 'Company Profile'],
+    challenge: 'Tamu menanyakan menu, harga, dan ketersediaan ruang privat berulang kali lewat telepon.',
+    solution: 'Menu berharga, informasi ruang privat, dan tombol reservasi yang mengisi pesan WhatsApp.',
+    results: ['Target skor PageSpeed mobile 90+', 'Menu terbaca sebelum tamu datang', 'Reservasi cukup dari satu tombol'],
+  },
+  {
+    id: 'spa-ayu',
+    tab: 'Kecantikan',
+    packageId: 'landing',
+    name: 'Ayu Beauty Care',
+    type: 'Landing Page Perawatan, Harga & Booking',
+    categories: ['UMKM', 'Landing Page'],
+    challenge: 'Daftar perawatan hanya berupa foto brosur, dan jadwal diatur lewat chat yang panjang.',
+    solution: 'Satu halaman berisi perawatan, harga, jam buka, dan booking via WhatsApp.',
+    results: ['Target skor PageSpeed mobile 90+', 'Harga jelas sejak awal', 'Booking lebih ringkas'],
+  },
+  {
+    id: 'properti-griya',
+    tab: 'Properti',
+    packageId: 'company',
+    name: 'Griya Asri Properti',
+    type: 'Profil Pengembang, Pilihan Unit & Jadwal Survei',
+    categories: ['Company Profile'],
+    challenge: 'Calon pembeli sulit membandingkan tipe unit karena brosur tersebar dan cepat usang.',
+    solution: 'Katalog tipe rumah dengan spesifikasi, alur pembelian, dan tombol jadwal survei.',
+    results: ['Target skor PageSpeed mobile 90+', 'Semua tipe dalam satu tautan', 'Survei dijadwalkan dari satu tombol'],
+  },
+  {
+    id: 'travel-safar',
+    tab: 'Travel umrah',
+    packageId: 'company',
+    name: 'Safar Berkah Tour',
+    type: 'Profil Biro Perjalanan & Paket Keberangkatan',
+    categories: ['Company Profile'],
+    challenge: 'Calon jamaah ingin tahu jadwal, hotel, dan biaya sebelum mau datang ke kantor.',
+    solution: 'Paket keberangkatan, alur pendaftaran, dan konsultasi via WhatsApp dalam satu situs.',
+    results: ['Target skor PageSpeed mobile 90+', 'Biaya dan jadwal terbaca jelas', 'Konsultasi langsung dari halaman paket'],
+  },
 ];
+
+// Enam desain terbaik yang tampil di "Semua", beranda, dan awal formulir. Urutan di sini = urutan tampil.
+const featuredIds = ['klinik-gigi', 'kopi-senja', 'restoran-sagara', 'anyam-rumah', 'properti-griya', 'barbershop-rapi'];
+export const featuredProjects = featuredIds.map((id) => projects.find((p) => p.id === id));
 
 // Urutan baris tabel paket. Setiap paket wajib mengisi semua kunci ini di `specs`.
 export const specRows = [
