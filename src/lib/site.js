@@ -44,6 +44,30 @@ export const navLinks = [
 // Urutan: terbaru di atas. Kartu pratinjau di menu header memakai artikel pertama.
 export const articleLinks = [
   {
+    href: '/artikel/info-wajib-website-usaha',
+    label: '5 Info Wajib di Website Usaha',
+    title: '5 Info Wajib di Website Usaha agar Pembeli Tidak Ragu',
+    desc: 'Harga, jam buka, lokasi, foto dan ulasan, serta cara memesan, lengkap dengan contohnya.',
+    date: '2026-12-10',
+    image: { src: '/images/artikel/info-wajib.webp', alt: 'Ruang duduk sebuah kedai kopi' },
+  },
+  {
+    href: '/artikel/daftar-usaha-di-google',
+    label: 'Daftarkan Usaha di Google',
+    title: 'Cara Mendaftarkan Usaha di Google agar Muncul di Maps',
+    desc: 'Langkah mendaftar Profil Bisnis Google secara gratis dan cara merawatnya.',
+    date: '2026-12-10',
+    image: { src: '/images/artikel/daftar-google.webp', alt: 'Pintu masuk sebuah kedai' },
+  },
+  {
+    href: '/artikel/domain-dan-hosting',
+    label: 'Domain dan Hosting',
+    title: 'Domain dan Hosting: Apa Bedanya dan Apa yang Perlu Dicek',
+    desc: 'Bedanya apa, cara memilih nama domain, dan yang perlu dipastikan sebelum membayar.',
+    date: '2026-12-10',
+    image: { src: '/images/artikel/domain-hosting.webp', alt: 'Toko kerajinan anyaman dengan produk di rak' },
+  },
+  {
     href: '/artikel/biaya-membuat-website-umkm',
     label: 'Biaya Membuat Website untuk UMKM',
     title: 'Berapa Biaya Membuat Website untuk UMKM? Ini Rinciannya',
@@ -86,7 +110,7 @@ const aboutMenu = [
     desc: 'Panduan website untuk UMKM dan bisnis lokal',
     heading: 'Artikel terbaru',
     links: [
-      ...articleLinks.map((a) => ({ href: a.href, label: a.label, desc: a.desc, icon: 'file' })),
+      ...articleLinks.slice(0, 3).map((a) => ({ href: a.href, label: a.label, desc: a.desc, icon: 'file' })),
       { href: '/artikel', label: 'Lihat semua artikel', desc: 'Panduan singkat tanpa istilah rumit', icon: 'book' },
     ],
     preview: {
