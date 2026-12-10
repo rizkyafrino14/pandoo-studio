@@ -22,6 +22,10 @@ Bot hanya hidup selama perintah itu berjalan di komputer Anda.
 | `/lihat 3` | Buka satu calon |
 | `/followup` | Yang belum membalas setelah 3 hari (sekali saja) |
 
+## Menampilkan desain
+
+Tautan demo menampilkan gambar pratinjau di WhatsApp. Tombol **Gambar demo untuk dikirim** membuat foto demo berisi nama usaha calon klien (memakai Microsoft Edge di komputer ini); bagikan foto itu ke WhatsApp, karena tautan WhatsApp tidak bisa melampirkan gambar otomatis.
+
 ## Batasan
 
 - Data OpenStreetMap di Indonesia belum lengkap, terutama nomor telepon. `/tambah` dari Google Maps biasanya lebih berhasil.

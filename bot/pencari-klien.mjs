@@ -3,7 +3,10 @@
 // ia menyiapkan tautan WhatsApp, dan Anda sendiri yang menekan kirim.
 // Jalankan: node bot/pencari-klien.mjs   (cara pasang: bot/README.md)
 
-import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
+import { execFile } from 'node:child_process';
+import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { promisify } from 'node:util';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -67,6 +70,20 @@ export function pesanAwal(p) {
   const nama = process.env.NAMA_PENGIRIM || 'tim';
   return `Halo, saya ${nama} dari Pandoo Studio. Saya menemukan ${p.nama} dan sepertinya belum punya website. Saya coba buatkan contoh tampilannya dengan nama usaha Bapak/Ibu: ${tautanDemo(p)}\n\nIsi dan harganya masih contoh. Gratis dilihat dan tidak harus pesan. Kalau tidak berminat, abaikan saja, saya tidak akan menghubungi lagi.`;
 }
+// Foto demo (ukuran HP) dengan nama usaha calon klien, untuk dikirim sebagai gambar di WhatsApp.
+const EDGE = 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+export async function fotoDemo(p) {
+  const file = join(tmpdir(), `pandoo-demo-${p.id}.png`);
+  rmSync(file, { force: true });
+  await promisify(execFile)(
+    process.env.EDGE_PATH || EDGE,
+    ['--headless=new', '--disable-gpu', '--hide-scrollbars', `--user-data-dir=${join(tmpdir(), 'pandoo-edge')}`,
+      '--window-size=540,960', '--force-device-scale-factor=2', '--virtual-time-budget=8000', `--screenshot=${file}`, tautanDemo(p)],
+    { timeout: 60000 },
+  );
+  return readFileSync(file);
+}
+
 const pesanLanjut = (p) =>
   `Halo, saya menindaklanjuti pesan soal contoh website untuk ${p.nama}. Kalau belum perlu, tidak apa-apa, cukup abaikan. Terima kasih.`;
 
@@ -82,6 +99,7 @@ function kartu(p, teks = pesanAwal(p)) {
   if (p.hp && bisaWa(p.hp) && p.status !== 'tolak') {
     tombol[0].push({ text: 'Buka WhatsApp', url: `https://wa.me/${p.hp}?text=${encodeURIComponent(teks)}` });
   }
+  tombol.push([{ text: 'Gambar demo untuk dikirim', callback_data: `g:${p.id}` }]);
   tombol.push(['dihubungi', 'balas', 'deal', 'tolak'].map((s) => ({ text: STATUS[s], callback_data: `s:${s}:${p.id}` })));
   return { text: baris.filter(Boolean).join('\n'), reply_markup: { inline_keyboard: tombol } };
 }
@@ -303,7 +321,24 @@ async function jalankan() {
           continue;
         }
         if (u.callback_query) {
-          const [, status, id] = u.callback_query.data.split(':');
+          const [jenisTombol, status, id] = u.callback_query.data.split(':');
+          if (jenisTombol === 'g') {
+            await api('answerCallbackQuery', { callback_query_id: u.callback_query.id, text: 'Membuat gambar…' });
+            const p = load().prospek.find((x) => x.id === Number(status));
+            const chatId = u.callback_query.message.chat.id;
+            try {
+              const isi = new FormData();
+              isi.set('chat_id', String(chatId));
+              isi.set('caption', `Contoh untuk ${p.nama}. Simpan atau bagikan ke WhatsApp.`);
+              isi.set('photo', new Blob([await fotoDemo(p)], { type: 'image/png' }), 'demo.png');
+              const res = await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, { method: 'POST', body: isi, signal: AbortSignal.timeout(60000) });
+              if (!res.ok) throw new Error(`sendPhoto: ${res.status}`);
+            } catch (galat) {
+              console.error(galat.message);
+              await api('sendMessage', { chat_id: chatId, text: 'Gambar gagal dibuat. Buka "Lihat demo" lalu ambil tangkapan layar sendiri.' });
+            }
+            continue;
+          }
           await api('answerCallbackQuery', { callback_query_id: u.callback_query.id, text: ubahStatus(status, id) });
         } else if (u.message.text && chat.type === 'private') {
           await tangani(u.message.text, (isi) =>
