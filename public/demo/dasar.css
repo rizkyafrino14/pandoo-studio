@@ -1,0 +1,53 @@
+/* Pola dasar yang dipakai demo. Warna, huruf, dan susunan diatur di tiap halaman. */
+html { scroll-behavior: smooth; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+figure { overflow: hidden; min-width: 0; }
+h1, h2, h3 { line-height: 1.12; text-wrap: balance; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 84px; }
+.top ul { display: flex; gap: 30px; }
+.btn { display: inline-block; white-space: nowrap; }
+section { padding: 96px 0; }
+.aksi { display: flex; flex-wrap: wrap; gap: 12px; }
+.kepala { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px 48px; margin-bottom: 40px; }
+.dua { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center; }
+.tiga { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.empat { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.catatan { font-size: 12px; opacity: .65; margin-top: 18px; }
+cite { display: block; font-style: normal; font-size: 13px; font-weight: 700; opacity: .7; margin-top: 16px; }
+
+details { border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent); }
+summary { display: flex; justify-content: space-between; gap: 16px; list-style: none; cursor: pointer; padding: 22px 0; font-weight: 700; font-size: 17px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-size: 22px; line-height: 1.2; opacity: .6; }
+details[open] summary::after { content: "\2212"; }
+details p { padding-bottom: 22px; opacity: .75; max-width: 580px; }
+
+/* Logo layanan */
+.merk { display: flex; flex-wrap: wrap; gap: 14px; }
+.merk a { display: block; width: 158px; height: 66px; overflow: hidden; background: #fff; border: 1px solid rgb(0 0 0 / .08); border-radius: 14px; padding: 17px 22px; transition: transform .2s; }
+.merk a:hover { transform: translateY(-3px); }
+.merk img { object-fit: contain; }
+.merk a.penuh { padding: 0; border: 0; background: #ee4d2d; }
+.merk a.penuh img { object-fit: cover; }
+
+footer { padding: 72px 0 32px; font-size: 14px; }
+.kolom { display: grid; grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)); gap: 32px; }
+.kolom b { display: block; font-size: 22px; line-height: 1.3; margin-bottom: 10px; }
+.kolom h3 { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 12px; }
+.kolom p, .kolom a { opacity: .75; }
+.kolom a { display: block; padding: 4px 0; }
+.hak { margin-top: 40px; padding-top: 20px; border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent); font-size: 12px; opacity: .65; }
+
+@media (max-width: 900px) {
+  .dua { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .tiga, .empat { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kolom { grid-template-columns: 1fr 1fr; }
+  .kolom > div:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 800px) { .top ul { display: none; } }
+@media (max-width: 600px) {
+  section { padding: 64px 0; }
+  .tiga { grid-template-columns: minmax(0, 1fr); }
+  .empat { gap: 12px; }
+  .merk a { width: 140px; height: 60px; }
+}

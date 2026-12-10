@@ -12,105 +12,68 @@
 <meta property="og:image:height" content="630">
 <title>Demo Desain: Kopi Senja Nusantara</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/demo/demo.css">
-<link rel="stylesheet" href="/demo/lengkap.css">
+<link rel="stylesheet" href="/demo/dasar.css">
 <script src="/demo/demo.js"></script>
 <style>
-body { font: 400 17px/1.65 'Work Sans', system-ui, sans-serif; color: #f4e6d0; background: #24150e; }
-h1, h2 { font-family: Fraunces, Georgia, serif; font-weight: 500; line-height: 1.02; }
-h1 { font-size: 84px; letter-spacing: -.02em; } h2 { font-size: 44px; }
-em { font-weight: 400; color: #e8a15f; }
-.top { display: flex; justify-content: space-between; align-items: center; height: 88px; border-bottom: 1px solid #4a3426; }
-.top b { letter-spacing: .08em; } .top ul { display: flex; gap: 32px; }
-.btn { display: inline-block; background: #e8a15f; color: #24150e; font-weight: 600; padding: 15px 28px; border-radius: 999px; }
-.hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; padding-top: 72px; padding-bottom: 88px; }
-.hero p { max-width: 440px; margin: 28px 0 36px; color: #d8c4a8; }
-.cup { justify-self: center; width: 100%; max-width: 440px; height: 540px; object-fit: cover; object-position: 50% 40%; border-radius: 220px 220px 18px 18px; display: block; }
-.menu { background: #f4e6d0; color: #2c1a10; padding: 88px 0; }
-.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 72px; margin-top: 40px; }
-.cols h3 { font: italic 400 26px Fraunces, serif; border-bottom: 2px solid #2c1a10; padding-bottom: 10px; }
-.cols li { display: flex; align-items: baseline; gap: 12px; padding: 14px 0; }
-.cols li i { flex: 1; border-bottom: 2px dotted #b99d7c; }
-.cols small { display: block; color: #7a6149; }
-.biji { padding: 96px 0; }
-.asal { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 40px; border-top: 1px solid #4a3426; }
-.asal div { padding: 28px 28px 0 0; } .asal b { font: 500 30px Fraunces, serif; color: #e8a15f; display: block; }
-.outlet { background: #a8481f; color: #fff4e6; padding: 80px 0; }
-.outlet ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 36px; }
-.outlet li { border: 1px solid rgb(255 255 255 / .4); border-radius: 16px; padding: 24px; }
-.outlet a { display: inline-block; margin-top: 16px; font-weight: 600; border-bottom: 2px solid; }
-footer { padding: 36px 0; font-size: 14px; color: #b49c80; }
-@media (max-width: 800px) {
-  h1 { font-size: 48px; } .top ul { display: none; }
-  .hero, .cols, .asal, .outlet ul { grid-template-columns: 1fr; }
-  .cup { height: 380px; border-radius: 160px 160px 14px 14px; }
-}
+:root { --kopi: #1c120c; --susu: #f6ecdd; --karamel: #d08a4a; }
+body { font: 400 16px/1.7 'Work Sans', system-ui, sans-serif; background: var(--susu); color: var(--kopi); }
+h1, h2, h3, .top b { font-family: Fraunces, Georgia, serif; font-weight: 500; }
+h2 { font-size: clamp(32px, 4.2vw, 52px); }
+em { font-weight: 400; color: var(--karamel); }
+.btn { background: var(--karamel); color: #1c120c; font-weight: 600; padding: 14px 28px; border-radius: 999px; }
+.btn.garis { background: none; color: var(--susu); box-shadow: inset 0 0 0 1px rgb(246 236 221 / .45); }
+.sampul { position: relative; isolation: isolate; color: var(--susu); text-align: center; }
+.sampul > img { position: absolute; inset: 0; z-index: -2; }
+.sampul::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgb(28 18 12 / .82), rgb(28 18 12 / .55) 45%, rgb(28 18 12 / .9)); }
+.top b { font-size: 26px; } .top { border-bottom: 1px solid rgb(246 236 221 / .2); }
+.tengah { padding: 120px 0 150px; } h1 { font-size: clamp(46px, 8vw, 104px); line-height: 1.02; letter-spacing: -.02em; }
+.tengah p { max-width: 520px; margin: 24px auto 36px; color: #e6d6bd; font-size: 18px; }
+.tengah .aksi { justify-content: center; }
+.papan { background: #fffaf1; border-radius: 28px; padding: clamp(28px, 5vw, 64px); margin-top: -72px; position: relative; box-shadow: 0 40px 70px -50px rgb(28 18 12 / .6); }
+.papan h2 { text-align: center; } .papan > p { text-align: center; opacity: .7; margin: 8px 0 40px; }
+.cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 64px; }
+.cols h3 { font: italic 400 26px Fraunces, serif; color: #9a5a24; border-bottom: 1px solid #dcc9ab; padding-bottom: 10px; }
+.cols li { display: flex; align-items: baseline; gap: 10px; padding: 16px 0; }
+.cols li i { flex: 1; border-bottom: 2px dotted #cdb590; } .cols li b { font-weight: 600; }
+.cols small { display: block; color: #8a7258; font-size: 13px; }
+.trio { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 16px; } .trio figure { height: clamp(240px, 36vw, 460px); border-radius: 20px; } .trio figure:nth-child(2) { margin-top: 40px; }
+.biji { background: var(--kopi); color: var(--susu); }
+.asal { border: 1px solid rgb(246 236 221 / .18); border-radius: 22px; padding: 32px; }
+.asal small { color: var(--karamel); font-weight: 600; letter-spacing: .16em; text-transform: uppercase; font-size: 11px; } .asal h3 { font-size: 34px; margin: 8px 0 12px; } .asal p { color: #cdb99a; }
+.toko figure { height: 230px; border-radius: 20px; margin-bottom: 18px; } .toko h3 { font-size: 24px; } .toko p { opacity: .75; } .toko a { display: inline-block; margin-top: 10px; font-weight: 600; color: #9a5a24; border-bottom: 2px solid; }
+.pesan { background: #ecdcc2; text-align: center; } .pesan .merk { justify-content: center; margin-top: 32px; }
+blockquote { font: italic 400 22px/1.5 Fraunces, serif; border-top: 2px solid var(--karamel); padding-top: 20px; } blockquote cite { font-family: 'Work Sans', sans-serif; }
+footer { background: var(--kopi); color: var(--susu); }
+@media (max-width: 800px) { .cols { grid-template-columns: minmax(0, 1fr); } .trio { grid-template-columns: 1fr 1fr; } .trio figure:first-child { grid-column: 1 / -1; } .trio figure:nth-child(2) { margin-top: 0; } .tengah { padding: 72px 0 120px; } }
 </style>
 </head>
 <body>
 <div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/#portofolio">Kembali</a><a class="go" href="/pesan?desain=kopi-senja">Pesan desain ini</a></nav></div>
-
-<div class="wrap top"><b>KOPI SENJA</b><ul><li><a href="#">Menu</a></li><li><a href="#">Biji Kopi</a></li><li><a href="#">Outlet</a></li><li><a href="#kontak">Kontak</a></li></ul><a class="btn" href="#">Pesan</a></div>
-
-<div class="wrap hero">
-  <div>
-    <h1>Seduhan Nusantara, <em>tiap senja.</em></h1>
-    <p>Biji kopi dari petani Gayo, Toraja, dan Flores, disangrai dalam jumlah kecil dan diseduh saat Anda memesan.</p>
-    <a class="btn" href="#">Pesan via WhatsApp</a>
+<div class="sampul"><img src="/demo/img/kopi-sampul.webp" fetchpriority="high" alt="Suasana hangat di balik meja bar kedai kopi">
+<header class="wrap top"><b>Kopi Senja</b><ul><li><a href="#menu">Menu</a></li><li><a href="#biji">Biji Kopi</a></li><li><a href="#outlet">Outlet</a></li><li><a href="#kontak">Kontak</a></li></ul><a class="btn" href="#">Pesan</a></header>
+<div class="wrap tengah"><h1>Seduhan Nusantara,<br><em>tiap senja.</em></h1><p>Biji dari Gayo, Toraja, dan Flores. Disangrai sedikit-sedikit, diseduh saat Anda memesan.</p><div class="aksi"><a class="btn" href="#">Pesan via WhatsApp</a><a class="btn garis" href="#menu">Lihat menu</a></div></div></div>
+<main>
+<div class="wrap" id="menu"><div class="papan"><h2>Menu hari ini</h2><p>Harga dalam ribuan rupiah.</p><div class="cols">
+<div><h3>Dengan susu</h3><ul><li><div><b>Kopi Susu Senja</b><small>Gula aren asli</small></div><i></i><b>22</b></li><li><div><b>Cappuccino</b><small>Panas</small></div><i></i><b>28</b></li><li><div><b>Latte Pandan</b><small>Sirup pandan buatan sendiri</small></div><i></i><b>30</b></li><li><div><b>Mocha</b><small>Cokelat Sulawesi</small></div><i></i><b>30</b></li></ul></div><div><h3>Seduh manual</h3><ul><li><div><b>V60 Gayo</b><small>Asam jeruk, manis karamel</small></div><i></i><b>28</b></li><li><div><b>Tubruk Toraja</b><small>Pekat, beraroma rempah</small></div><i></i><b>18</b></li><li><div><b>Es Kopi Flores</b><small>Seduh dingin 14 jam</small></div><i></i><b>26</b></li><li><div><b>Japanese Iced</b><small>Segar dan ringan</small></div><i></i><b>30</b></li></ul></div></div></div></div>
+<section><div class="wrap"><div class="kepala"><h2>Tempat untuk<br><em>berlama-lama</em></h2><p style="max-width:380px">Meja lebar, colokan di tiap sudut, dan lampu yang hangat sampai malam.</p></div><div class="trio"><figure><img src="/demo/img/kopi-pintu.webp" loading="lazy" alt="Pintu masuk kedai dengan lampu gantung"></figure><figure><img src="/demo/img/kopi-sudut.webp" loading="lazy" alt="Sudut duduk dengan dinding tanaman"></figure><figure><img src="/demo/img/kopi-senja.webp" loading="lazy" alt="Barista menuang kopi ke dalam shaker"></figure></div></div></section>
+<section class="biji" id="biji"><div class="wrap"><div class="kepala"><h2>Dari mana<br>kopinya</h2><p style="max-width:380px;color:#cdb99a">Tersedia juga dalam kemasan 200 gram, biji utuh atau digiling.</p></div><div class="tiga">
+<div class="asal"><small>Aceh</small><h3>Gayo</h3><p>Segar, beraroma buah, cocok untuk seduh manual.</p></div><div class="asal"><small>Sulawesi Selatan</small><h3>Toraja</h3><p>Bodi tebal dengan aroma rempah yang kuat.</p></div><div class="asal"><small>Nusa Tenggara Timur</small><h3>Flores</h3><p>Manis cokelat yang lembut, enak dengan susu.</p></div></div></div></section>
+<section id="outlet"><div class="wrap"><div class="kepala"><h2>Tiga outlet, <em>satu rasa</em></h2></div><div class="tiga">
+<div class="toko"><figure><img src="/demo/img/kopi-lounge.webp" loading="lazy" alt="Suasana outlet Kota Lama"></figure><h3>Kota Lama</h3><p>Setiap hari 08.00–22.00</p><a href="#">Petunjuk arah</a></div><div class="toko"><figure><img src="/demo/img/kopi-malam.webp" loading="lazy" alt="Suasana outlet Tembalang"></figure><h3>Tembalang</h3><p>Setiap hari 10.00–23.00</p><a href="#">Petunjuk arah</a></div><div class="toko"><figure><img src="/demo/img/kopi-sudut.webp" loading="lazy" alt="Suasana outlet Banyumanik"></figure><h3>Banyumanik</h3><p>Selasa–Minggu 09.00–21.00</p><a href="#">Petunjuk arah</a></div></div></div></section>
+<section class="pesan" id="pesan"><div class="wrap"><h2>Diminum di rumah juga bisa</h2><p>Pesan antar lewat aplikasi favorit Anda.</p><div class="merk"><a href="#"><img src="/demo/img/mitra/gojek.webp" loading="lazy" alt="GoFood (Gojek)"></a><a href="#"><img src="/demo/img/mitra/grab.webp" loading="lazy" alt="GrabFood"></a><a class="penuh" href="#"><img src="/demo/img/mitra/shopeefood.webp" loading="lazy" alt="ShopeeFood"></a></div><p class="catatan">Logo hanya contoh tampilan, dipasang untuk usaha yang memang terdaftar di layanan tersebut.</p></div></section>
+<section><div class="wrap"><div class="kepala"><h2>Kata pelanggan</h2></div><div class="tiga"><blockquote><p>“Kopi susunya pas, gula arennya tidak berlebihan.”</p><cite>Nadia</cite></blockquote><blockquote><p>“Tempatnya enak untuk kerja sore.”</p><cite>Fajar</cite></blockquote><blockquote><p>“V60 Gayo-nya konsisten.”</p><cite>Yusuf</cite></blockquote></div><p class="catatan">Contoh ulasan. Di website Anda diisi ulasan asli dari pelanggan.</p></div></section>
+<section id="kontak" style="padding-top:0"><div class="wrap dua" style="align-items:start"><div><h2>Mampir<br><em>sore ini</em></h2><p style="margin:20px 0 28px">Jl. Contoh Raya No. 12, Semarang<br>WhatsApp 0800-0000-0000 · halo@contoh.id</p><a class="btn" href="#">Chat kami</a></div><div><details open><summary>Bisa pesan untuk acara kantor?</summary><p>Bisa, minimal 30 cup dengan pemesanan dua hari sebelumnya.</p></details><details><summary>Apakah menjual biji kopi?</summary><p>Ya, kemasan 200 gram, utuh atau digiling.</p></details><details><summary>Ada pilihan tanpa kafein?</summary><p>Cokelat, teh, dan matcha tersedia di semua outlet.</p></details></div></div></section>
+</main>
+<footer><div class="wrap">
+  <div class="kolom">
+    <div><b>Kopi Senja Nusantara</b><p>Kopi dari petani Nusantara, diseduh saat dipesan.</p></div>
+    <div><h3>Menu</h3><a href="#menu">Menu kopi</a><a href="#biji">Biji kopi</a><a href="#outlet">Outlet</a></div>
+    <div><h3>Bantuan</h3><a href="#pesan">Pesan antar</a><a href="#kontak">Tanya jawab</a><a href="#kontak">Pesanan acara</a></div>
+    <div><h3>Ikuti kami</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
   </div>
-  <img class="cup" src="/demo/img/kopi-senja.webp" width="933" height="1400" fetchpriority="high" alt="Barista menuang kopi ke dalam shaker">
-</div>
-
-<div class="menu"><div class="wrap">
-  <h2>Menu hari ini</h2>
-  <div class="cols">
-    <div>
-      <h3>Dengan susu</h3>
-      <ul>
-        <li><div>Kopi Susu Senja<small>Gula aren asli</small></div><i></i><b>22K</b></li>
-        <li><div>Cappuccino<small>Panas</small></div><i></i><b>28K</b></li>
-        <li><div>Latte Pandan<small>Sirup pandan buatan sendiri</small></div><i></i><b>30K</b></li>
-      </ul>
-    </div>
-    <div>
-      <h3>Seduh manual</h3>
-      <ul>
-        <li><div>V60 Gayo<small>Asam jeruk, manis karamel</small></div><i></i><b>28K</b></li>
-        <li><div>Tubruk Toraja<small>Pekat, rempah</small></div><i></i><b>18K</b></li>
-        <li><div>Es Kopi Flores<small>Seduh dingin 14 jam</small></div><i></i><b>26K</b></li>
-      </ul>
-    </div>
-  </div>
-</div></div>
-
-<div class="biji wrap">
-  <h2>Dari mana kopinya</h2>
-  <div class="asal">
-    <div><b>Gayo</b>Dataran tinggi Aceh. Segar dengan aroma buah.</div>
-    <div><b>Toraja</b>Sulawesi Selatan. Bodi tebal dan beraroma rempah.</div>
-    <div><b>Flores</b>Nusa Tenggara Timur. Manis cokelat yang lembut.</div>
-  </div>
-</div>
-
-<div class="outlet"><div class="wrap">
-  <h2>Tiga outlet, satu rasa</h2>
-  <ul>
-    <li><b>Kota Lama</b><br>Setiap hari 08.00–22.00<br><a href="#">Petunjuk arah</a></li>
-    <li><b>Tembalang</b><br>Setiap hari 10.00–23.00<br><a href="#">Petunjuk arah</a></li>
-    <li><b>Banyumanik</b><br>Selasa–Minggu 09.00–21.00<br><a href="#">Petunjuk arah</a></li>
-  </ul>
-</div></div>
-
-<!--lengkap-->
-<div class="lk u-besar t-tengah k-tengah" style="--l:#24150e;--s:#2f1d13;--t:#f4e6d0;--a:#e8a15f;--at:#24150e;--kl:#170d08;--kt:#b49c80;--r:24px;--f:Fraunces, serif">
-<div class="lk-sek lk-pesan lk-merk"><div class="wrap"><h2>Bisa dipesan melalui</h2><div class="lk-isi"><div class="lk-grup"><p>Pesan antar</p><div><a class="lk-logo lk-gojek" href="#"><img src="/demo/img/mitra/gojek.webp" alt="GoFood (Gojek)"></a><a class="lk-logo lk-grab" href="#"><img src="/demo/img/mitra/grab.webp" alt="GrabFood"></a><a class="lk-logo lk-shopeefood" href="#"><img src="/demo/img/mitra/shopeefood.webp" alt="ShopeeFood"></a></div></div></div><p class="lk-kecil">Logo hanya contoh tampilan, dipasang untuk usaha yang memang terdaftar di layanan tersebut.</p></div></div>
-<div class="lk-sek lk-tentang"><div class="wrap"><div><h2>Tentang kami</h2><p>Berawal dari satu gerobak, kini tiga outlet dengan sangrai sendiri setiap minggu.</p></div><ul><li><b>Sangrai mingguan</b><span>Biji tidak disimpan lama</span></li><li><b>Beli dari petani</b><span>Gayo, Toraja, Flores</span></li><li><b>Tempat duduk</b><span>Colokan dan Wi-Fi</span></li></ul></div></div>
-<div class="lk-sek lk-ulasan"><div class="wrap"><h2>Kata pelanggan</h2><div class="lk-isi"><blockquote><p>“Kopi susunya pas, manis gula arennya tidak berlebihan.”</p><cite>Nadia</cite></blockquote><blockquote><p>“Tempatnya enak buat kerja sore.”</p><cite>Fajar</cite></blockquote><blockquote><p>“V60 Gayo-nya konsisten.”</p><cite>Yusuf</cite></blockquote></div><p class="lk-kecil">Contoh ulasan. Di website Anda diisi ulasan asli dari pelanggan.</p></div></div>
-<div class="lk-sek lk-tanya"><div class="wrap"><h2>Sering ditanyakan</h2><div class="lk-isi"><details open><summary>Bisa pesan untuk acara kantor?</summary><p>Bisa, minimal 30 cup dengan pemesanan dua hari sebelumnya.</p></details><details><summary>Apakah menjual biji kopi?</summary><p>Ya, kemasan 200 gram, utuh atau digiling.</p></details><details><summary>Ada pilihan tanpa kafein?</summary><p>Cokelat, teh, dan matcha tersedia di semua outlet.</p></details></div></div></div>
-<div class="lk-sek lk-kontak" id="kontak"><div class="wrap"><div><h2>Mampir sore ini</h2><p>Jl. Contoh Raya No. 12, Semarang<br>WhatsApp 0800-0000-0000 · halo@contoh.id</p><a class="btn" href="#">Pesan via WhatsApp</a></div><dl><div><dt>Kota Lama</dt><dd>08.00–22.00</dd></div><div><dt>Tembalang</dt><dd>10.00–23.00</dd></div><div><dt>Banyumanik</dt><dd>09.00–21.00</dd></div></dl></div></div>
-<footer class="lk-kaki"><div class="wrap"><div class="lk-kolom"><div><b>Kopi Senja Nusantara</b><p>Kopi dari petani Nusantara, diseduh saat dipesan.</p></div><div><h3>Menu</h3><a href="#">Beranda</a><a href="#">Menu</a><a href="#">Biji Kopi</a><a href="#">Outlet</a><a href="#kontak">Kontak</a></div><div><h3>Ikuti kami</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div></div><p class="lk-hak">© Kopi Senja Nusantara · Contoh desain, data fiktif · Foto: Sai Manne / Unsplash</p></div></footer>
-</div>
-<!--/lengkap-->
+  <p class="hak">© Kopi Senja Nusantara · Contoh desain, data fiktif · Foto dari Unsplash</p>
+</div></footer>
 </body>
 </html>

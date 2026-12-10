@@ -12,88 +12,56 @@
 <meta property="og:image:height" content="630">
 <title>Demo Desain: Karya Mandiri Kontraktor</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400;75..125,600;75..125,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400;100..125,600;100..125,800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/demo/demo.css">
-<link rel="stylesheet" href="/demo/lengkap.css">
+<link rel="stylesheet" href="/demo/dasar.css">
 <script src="/demo/demo.js"></script>
 <style>
-body { font: 400 17px/1.6 Archivo, system-ui, sans-serif; color: #1b1c1e; background: #f1efea; }
-h1, h2 { font-weight: 800; font-stretch: 115%; text-transform: uppercase; line-height: 1; letter-spacing: -.02em; }
-h1 { font-size: 74px; } h2 { font-size: 40px; }
-.top { display: flex; justify-content: space-between; align-items: center; height: 88px; }
-.top b { font-weight: 800; font-stretch: 125%; } .top ul { display: flex; gap: 32px; font-weight: 600; }
-.btn { display: inline-block; background: #d9501e; color: #fff; font-weight: 600; padding: 15px 28px; }
-.hero { padding-top: 40px; }
-.hero .row { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; margin-bottom: 44px; }
-.hero p { max-width: 340px; margin-bottom: 20px; }
-.gambar { display: block; width: 100%; height: 420px; object-fit: cover; object-position: 50% 45%; }
-.angka { background: #1b1c1e; color: #fff; }
-.angka ul { display: grid; grid-template-columns: repeat(4, 1fr); padding-top: 36px; padding-bottom: 40px; border-top: 1px solid #45474b; }
-.angka b { display: block; font-size: 40px; font-weight: 800; color: #f08a5d; } .angka li { font-size: 15px; }
-section { padding: 88px 0; }
-.jasa { margin-top: 40px; border-top: 3px solid #1b1c1e; }
-.jasa li { display: grid; grid-template-columns: 1fr 1.6fr auto; gap: 32px; padding: 28px 0; border-bottom: 1px solid #c9c5bc; }
-.jasa b { font-size: 24px; text-transform: uppercase; }
-.proyek { margin-top: 40px; border-top: 3px solid #1b1c1e; }
-.proyek li { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: 24px; padding: 22px 0; border-bottom: 1px solid #c9c5bc; }
-.proyek b { font-size: 20px; } .proyek span { color: #6c6a64; }
-.minta { background: #d9501e; color: #fff; padding: 72px 0; }
-.minta .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; }
-.minta .btn { background: #1b1c1e; }
-footer { padding: 32px 0; font-size: 14px; color: #6c6a64; }
-@media (max-width: 800px) {
-  h1 { font-size: 40px; } h2 { font-size: 28px; } .top ul { display: none; }
-  .hero .row { display: block; } .hero p { margin-top: 20px; }
-  .gambar { height: 220px; } .angka ul { grid-template-columns: 1fr 1fr; gap: 24px; }
-  .jasa li, .proyek li { grid-template-columns: 1fr; gap: 6px; }
-}
+:root { --arang: #1c1f23; --beton: #efede8; --jingga: #e4621f; }
+body { font: 400 16px/1.65 Archivo, system-ui, sans-serif; background: var(--beton); color: var(--arang); }
+h1, h2 { font-weight: 800; font-stretch: 118%; text-transform: uppercase; letter-spacing: -.015em; line-height: 1.02; }
+h2 { font-size: clamp(28px, 3.6vw, 44px); }
+.btn { background: var(--jingga); color: #fff; font-weight: 600; padding: 15px 28px; }
+.btn.garis { background: none; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .5); }
+.sampul { position: relative; isolation: isolate; color: #fff; } .sampul > img { position: absolute; inset: 0; z-index: -2; } .sampul::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgb(20 22 25 / .92), rgb(20 22 25 / .35)); }
+.top { border-bottom: 1px solid rgb(255 255 255 / .2); } .top b { font-weight: 800; font-stretch: 125%; font-size: 18px; } .top ul { font-weight: 600; font-size: 14px; } .top.buka ul { background: var(--arang); }
+.depan { padding-top: 120px; padding-bottom: 180px; } h1 { font-size: clamp(38px, 6.6vw, 88px); max-width: 820px; } .depan p { max-width: 460px; margin: 24px 0 36px; color: #d5d6d8; font-size: 18px; }
+.angka { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: var(--jingga); color: #fff; margin-top: -64px; position: relative; } .angka li { padding: 28px; font-size: 14px; } .angka li + li { border-left: 1px solid rgb(255 255 255 / .3); } .angka b { display: block; font-size: 40px; line-height: 1.1; font-weight: 800; }
+.jasa { background: #fff; display: flex; flex-direction: column; } .jasa figure { height: 220px; } .jasa > div { padding: 28px; flex: 1; border-bottom: 4px solid var(--jingga); } .jasa h3 { text-transform: uppercase; font-weight: 800; font-size: 20px; margin-bottom: 8px; } .jasa p { color: #5d6064; } .jasa b { display: block; margin-top: 18px; }
+.proyek { background: var(--arang); color: #fff; } .karya { position: relative; } .karya figure { height: 420px; } .karya div { position: absolute; left: 0; right: 0; bottom: 0; padding: 64px 22px 22px; background: linear-gradient(transparent, rgb(0 0 0 / .9)); } .karya b { display: block; font-size: 18px; } .karya span { font-size: 13px; color: #ffb48a; }
+.langkah { list-style: none; counter-reset: l; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; } .langkah li { counter-increment: l; border-top: 3px solid var(--arang); padding-top: 20px; } .langkah li::before { content: "0" counter(l); display: block; font-size: 38px; font-weight: 800; color: var(--jingga); } .langkah b { display: block; } .langkah span { color: #5d6064; font-size: 15px; }
+.minta { background: #fff; } .formulir { background: var(--beton); padding: 36px; } .formulir label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 14px; } .formulir input, .formulir select { display: block; width: 100%; border: 1px solid #cfccc4; background: #fff; padding: 12px; font: inherit; margin-top: 6px; } .formulir .btn { display: block; text-align: center; }
+.jalur { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: #d8d5cd; border: 1px solid #d8d5cd; margin-top: 28px; } .jalur a { background: #fff; padding: 18px; } .jalur a:hover { background: var(--beton); } .jalur b { display: block; } .jalur span { font-size: 13px; color: #5d6064; }
+blockquote { background: #fff; padding: 32px; border-left: 4px solid var(--jingga); font-size: 19px; }
+footer { background: var(--arang); color: #fff; }
+@media (max-width: 900px) { .angka, .langkah { grid-template-columns: 1fr 1fr; } .angka li + li { border: 0; } .karya figure { height: 300px; } .depan { padding-top: 72px; padding-bottom: 130px; } }
+@media (max-width: 600px) { .jalur { grid-template-columns: minmax(0, 1fr); } .angka li { padding: 20px; } .angka b { font-size: 30px; } .formulir { padding: 22px; } }
+@media (max-width: 380px) { .depan h1 { font-size: 30px !important; } }
 </style>
 </head>
 <body>
 <div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/#portofolio">Kembali</a><a class="go" href="/pesan?desain=karya-mandiri">Pesan desain ini</a></nav></div>
-
-<div class="wrap top"><b>KARYA MANDIRI</b><ul><li><a href="#">Layanan</a></li><li><a href="#">Proyek</a></li><li><a href="#">Legalitas</a></li><li><a href="#kontak">Kontak</a></li></ul><a class="btn" href="#">Minta Penawaran</a></div>
-
-<div class="wrap hero"><div class="row">
-  <h1>Dibangun<br>dengan teliti.</h1>
-  <div><p>Kontraktor rumah tinggal, ruko, dan gudang. Anggaran dirinci di awal, progres dilaporkan setiap minggu.</p><a class="btn" href="#">Lihat Proyek Kami</a></div>
-</div></div>
-
-<img class="gambar" src="/demo/img/karya-mandiri.webp" width="1600" height="900" fetchpriority="high" alt="Tampak depan rumah modern berdinding beton dan kaca">
-
-<div class="angka"><ul class="wrap">
-  <li><b>12 th</b>Pengalaman lapangan</li><li><b>140+</b>Proyek diselesaikan</li><li><b>28</b>Tenaga tetap</li><li><b>6 bln</b>Garansi struktur ringan</li>
-</ul></div>
-
-<section><div class="wrap">
-  <h2>Yang kami kerjakan</h2>
-  <ul class="jasa">
-    <li><b>Bangun baru</b><span>Rumah tinggal, ruko, dan gudang dari gambar kerja sampai serah terima kunci.</span><span>mulai Rp 3,8 jt/m²</span></li>
-    <li><b>Renovasi</b><span>Penambahan lantai, perombakan ruang, dan perbaikan atap bocor.</span><span>survei gratis</span></li>
-    <li><b>Desain &amp; RAB</b><span>Gambar arsitektur dan rencana anggaran yang bisa Anda periksa per item.</span><span>mulai Rp 50 rb/m²</span></li>
-  </ul>
-</div></section>
-
-<section style="padding-top:0"><div class="wrap">
-  <h2>Proyek terbaru</h2>
-  <ul class="proyek">
-    <li><b>Rumah dua lantai, Ungaran</b><span>Bangun baru · 180 m²</span><span>7 bulan</span></li>
-    <li><b>Gudang distribusi, Demak</b><span>Struktur baja · 600 m²</span><span>5 bulan</span></li>
-    <li><b>Ruko tiga unit, Semarang Barat</b><span>Bangun baru · 3 × 84 m²</span><span>8 bulan</span></li>
-  </ul>
-</div></section>
-
-<div class="minta"><div class="wrap"><h2>Punya rencana bangun?</h2><a class="btn" href="#">Minta Penawaran Gratis</a></div></div>
-
-<!--lengkap-->
-<div class="lk u-garis t-samping k-nama" style="--l:#f1efea;--s:#e6e3dc;--t:#1b1c1e;--a:#d9501e;--at:#fff;--kl:#1b1c1e;--kt:#b9b7b1;--r:0px;--f:Archivo, sans-serif">
-<div class="lk-sek lk-pesan lk-saluran"><div class="wrap"><h2>Hubungi kami melalui</h2><div class="lk-isi"><a class="lk-jalur" href="#"><b>WhatsApp</b><span>Kirim foto lokasi</span></a><a class="lk-jalur" href="#"><b>Telepon</b><span>Bicara dengan estimator</span></a><a class="lk-jalur" href="#"><b>Form website</b><span>Minta penawaran</span></a><a class="lk-jalur" href="#"><b>Kantor</b><span>Bawa gambar kerja</span></a></div><p class="lk-kecil">Pembayaran bertahap sesuai progres, lewat transfer ke rekening perusahaan.</p></div></div>
-<div class="lk-sek lk-tentang"><div class="wrap"><div><h2>Profil perusahaan</h2><p>Kami mengerjakan proyek dengan satu pengawas tetap dari awal sampai serah terima.</p></div><ul><li><b>Badan usaha</b><span>Dokumen bisa diperiksa</span></li><li><b>Kontrak tertulis</b><span>Lingkup dan jadwal jelas</span></li><li><b>Laporan mingguan</b><span>Foto dan persentase</span></li></ul></div></div>
-<div class="lk-sek lk-ulasan"><div class="wrap"><h2>Dari pemilik proyek</h2><div class="lk-isi"><blockquote><p>“Laporan datang tiap Jumat tanpa perlu ditagih.”</p><cite>Pemilik rumah, Ungaran</cite></blockquote><blockquote><p>“RAB rinci, tambahan pekerjaan dibahas dulu.”</p><cite>Pemilik ruko, Semarang Barat</cite></blockquote></div><p class="lk-kecil">Contoh ulasan. Di website Anda diisi ulasan asli dari pelanggan.</p></div></div>
-<div class="lk-sek lk-tanya"><div class="wrap"><h2>Sering ditanyakan</h2><div class="lk-isi"><details open><summary>Apakah survei dikenai biaya?</summary><p>Survei di dalam kota gratis.</p></details><details><summary>Bagaimana sistem pembayarannya?</summary><p>Bertahap mengikuti progres yang sudah diperiksa bersama.</p></details><details><summary>Bisa hanya jasa gambar?</summary><p>Bisa, termasuk rencana anggaran.</p></details></div></div></div>
-<div class="lk-sek lk-kontak" id="kontak"><div class="wrap"><div><h2>Konsultasikan proyek Anda</h2><p>Jl. Contoh Raya No. 12, Semarang<br>WhatsApp 0800-0000-0000 · halo@contoh.id</p><a class="btn" href="#">Minta Penawaran</a></div><dl><div><dt>Senin–Jumat</dt><dd>08.00–17.00</dd></div><div><dt>Sabtu</dt><dd>08.00–12.00</dd></div><div><dt>Survei lokasi</dt><dd>Dengan janji</dd></div></dl></div></div>
-<footer class="lk-kaki"><div class="wrap"><div class="lk-kolom"><div><b>CV Karya Mandiri</b><p>Kontraktor rumah tinggal, ruko, dan gudang.</p></div><div><h3>Menu</h3><a href="#">Beranda</a><a href="#">Layanan</a><a href="#">Proyek</a><a href="#kontak">Kontak</a></div><div><h3>Ikuti kami</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div></div><p class="lk-hak">© CV Karya Mandiri · Contoh desain, data fiktif · Foto: Aalo Lens / Unsplash</p></div></footer>
-</div>
-<!--/lengkap-->
+<div class="sampul"><img src="/demo/img/karya-mandiri.webp" fetchpriority="high" alt="Rumah modern berdinding beton dan kaca">
+<header class="wrap top"><b>KARYA MANDIRI</b><ul><li><a href="#layanan">Layanan</a></li><li><a href="#proyek">Proyek</a></li><li><a href="#cara">Cara kerja</a></li><li><a href="#kontak">Kontak</a></li></ul><a class="btn" href="#kontak">Minta penawaran</a></header>
+<div class="wrap depan"><h1>Dibangun dengan teliti, selesai sesuai janji</h1><p>Anggaran dirinci di awal, progres dilaporkan setiap minggu, satu pengawas dari awal sampai serah kunci.</p><div class="aksi"><a class="btn" href="#kontak">Minta penawaran</a><a class="btn garis" href="#proyek">Lihat proyek</a></div></div></div>
+<main>
+<div class="wrap"><ul class="angka"><li><b>12 th</b>Pengalaman lapangan</li><li><b>140+</b>Proyek diselesaikan</li><li><b>28</b>Tenaga tetap</li><li><b>6 bln</b>Garansi struktur ringan</li></ul></div>
+<section id="layanan"><div class="wrap"><div class="kepala"><h2>Yang kami kerjakan</h2></div><div class="tiga"><article class="jasa"><figure><img src="/demo/img/bangun-struktur.webp" loading="lazy" alt="Bangun baru"></figure><div><h3>Bangun baru</h3><p>Rumah, ruko, dan gudang dari gambar kerja sampai serah terima.</p><b>mulai Rp 3,8 jt/m²</b></div></article><article class="jasa"><figure><img src="/demo/img/bangun-perancah.webp" loading="lazy" alt="Renovasi"></figure><div><h3>Renovasi</h3><p>Tambah lantai, rombak ruang, dan perbaikan atap bocor.</p><b>survei gratis</b></div></article><article class="jasa"><figure><img src="/demo/img/dalam-dapur.webp" loading="lazy" alt="Desain dan interior"></figure><div><h3>Desain dan interior</h3><p>Gambar arsitektur, rencana anggaran, dan pekerjaan interior.</p><b>mulai Rp 50 rb/m²</b></div></article></div></div></section>
+<section class="proyek" id="proyek"><div class="wrap"><div class="kepala"><h2>Proyek terbaru</h2><a class="btn garis" href="#">Semua proyek</a></div><div class="tiga"><article class="karya"><figure><img src="/demo/img/bangun-rumah.webp" loading="lazy" alt="Rumah dua lantai, Ungaran"></figure><div><b>Rumah dua lantai, Ungaran</b><span>Bangun baru · 180 m² · 7 bulan</span></div></article><article class="karya"><figure><img src="/demo/img/bangun-baja.webp" loading="lazy" alt="Gudang distribusi, Demak"></figure><div><b>Gudang distribusi, Demak</b><span>Struktur baja · 600 m² · 5 bulan</span></div></article><article class="karya"><figure><img src="/demo/img/properti-3.webp" loading="lazy" alt="Hunian pribadi, Semarang"></figure><div><b>Hunian pribadi, Semarang</b><span>Bangun baru · 240 m² · 9 bulan</span></div></article></div></div></section>
+<section id="cara"><div class="wrap"><div class="kepala"><h2>Cara kami bekerja</h2></div><ol class="langkah"><li><b>Survei lokasi</b><span>Gratis di dalam kota.</span></li><li><b>Gambar dan RAB</b><span>Anggaran bisa diperiksa per item.</span></li><li><b>Kontrak tertulis</b><span>Lingkup, jadwal, dan termin jelas.</span></li><li><b>Bangun dan lapor</b><span>Foto dan persentase tiap Jumat.</span></li></ol></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="dua"><blockquote><p>“Laporan datang tiap Jumat tanpa perlu ditagih.”</p><cite>Pemilik rumah, Ungaran</cite></blockquote><blockquote><p>“RAB rinci, tambahan pekerjaan dibahas dulu.”</p><cite>Pemilik ruko, Semarang Barat</cite></blockquote></div><p class="catatan">Contoh ulasan. Di website Anda diisi ulasan asli dari pelanggan.</p></div></section>
+<section class="minta" id="kontak"><div class="wrap dua" style="align-items:start"><div><h2>Konsultasikan proyek Anda</h2><p style="margin-top:18px">Jl. Contoh Raya No. 12, Semarang<br>Senin–Sabtu 08.00–17.00</p><div class="jalur"><a href="#"><b>WhatsApp</b><span>Kirim foto lokasi</span></a><a href="#"><b>Telepon</b><span>Bicara dengan estimator</span></a><a href="#"><b>Form website</b><span>Minta penawaran</span></a><a href="#"><b>Kantor</b><span>Bawa gambar kerja</span></a></div><p class="catatan">Pembayaran bertahap sesuai progres ke rekening perusahaan.</p></div>
+<div class="formulir"><label>Nama<input type="text" placeholder="Nama Anda"></label><label>Jenis pekerjaan<select><option>Bangun baru</option><option>Renovasi</option><option>Desain dan RAB</option></select></label><label>Lokasi<input type="text" placeholder="Kecamatan, kota"></label><a class="btn" href="#">Kirim permintaan</a></div></div></section>
+<section><div class="wrap dua" style="align-items:start"><h2>Sering ditanyakan</h2><div><details open><summary>Apakah survei dikenai biaya?</summary><p>Survei di dalam kota gratis.</p></details><details><summary>Bagaimana sistem pembayarannya?</summary><p>Bertahap mengikuti progres yang diperiksa bersama.</p></details><details><summary>Bisa hanya jasa gambar?</summary><p>Bisa, termasuk rencana anggaran.</p></details></div></div></section>
+</main>
+<footer><div class="wrap">
+  <div class="kolom">
+    <div><b>CV Karya Mandiri</b><p>Kontraktor rumah tinggal, ruko, dan gudang.</p></div>
+    <div><h3>Perusahaan</h3><a href="#layanan">Layanan</a><a href="#proyek">Proyek</a><a href="#cara">Cara kerja</a></div>
+    <div><h3>Bantuan</h3><a href="#kontak">Minta penawaran</a><a href="#kontak">Legalitas</a><a href="#kontak">Tanya jawab</a></div>
+    <div><h3>Ikuti kami</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+  </div>
+  <p class="hak">© CV Karya Mandiri · Contoh desain, data fiktif · Foto dari Unsplash</p>
+</div></footer>
 </body>
 </html>

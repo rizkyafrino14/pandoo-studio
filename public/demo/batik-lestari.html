@@ -12,49 +12,55 @@
 <meta property="og:image:height" content="630">
 <title>Demo Desain: Batik Lestari</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,500;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/demo/demo.css">
-<link rel="stylesheet" href="/demo/lengkap.css">
+<link rel="stylesheet" href="/demo/dasar.css">
 <script src="/demo/demo.js"></script>
 <style>
-img { display: block; width: 100%; height: 100%; object-fit: cover; }
-h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
-.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
-.top ul { display: flex; gap: 26px; }
-.btn { display: inline-block; font-weight: 700; padding: 13px 22px; white-space: nowrap; }
-@media (max-width: 800px) { .top ul { display: none; } }
-body { font: 400 16px/1.7 Karla, sans-serif; background: #fff; color: #231b14; }
-.top { border-bottom: 1px solid #231b14; } .top b { font: 500 22px 'Cormorant Garamond', serif; letter-spacing: .3em; } .top ul { font-size: 13px; text-transform: uppercase; letter-spacing: .16em; } .top .btn { background: none; padding: 0; font-size: 13px; }
-h1, h2 { font-family: 'Cormorant Garamond', serif; font-weight: 500; }
-.judul { text-align: center; padding: 56px 0 40px; } h1 { font-size: clamp(54px,11vw,150px); line-height: .92; } h1 i { color: #8a3320; }
-.strip { display: grid; grid-template-columns: 1fr 2fr 1fr; gap: 12px; height: clamp(240px, 46vw, 560px); padding: 0 12px; } .strip figure { min-width: 0; min-height: 0; overflow: hidden; }
-.galeri { display: grid; grid-template-columns: repeat(12, minmax(0,1fr)); gap: 24px; padding: 96px 24px; }
-.p1 { grid-column: 1 / 6; } .p2 { grid-column: 7 / 13; margin-top: 140px; } .p3 { grid-column: 3 / 9; margin-top: 32px; }
-.p figure { aspect-ratio: 4/5; overflow: hidden; } .p2 figure { aspect-ratio: 1; } .p div { display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #231b14; margin-top: 12px; padding-top: 10px; } .p b { font: italic 500 26px 'Cormorant Garamond', serif; }
-.kutip { background: #8a3320; color: #fbefe0; text-align: center; padding: 100px 0; } .kutip h2 { font-size: clamp(30px,4.5vw,58px); max-width: 860px; margin: 0 auto 28px; } .kutip .btn { background: #fbefe0; color: #8a3320; }
-.kaki { padding: 28px 0; font-size: 13px; }
-@media (max-width: 800px) { .strip { grid-template-columns: 1fr; } .strip figure:not(:nth-child(2)) { display: none; } .galeri { grid-template-columns: 1fr; padding: 56px 18px; } .p1, .p2, .p3 { grid-column: 1; margin-top: 0; } }
+:root { --nila: #1b2440; --gading: #f7f1e6; --sogan: #8a4425; --emas: #d1a860; }
+body { font: 400 16px/1.75 Karla, system-ui, sans-serif; background: var(--gading); color: #231b14; }
+h1, h2, h3, .top b { font-family: 'Libre Bodoni', serif; font-weight: 500; }
+h2 { font-size: clamp(30px, 4vw, 50px); }
+.btn { background: var(--sogan); color: #fff; font-weight: 700; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; padding: 15px 28px; }
+.btn.emas { background: var(--emas); color: var(--nila); }
+.kop { background: var(--nila); color: var(--gading); }
+.top b { font-size: 21px; letter-spacing: .24em; text-transform: uppercase; } .top ul { font-size: 13px; letter-spacing: .16em; text-transform: uppercase; } .top.buka ul { background: var(--nila); color: var(--gading); }
+.sampul { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--nila); color: var(--gading); }
+.sampul > div { padding: 72px clamp(24px, 6vw, 96px); align-self: center; } .sampul figure { height: clamp(480px, 52vw, 700px); }
+h1 { font-size: clamp(44px, 5.6vw, 82px); line-height: 1.04; } h1 i { color: var(--emas); } .sampul p { max-width: 420px; margin: 24px 0 36px; color: #c9cde0; }
+.tengah { text-align: center; max-width: 620px; margin: 0 auto 48px; } .tengah p { margin-top: 14px; opacity: .75; }
+.motif figure { aspect-ratio: 7 / 8.5; margin-bottom: 14px; } .motif img { transition: transform .6s; } .motif:hover img { transform: scale(1.07); } .motif h3 { font-size: 21px; } .motif span { font-size: 14px; opacity: .7; } .motif b { display: block; color: var(--sogan); }
+.proses { background: #fff; } .proses figure { height: 560px; }
+.proses ol { list-style: none; margin-top: 28px; counter-reset: p; } .proses li { counter-increment: p; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 12px; padding: 20px 0; border-top: 1px solid #e6dccb; } .proses li::before { content: "0" counter(p); font: italic 500 28px 'Libre Bodoni', serif; color: var(--sogan); } .proses li b { display: block; }
+.kutip { background: var(--sogan); color: var(--gading); text-align: center; } .kutip p { font: italic 500 clamp(26px, 3.8vw, 46px)/1.4 'Libre Bodoni', serif; max-width: 900px; margin: 0 auto 32px; }
+.seragam figure { height: 420px; }
+.beli { text-align: center; background: #efe5d3; } .beli .baris { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px 64px; margin-top: 36px; } .beli .merk { justify-content: center; } .beli small { display: block; letter-spacing: .2em; text-transform: uppercase; font-size: 11px; margin-bottom: 12px; }
+blockquote { font: italic 500 23px/1.5 'Libre Bodoni', serif; border-left: 3px solid var(--emas); padding-left: 24px; } blockquote cite { font-family: Karla, sans-serif; }
+footer { background: var(--nila); color: var(--gading); }
+@media (max-width: 900px) { .sampul { grid-template-columns: minmax(0, 1fr); } .sampul figure { height: 380px; order: -1; } .proses figure { height: 360px; } .seragam figure { height: 300px; } }
 </style>
 </head>
 <body>
 <div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/#portofolio">Kembali</a><a class="go" href="/pesan?desain=batik-lestari">Pesan desain ini</a></nav></div>
-<header class="wrap top"><b>BATIK LESTARI</b><ul><li><a href="#isi">Koleksi</a></li><li><a href="#isi">Cerita</a></li><li><a href="#kontak">Kontak</a></li></ul><a class="btn" href="#">Keranjang (0)</a></header>
-<div class="judul wrap"><h1>Ditulis tangan,<br><i>dipakai lama.</i></h1></div>
-<div class="strip"><figure><img src="/demo/img/batik-2.webp" alt="Kain batik motif parang"></figure><figure><img src="/demo/img/batik-1.webp" alt="Tangan menorehkan malam dengan canting"></figure><figure><img src="/demo/img/batik-3.webp" alt="Pengrajin membatik kain"></figure></div>
-<main id="isi"><section class="wrap galeri">
-<div class="p p1"><figure><img src="/demo/img/batik-2.webp" alt="Parang klasik"></figure><div><b>Parang Klasik</b><span>Rp 650.000</span></div></div>
-<div class="p p2"><figure><img src="/demo/img/batik-3.webp" alt="Kain seragam"></figure><div><b>Kain Seragam</b><span>Rp 175.000</span></div></div>
-<div class="p p3"><figure><img src="/demo/img/batik-1.webp" alt="Pesanan khusus"></figure><div><b>Pesanan Khusus</b><span>mulai Rp 900.000</span></div></div></section>
-<section class="kutip"><div class="wrap"><h2>“Satu kain tulis memakan dua sampai empat minggu. Kami tidak terburu-buru.”</h2><a class="btn" href="#">Chat pengrajin</a></div></section></main>
-<!--lengkap-->
-<div class="lk u-besar t-garis k-tengah" style="--l:#fff;--s:#f6efe4;--t:#231b14;--a:#8a3320;--at:#fbefe0;--kl:#231b14;--kt:#d8cbb8;--r:0px;--f:'Cormorant Garamond', serif">
-<div class="lk-sek lk-pesan lk-merk"><div class="wrap"><h2>Tersedia juga di</h2><div class="lk-isi"><div class="lk-grup"><p>Belanja di</p><div><a class="lk-logo lk-tokopedia" href="#"><img src="/demo/img/mitra/tokopedia.webp" alt="Tokopedia"></a><a class="lk-logo lk-shopee" href="#"><img src="/demo/img/mitra/shopee.webp" alt="Shopee"></a></div></div><div class="lk-grup"><p>Dikirim dengan</p><div><a class="lk-logo lk-jnt" href="#"><img src="/demo/img/mitra/jnt.webp" alt="J&T Express"></a></div></div></div><p class="lk-kecil">Logo hanya contoh tampilan, dipasang untuk usaha yang memang terdaftar di layanan tersebut.</p></div></div>
-<div class="lk-sek lk-tentang"><div class="wrap"><div><h2>Cerita kami</h2><p>Sanggar kecil yang menjaga cara lama: dicanting, dicelup, lalu dilorod dengan tangan.</p></div><ul><li><b>Tulis dan cap</b><span>Dibedakan dengan jujur</span></li><li><b>Pewarna pilihan</b><span>Alam atau sintetis</span></li><li><b>Pesanan seragam</b><span>Motif bisa disesuaikan</span></li></ul></div></div>
-<div class="lk-sek lk-ulasan"><div class="wrap"><h2>Dari pemakai</h2><div class="lk-isi"><blockquote><p>“Kainnya adem dan warnanya tidak luntur setelah dicuci.”</p><cite>Ibu Ambar</cite></blockquote><blockquote><p>“Seragam kantor kami jadi tidak pasaran.”</p><cite>Pak Wisnu</cite></blockquote></div><p class="lk-kecil">Contoh ulasan. Di website Anda diisi ulasan asli dari pelanggan.</p></div></div>
-<div class="lk-sek lk-tanya"><div class="wrap"><h2>Sering ditanyakan</h2><div class="lk-isi"><details open><summary>Apa bedanya tulis dan cap?</summary><p>Tulis digambar dengan canting, cap memakai cetakan tembaga. Keduanya melalui pewarnaan lilin.</p></details><details><summary>Bagaimana mencucinya?</summary><p>Cuci tangan dengan lerak, jemur di tempat teduh.</p></details><details><summary>Bisa dikirim ke luar kota?</summary><p>Bisa, ke seluruh Indonesia.</p></details></div></div></div>
-<div class="lk-sek lk-kontak" id="kontak"><div class="wrap"><div><h2>Pesan motif Anda sendiri</h2><p>Jl. Contoh Raya No. 12, Semarang<br>WhatsApp 0800-0000-0000 · halo@contoh.id</p><a class="btn" href="#">Chat pengrajin</a></div><dl><div><dt>Sanggar</dt><dd>Senin–Sabtu 09.00–16.00</dd></div><div><dt>Balas chat</dt><dd>08.00–20.00</dd></div><div><dt>Pesanan khusus</dt><dd>2–4 minggu</dd></div></dl></div></div>
-<footer class="lk-kaki"><div class="wrap"><div class="lk-kolom"><div><b>Batik Lestari</b><p>Batik tulis dan cap dari perajin.</p></div><div><h3>Menu</h3><a href="#">Beranda</a><a href="#">Koleksi</a><a href="#">Cerita</a><a href="#kontak">Kontak</a></div><div><h3>Ikuti kami</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div></div><p class="lk-hak">© Batik Lestari · Contoh desain, data fiktif · Foto: Mahmur Marganti, Adrian Hartanto, Ana Fiin Nangimi / Unsplash</p></div></footer>
-</div>
-<!--/lengkap-->
+<div class="kop"><header class="wrap top"><b>Batik Lestari</b><ul><li><a href="#koleksi">Koleksi</a></li><li><a href="#proses">Proses</a></li><li><a href="#pesan">Pesan</a></li><li><a href="#kontak">Kontak</a></li></ul><a class="btn emas" href="#">Keranjang (0)</a></header></div>
+<div class="sampul"><div><h1>Ditulis tangan,<br><i>dipakai lama.</i></h1><p>Kain batik dari sanggar kecil yang masih mencanting, mencelup, dan melorod dengan cara lama.</p><a class="btn emas" href="#koleksi">Lihat koleksi</a></div><figure><img src="/demo/img/batik-canting.webp" fetchpriority="high" alt="Tangan menorehkan malam dengan canting"></figure></div>
+<main>
+<section id="koleksi"><div class="wrap"><div class="tengah"><h2>Koleksi motif</h2><p>Setiap lembar sedikit berbeda. Ukuran kain 2 × 1,15 meter.</p></div><div class="empat"><a class="motif" href="#"><figure><img src="/demo/img/batik-parang.webp" loading="lazy" alt="Kain batik motif Parang"></figure><h3>Parang</h3><span>Batik tulis</span><b>Rp 650.000</b></a><a class="motif" href="#"><figure><img src="/demo/img/batik-ceplok.webp" loading="lazy" alt="Kain batik motif Latar Putih"></figure><h3>Latar Putih</h3><span>Batik tulis</span><b>Rp 725.000</b></a><a class="motif" href="#"><figure><img src="/demo/img/batik-sogan.webp" loading="lazy" alt="Kain batik motif Sogan Klasik"></figure><h3>Sogan Klasik</h3><span>Batik cap</span><b>Rp 275.000</b></a><a class="motif" href="#"><figure><img src="/demo/img/batik-warna.webp" loading="lazy" alt="Kain batik motif Pesisiran"></figure><h3>Pesisiran</h3><span>Batik cap</span><b>Rp 225.000</b></a></div></div></section>
+<section class="proses" id="proses"><div class="wrap dua"><figure><img src="/demo/img/batik-2.webp" loading="lazy" alt="Detail kain batik motif parang"></figure><div><h2>Dari kain putih sampai jadi</h2><ol><li><div><b>Nyungging</b>Pola digambar tipis di atas kain.</div></li><li><div><b>Mencanting</b>Malam panas ditorehkan mengikuti pola.</div></li><li><div><b>Mewarnai</b>Dicelup beberapa kali sampai warnanya matang.</div></li><li><div><b>Melorod</b>Malam diluruhkan, motif pun muncul.</div></li></ol></div></div></section>
+<section class="kutip"><div class="wrap"><p>“Satu kain tulis memakan dua sampai empat minggu. Kami tidak terburu-buru.”</p><a class="btn emas" href="#">Chat pengrajin</a></div></section>
+<section class="seragam" id="pesan"><div class="wrap dua"><div><h2>Seragam dan pesanan khusus</h2><p style="margin:18px 0 28px">Motif dan warna disesuaikan untuk kantor, sekolah, atau keluarga pengantin. Contoh kain dikirim sebelum produksi.</p><a class="btn" href="#">Ajukan pesanan</a></div><figure><img src="/demo/img/batik-sanggar.webp" loading="lazy" alt="Dua perajin membatik di sanggar"></figure></div></section>
+<section class="beli"><div class="wrap"><h2>Tersedia juga di</h2><div class="baris"><div><small>Belanja di</small><div class="merk"><a href="#"><img src="/demo/img/mitra/tokopedia.webp" loading="lazy" alt="Tokopedia"></a><a class="penuh" href="#"><img src="/demo/img/mitra/shopee.webp" loading="lazy" alt="Shopee"></a></div></div><div><small>Dikirim dengan</small><div class="merk"><a href="#"><img src="/demo/img/mitra/jnt.webp" loading="lazy" alt="J&T Express"></a></div></div></div><p class="catatan">Logo hanya contoh tampilan, dipasang untuk usaha yang memang terdaftar di layanan tersebut.</p></div></section>
+<section><div class="wrap"><div class="dua"><blockquote><p>“Kainnya adem dan warnanya tidak luntur setelah dicuci.”</p><cite>Ibu Ambar</cite></blockquote><blockquote><p>“Seragam kantor kami jadi tidak pasaran.”</p><cite>Pak Wisnu</cite></blockquote></div><p class="catatan">Contoh ulasan. Di website Anda diisi ulasan asli dari pelanggan.</p></div></section>
+<section id="kontak" style="padding-top:0"><div class="wrap dua" style="align-items:start"><div><h2>Kunjungi sanggar</h2><p style="margin:18px 0 28px">Jl. Contoh Raya No. 12, Semarang<br>Senin–Sabtu 09.00–16.00<br>WhatsApp 0800-0000-0000 · halo@contoh.id</p><a class="btn" href="#">Buka di Peta</a></div><div><details open><summary>Apa bedanya tulis dan cap?</summary><p>Tulis digambar dengan canting, cap memakai cetakan tembaga. Keduanya memakai lilin malam.</p></details><details><summary>Bagaimana mencucinya?</summary><p>Cuci tangan dengan lerak, jemur di tempat teduh.</p></details><details><summary>Bisa kirim ke luar kota?</summary><p>Bisa, ke seluruh Indonesia.</p></details></div></div></section>
+</main>
+<footer><div class="wrap">
+  <div class="kolom">
+    <div><b>Batik Lestari</b><p>Batik tulis dan cap dari sanggar perajin.</p></div>
+    <div><h3>Koleksi</h3><a href="#koleksi">Motif</a><a href="#proses">Proses</a><a href="#pesan">Pesanan seragam</a></div>
+    <div><h3>Bantuan</h3><a href="#kontak">Perawatan kain</a><a href="#kontak">Pengiriman</a><a href="#kontak">Hubungi sanggar</a></div>
+    <div><h3>Ikuti kami</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+  </div>
+  <p class="hak">© Batik Lestari · Contoh desain, data fiktif · Foto dari Unsplash</p>
+</div></footer>
 </body>
 </html>

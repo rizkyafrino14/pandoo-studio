@@ -12,49 +12,67 @@
 <meta property="og:image:height" content="630">
 <title>Demo Desain: Sagara Dining</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600&family=Jost:wght@300;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/demo/demo.css">
-<link rel="stylesheet" href="/demo/lengkap.css">
+<link rel="stylesheet" href="/demo/dasar.css">
 <script src="/demo/demo.js"></script>
 <style>
-img { display: block; width: 100%; height: 100%; object-fit: cover; }
-h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
-.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
-.top ul { display: flex; gap: 26px; }
-.btn { display: inline-block; font-weight: 700; padding: 13px 22px; white-space: nowrap; }
-@media (max-width: 800px) { .top ul { display: none; } }
-body { font: 300 17px/1.7 Jost, sans-serif; background: #0f1713; color: #e8dfc9; }
-h1, h2, h3, .top b { font-family: Cormorant, serif; font-weight: 500; }
-.layar { position: relative; isolation: isolate; min-height: 88vh; display: flex; flex-direction: column; text-align: center; }
-.layar > img { position: absolute; inset: 0; z-index: -2; } .layar::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(circle at 50% 55%, rgb(10 16 13 / .55), rgb(10 16 13 / .93)); }
-.top { justify-content: center; flex-direction: column; padding: 18px 0; gap: 8px; } .top b { font-size: 34px; letter-spacing: .24em; text-transform: uppercase; } .top ul { font-size: 12px; letter-spacing: .3em; text-transform: uppercase; } .top .btn { display: none; }
-.menu-hp { position: absolute; right: 12px; top: 16px; }
-.tengah { margin: auto; padding: 40px 20px 80px; } h1 { font-size: clamp(46px,8vw,112px); } .tengah p { letter-spacing: .3em; text-transform: uppercase; font-size: 12px; color: #c9a86a; margin-bottom: 18px; }
-.btn { border: 1px solid #c9a86a; color: #e8dfc9; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; font-size: 12px; margin-top: 32px; }
-.kartu { max-width: 900px; margin: -60px auto 80px; position: relative; background: #f3ecdc; color: #1d2620; padding: clamp(28px,6vw,72px); outline: 1px solid #9a8250; outline-offset: -14px; text-align: center; }
-.kartu h2 { font-size: 46px; } .kartu h3 { font-size: 15px; font-family: Jost; letter-spacing: .3em; text-transform: uppercase; color: #8a6d2f; margin: 40px 0 8px; }
-.kartu li { padding: 14px 0; } .kartu b { display: block; font: 600 26px Cormorant, serif; } .kartu span { font-size: 14px; } .kartu em { font-style: normal; display: block; color: #8a6d2f; }
-.duo { display: grid; grid-template-columns: 1fr 1fr; } .duo figure { min-height: 420px; } .duo div { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: clamp(32px,6vw,96px); background: #17231d; } .duo h2 { font-size: clamp(34px,4vw,54px); margin-bottom: 16px; }
-.kaki { text-align: center; padding: 28px 0; font-size: 13px; opacity: .6; }
-@media (max-width: 800px) { .duo { grid-template-columns: 1fr; } .kartu { margin: -40px 14px 56px; } .duo figure { min-height: 260px; } }
+:root { --hitam: #10110e; --gading: #efe7d6; --emas: #c2a062; --redup: #a59f8e; }
+body { font: 300 16px/1.8 Jost, system-ui, sans-serif; background: var(--hitam); color: var(--gading); }
+h1, h2, h3, .top b { font-family: 'Cormorant Garamond', serif; font-weight: 500; }
+h2 { font-size: clamp(34px, 4.6vw, 58px); }
+.mata { font-size: 11px; font-weight: 500; letter-spacing: .34em; text-transform: uppercase; color: var(--emas); margin-bottom: 14px; }
+.btn { background: var(--emas); color: #16140d; font-weight: 500; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; padding: 15px 28px; }
+.btn.garis { background: none; color: var(--gading); box-shadow: inset 0 0 0 1px rgb(239 231 214 / .45); }
+.sampul { position: relative; isolation: isolate; }
+.sampul > img { position: absolute; inset: 0; z-index: -2; }
+.sampul::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgb(16 17 14 / .95), rgb(16 17 14 / .55) 60%, rgb(16 17 14 / .3)), linear-gradient(transparent 70%, var(--hitam)); }
+.top { border-bottom: 1px solid rgb(239 231 214 / .18); } .top b { font-size: 28px; letter-spacing: .22em; text-transform: uppercase; } .top ul { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; }
+.top.buka ul { background: #1a1b16; color: var(--gading); }
+.depan { padding-top: 130px; padding-bottom: 170px; } h1 { font-size: clamp(48px, 7.4vw, 100px); max-width: 700px; line-height: 1.02; } h1 i { color: var(--emas); }
+.depan p:not(.mata) { max-width: 440px; margin: 24px 0 36px; color: #d5cdbb; }
+.hidang figure { height: 420px; margin-bottom: 20px; } .hidang h3 { font-size: 28px; } .hidang p { color: var(--redup); font-size: 15px; } .hidang b { display: block; color: var(--emas); font-weight: 400; margin-top: 8px; letter-spacing: .08em; }
+.hidang:nth-child(2) { transform: translateY(48px); }
+.kertas { background: var(--gading); color: #23221b; }
+.cetak { border: 1px solid #b49b66; outline: 1px solid #b49b66; outline-offset: 6px; padding: clamp(28px, 5vw, 64px); text-align: center; }
+.cetak h2 + p { opacity: .7; margin-bottom: 20px; }
+.lajur { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; margin-top: 32px; text-align: left; }
+.lajur h3 { text-align: center; font: 500 11px Jost, sans-serif; letter-spacing: .34em; text-transform: uppercase; color: #8c6f33; border-bottom: 1px solid #cdbd95; padding-bottom: 12px; }
+.lajur li { padding: 16px 0; } .lajur li div { display: flex; justify-content: space-between; gap: 12px; font: 600 22px 'Cormorant Garamond', serif; } .lajur small { display: block; font-size: 13px; color: #6d685a; }
+.privat { padding: 0; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); background: #1a1c17; } .privat figure { min-height: 460px; } .privat > div { padding: clamp(36px, 6vw, 88px); align-self: center; } .privat p { color: var(--redup); margin: 18px 0 30px; }
+.pesan { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: rgb(239 231 214 / .18); border: 1px solid rgb(239 231 214 / .18); margin-top: 32px; }
+.pesan a { background: var(--hitam); padding: 28px 22px; transition: background .2s; } .pesan a:hover { background: #1c1e18; } .pesan b { display: block; font: 500 24px 'Cormorant Garamond', serif; } .pesan span { color: var(--redup); font-size: 14px; }
+.antar { text-align: center; border-top: 1px solid rgb(239 231 214 / .12); } .antar .merk { justify-content: center; margin-top: 28px; }
+blockquote { font: italic 500 28px/1.45 'Cormorant Garamond', serif; text-align: center; padding: 0 16px; } blockquote cite { font: 400 11px Jost, sans-serif; letter-spacing: .3em; text-transform: uppercase; color: var(--emas); }
+footer { background: #0a0b09; }
+@media (max-width: 900px) { .lajur, .privat { grid-template-columns: minmax(0, 1fr); } .lajur { gap: 28px; } .privat figure { min-height: 280px; } .hidang:nth-child(2) { transform: none; } .pesan { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .depan { padding-top: 80px; padding-bottom: 110px; } .hidang figure { height: 340px; } .pesan { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
 <body>
 <div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/#portofolio">Kembali</a><a class="go" href="/pesan?desain=restoran-sagara">Pesan desain ini</a></nav></div>
-<div class="layar"><img src="/demo/img/restoran-1.webp" alt="Ruang makan restoran dengan lampu hangat"><header class="wrap top"><b>Sagara Dining</b><ul><li><a href="#isi">Menu</a></li><li><a href="#isi">Ruang privat</a></li><li><a href="#isi">Reservasi</a></li><li><a href="#kontak">Kontak</a></li></ul></header>
-<div class="tengah"><p>Semarang · sejak sore hingga malam</p><h1>Makan malam yang<br>layak dikenang</h1><a class="btn" href="#">Reservasi meja</a></div></div>
-<main id="isi"><div class="kartu"><h2>Menu</h2>
-<h3>Pembuka</h3><ul><li><b>Lumpia rebung muda</b><span>Saus tauco manis</span><em>48K</em></li><li><b>Sup buntut bening</b><span>Kaldu 8 jam</span><em>86K</em></li></ul><h3>Utama</h3><ul><li><b>Iga bakar rempah</b><span>Sambal matah, nasi daun jeruk</span><em>128K</em></li><li><b>Kakap asam padeh</b><span>Belimbing wuluh</span><em>112K</em></li><li><b>Ayam betutu</b><span>Dimasak lambat 6 jam</span><em>98K</em></li></ul><h3>Penutup</h3><ul><li><b>Es teler pandan</b><span>Alpukat, nangka, kelapa muda</span><em>42K</em></li></ul></div>
-<div class="duo"><figure><img src="/demo/img/restoran-2.webp" alt="Meja makan dengan gelas di dekat jendela"></figure><div><h2>Ruang privat untuk 24 tamu</h2><p>Layar presentasi dan menu yang disusun bersama tim dapur.</p><a class="btn" href="#">Tanya jadwal</a></div></div></main>
-<!--lengkap-->
-<div class="lk u-besar t-garis k-tengah" style="--l:#0f1713;--s:#17231d;--t:#e8dfc9;--a:#c9a86a;--at:#0f1713;--kl:#0a100d;--kt:#a9a48f;--r:0px;--f:Cormorant, serif">
-<div class="lk-sek lk-pesan lk-merk"><div class="wrap"><h2>Dapur kami juga mengantar</h2><div class="lk-isi"><div class="lk-grup"><p>Pesan antar</p><div><a class="lk-logo lk-gojek" href="#"><img src="/demo/img/mitra/gojek.webp" alt="GoFood (Gojek)"></a><a class="lk-logo lk-grab" href="#"><img src="/demo/img/mitra/grab.webp" alt="GrabFood"></a></div></div></div><p class="lk-kecil">Logo hanya contoh tampilan, dipasang untuk usaha yang memang terdaftar di layanan tersebut.</p></div></div>
-<div class="lk-sek lk-tentang"><div class="wrap"><div><h2>Dapur kami</h2><p>Resep rumahan dari pesisir, dimasak perlahan dan disajikan dengan rapi.</p></div><ul><li><b>Ikan harian</b><span>Dari nelayan setempat</span></li><li><b>Bumbu digiling</b><span>Setiap pagi</span></li><li><b>Alergi</b><span>Sampaikan saat reservasi</span></li></ul></div></div>
-<div class="lk-sek lk-ulasan"><div class="wrap"><h2>Dari meja tamu</h2><div class="lk-isi"><blockquote><p>“Iga bakarnya empuk, pelayanannya tidak terburu-buru.”</p><cite>Tamu reservasi</cite></blockquote><blockquote><p>“Ruang privatnya pas untuk makan malam tim.”</p><cite>Tamu perusahaan</cite></blockquote></div><p class="lk-kecil">Contoh ulasan. Di website Anda diisi ulasan asli dari pelanggan.</p></div></div>
-<div class="lk-sek lk-tanya"><div class="wrap"><h2>Sering ditanyakan</h2><div class="lk-isi"><details open><summary>Apakah harus reservasi?</summary><p>Disarankan pada Jumat sampai Minggu.</p></details><details><summary>Bisa merayakan ulang tahun?</summary><p>Bisa, beri tahu kami saat memesan meja.</p></details><details><summary>Ada pilihan tanpa daging?</summary><p>Ada, tanyakan menu sayur hari itu.</p></details></div></div></div>
-<div class="lk-sek lk-kontak" id="kontak"><div class="wrap"><div><h2>Pesan meja untuk malam ini</h2><p>Jl. Contoh Raya No. 12, Semarang<br>WhatsApp 0800-0000-0000 · halo@contoh.id</p><a class="btn" href="#">Reservasi</a></div><dl><div><dt>Selasa–Jumat</dt><dd>16.00–22.00</dd></div><div><dt>Sabtu–Minggu</dt><dd>11.00–23.00</dd></div><div><dt>Senin</dt><dd>Tutup</dd></div></dl></div></div>
-<footer class="lk-kaki"><div class="wrap"><div class="lk-kolom"><div><b>Sagara Dining</b><p>Masakan Nusantara untuk makan malam yang tenang.</p></div><div><h3>Menu</h3><a href="#">Beranda</a><a href="#">Menu</a><a href="#">Ruang privat</a><a href="#kontak">Kontak</a></div><div><h3>Ikuti kami</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div></div><p class="lk-hak">© Sagara Dining · Contoh desain, data fiktif · Foto: Jason Leung, Nikita Tikhomirov / Unsplash</p></div></footer>
-</div>
-<!--/lengkap-->
+<div class="sampul"><img src="/demo/img/resto-ruang.webp" fetchpriority="high" alt="Ruang makan restoran dengan lampu temaram">
+<header class="wrap top"><b>Sagara Dining</b><ul><li><a href="#menu">Menu</a></li><li><a href="#privat">Ruang privat</a></li><li><a href="#reservasi">Reservasi</a></li><li><a href="#kontak">Kontak</a></li></ul><a class="btn" href="#reservasi">Reservasi</a></header>
+<div class="wrap depan"><p class="mata">Semarang · sejak sore hingga malam</p><h1>Makan malam yang <i>layak dikenang</i></h1><p>Rempah pesisir, bahan dari pasar hari itu, dan meja yang tidak diburu waktu.</p><div class="aksi"><a class="btn" href="#">Reservasi meja</a><a class="btn garis" href="#menu">Lihat menu</a></div></div></div>
+<main>
+<section id="andalan"><div class="wrap"><div class="kepala"><div><p class="mata">Dari dapur</p><h2>Hidangan andalan</h2></div></div><div class="tiga">
+<article class="hidang"><figure><img src="/demo/img/resto-iga.webp" loading="lazy" alt="Daging iris saus pekat"></figure><h3>Daging iris saus pekat</h3><p>Dimasak pelan, disajikan dengan puree kentang.</p><b>Rp 168K</b></article><article class="hidang"><figure><img src="/demo/img/resto-kuah.webp" loading="lazy" alt="Kerang saus daun"></figure><h3>Kerang saus daun</h3><p>Minyak daun harum dan rempah segar.</p><b>Rp 132K</b></article><article class="hidang"><figure><img src="/demo/img/resto-koki.webp" loading="lazy" alt="Sayur bakar musiman"></figure><h3>Sayur bakar musiman</h3><p>Disusun satu per satu di dapur.</p><b>Rp 78K</b></article></div></div></section>
+<section class="kertas" id="menu" style="margin-top:48px"><div class="wrap"><div class="cetak"><h2>Daftar menu</h2><p>Harga dalam ribuan rupiah, belum termasuk pajak.</p><div class="lajur">
+<div><h3>Pembuka</h3><ul><li><div><span>Lumpia rebung</span><span>48</span></div><small>Saus tauco manis</small></li><li><div><span>Sup buntut bening</span><span>86</span></div><small>Kaldu 8 jam</small></li><li><div><span>Gado-gado Sagara</span><span>52</span></div><small>Bumbu kacang sangrai</small></li></ul></div><div><h3>Utama</h3><ul><li><div><span>Iga bakar rempah</span><span>128</span></div><small>Sambal matah</small></li><li><div><span>Kakap asam padeh</span><span>112</span></div><small>Belimbing wuluh</small></li><li><div><span>Ayam betutu</span><span>98</span></div><small>Dimasak 6 jam</small></li></ul></div><div><h3>Penutup</h3><ul><li><div><span>Es teler pandan</span><span>42</span></div><small>Alpukat dan nangka</small></li><li><div><span>Klepon cair</span><span>38</span></div><small>Gula aren</small></li><li><div><span>Kopi tubruk</span><span>28</span></div><small>Toraja</small></li></ul></div></div></div></div></section>
+<section class="privat" id="privat"><figure><img src="/demo/img/resto-privat.webp" loading="lazy" alt="Ruang privat dengan meja bertaplak putih"></figure><div><p class="mata">Acara</p><h2>Ruang privat untuk 24 tamu</h2><p>Layar presentasi, menu yang disusun bersama dapur, dan satu pramusaji khusus.</p><a class="btn garis" href="#">Tanya jadwal</a></div></section>
+<section id="reservasi"><div class="wrap"><p class="mata">Reservasi</p><h2>Pesan meja lewat</h2><div class="pesan"><a href="#"><b>WhatsApp</b><span>Dibalas pada jam buka</span></a><a href="#"><b>Telepon</b><span>Untuk hari yang sama</span></a><a href="#"><b>Form website</b><span>Pilih tanggal dan jumlah tamu</span></a><a href="#"><b>Datang langsung</b><span>Bila meja tersedia</span></a></div></div></section>
+<section class="antar" id="antar"><div class="wrap"><h2>Dapur kami juga mengantar</h2><div class="merk"><a href="#"><img src="/demo/img/mitra/gojek.webp" loading="lazy" alt="GoFood (Gojek)"></a><a href="#"><img src="/demo/img/mitra/grab.webp" loading="lazy" alt="GrabFood"></a></div><p class="catatan">Logo hanya contoh tampilan, dipasang untuk usaha yang memang terdaftar di layanan tersebut.</p></div></section>
+<section class="antar"><div class="wrap"><div class="dua"><blockquote><p>“Iganya empuk, dan kami tidak pernah merasa diburu.”</p><cite>Tamu reservasi</cite></blockquote><blockquote><p>“Ruang privatnya pas untuk makan malam tim.”</p><cite>Tamu perusahaan</cite></blockquote></div><p class="catatan">Contoh ulasan. Di website Anda diisi ulasan asli dari pelanggan.</p></div></section>
+<section id="kontak" style="border-top:1px solid rgb(239 231 214 / .12)"><div class="wrap dua" style="align-items:start"><div><h2>Jam buka</h2><p style="margin:18px 0 28px;color:var(--redup)">Selasa–Jumat 16.00–22.00<br>Sabtu–Minggu 11.00–23.00 · Senin tutup<br><br>Jl. Contoh Raya No. 12, Semarang<br>WhatsApp 0800-0000-0000</p><a class="btn" href="#">Buka di Peta</a></div><div><details open><summary>Apakah harus reservasi?</summary><p>Disarankan pada Jumat sampai Minggu.</p></details><details><summary>Bisa merayakan ulang tahun?</summary><p>Bisa, beri tahu kami saat memesan meja.</p></details><details><summary>Ada pilihan tanpa daging?</summary><p>Ada, tanyakan menu sayur hari itu.</p></details></div></div></section>
+</main>
+<footer><div class="wrap">
+  <div class="kolom">
+    <div><b>Sagara Dining</b><p>Masakan Nusantara untuk makan malam yang tenang.</p></div>
+    <div><h3>Menu</h3><a href="#andalan">Hidangan andalan</a><a href="#menu">Daftar menu</a><a href="#privat">Ruang privat</a></div>
+    <div><h3>Bantuan</h3><a href="#reservasi">Reservasi</a><a href="#antar">Pesan antar</a><a href="#kontak">Tanya jawab</a></div>
+    <div><h3>Ikuti kami</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+  </div>
+  <p class="hak">© Sagara Dining · Contoh desain, data fiktif · Foto dari Unsplash</p>
+</div></footer>
 </body>
 </html>

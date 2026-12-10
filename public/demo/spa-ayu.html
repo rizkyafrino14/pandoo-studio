@@ -12,46 +12,55 @@
 <meta property="og:image:height" content="630">
 <title>Demo Desain: Ayu Beauty Care</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Mulish:wght@300;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Mulish:wght@300;400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/demo/demo.css">
-<link rel="stylesheet" href="/demo/lengkap.css">
+<link rel="stylesheet" href="/demo/dasar.css">
 <script src="/demo/demo.js"></script>
 <style>
-img { display: block; width: 100%; height: 100%; object-fit: cover; }
-h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
-.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
-.top ul { display: flex; gap: 26px; }
-.btn { display: inline-block; font-weight: 700; padding: 13px 22px; white-space: nowrap; }
-@media (max-width: 800px) { .top ul { display: none; } }
-body { font: 300 17px/1.75 Mulish, sans-serif; background: #e9efe6; color: #2f3d33; }
-h1, h2, .top b { font-family: Italiana, serif; font-weight: 400; }
-.top b { font-size: 30px; } .top ul { font-weight: 600; font-size: 14px; } .btn { background: #2f3d33; color: #f4f1ea; border-radius: 999px; font-weight: 600; }
-.lengkung { display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: clamp(10px,2.5vw,32px); align-items: end; padding-top: 20px; } .lengkung figure { border-radius: 999px 999px 18px 18px; overflow: hidden; aspect-ratio: 3/5; } .lengkung figure:nth-child(2) { aspect-ratio: 3/5.8; }
-.sapa { text-align: center; padding: 48px 0 80px; } h1 { font-size: clamp(42px,7vw,94px); } .sapa p { max-width: 480px; margin: 16px auto 28px; }
-.rawat { background: #faf8f3; border-radius: 48px 48px 0 0; padding: 80px 0; } .dua { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: 56px; align-items: start; }
-.tempel { position: sticky; top: 80px; } .tempel figure { aspect-ratio: 4/5; border-radius: 999px; overflow: hidden; } h2 { font-size: clamp(34px,4vw,54px); margin-bottom: 20px; }
-.rawat li { background: #e9efe6; border-radius: 24px; padding: 22px 28px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; gap: 16px; } .rawat li b { font: 400 25px Italiana, serif; display: block; } .rawat li span { font-weight: 600; white-space: nowrap; }
-.voucher { margin-top: 32px; border: 2px dashed #7c9179; border-radius: 28px; padding: 28px; text-align: center; }
-.kaki { background: #faf8f3; padding: 28px 0; font-size: 13px; }
-@media (max-width: 800px) { .dua { grid-template-columns: 1fr; } .tempel { position: static; } .tempel figure { aspect-ratio: 4/3; border-radius: 28px; } }
+:root { --lumut: #2e3d34; --sabun: #faf7f2; --tanah: #b9775f; --daun: #e6e9e0; }
+body { font: 300 16px/1.85 Mulish, system-ui, sans-serif; background: var(--sabun); color: var(--lumut); }
+h1, h2, h3, .top b { font-family: 'Tenor Sans', sans-serif; font-weight: 400; }
+h2 { font-size: clamp(28px, 3.6vw, 44px); }
+.mata { font-size: 11px; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; color: var(--tanah); margin-bottom: 14px; }
+.btn { background: var(--tanah); color: #fff; font-weight: 700; font-size: 13px; letter-spacing: .08em; padding: 14px 30px; border-radius: 999px; }
+.btn.garis { background: none; color: var(--lumut); box-shadow: inset 0 0 0 1px #b6beb0; }
+.top b { font-size: 26px; letter-spacing: .08em; } .top ul { font-weight: 400; font-size: 14px; letter-spacing: .06em; }
+.depan { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, .72fr); gap: 18px; align-items: stretch; padding-top: 16px; }
+.depan > div { align-self: center; padding-right: 24px; } h1 { font-size: clamp(36px, 4.6vw, 60px); line-height: 1.18; } .depan p:not(.mata) { margin: 22px 0 32px; max-width: 400px; }
+.depan figure { height: 580px; border-radius: 999px 999px 20px 20px; } .depan figure:last-child { height: 440px; align-self: end; border-radius: 20px 20px 999px 999px; }
+.tengah { text-align: center; max-width: 560px; margin: 0 auto 44px; }
+.rawat { background: var(--daun); }
+.kartu { background: var(--sabun); border-radius: 24px; overflow: hidden; } .kartu figure { height: 240px; } .kartu > div { padding: 24px 28px 28px; } .kartu h3 { font-size: 23px; margin-bottom: 8px; }
+.kartu li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid #e2e4da; } .kartu li small { display: block; opacity: .65; font-size: 12px; line-height: 1.4; } .kartu li b { font-weight: 700; white-space: nowrap; }
+.ruang { position: relative; isolation: isolate; color: #fff; padding: 160px 0; text-align: center; } .ruang > img { position: absolute; inset: 0; z-index: -2; } .ruang::after { content: ""; position: absolute; inset: 0; z-index: -1; background: rgb(20 24 20 / .55); } .ruang p { max-width: 520px; margin: 16px auto 0; }
+.voucher { background: var(--lumut); color: var(--sabun); border-radius: 30px; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .voucher > div { padding: clamp(32px, 6vw, 72px); align-self: center; } .voucher figure { min-height: 360px; } .voucher p { opacity: .8; margin: 14px 0 28px; }
+.jalur { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; } .jalur a { background: #fff; border-radius: 999px; padding: 22px 28px; text-align: center; line-height: 1.5; transition: background .2s; } .jalur a:hover { background: var(--daun); } .jalur b { display: block; font-weight: 700; } .jalur span { font-size: 13px; opacity: .65; }
+blockquote { text-align: center; font: 400 21px/1.6 'Tenor Sans', sans-serif; padding: 0 12px; } blockquote cite { font-family: Mulish, sans-serif; }
+footer { background: var(--lumut); color: var(--sabun); }
+@media (max-width: 900px) { .depan { grid-template-columns: 1fr 1fr; } .depan > div { grid-column: 1 / -1; padding: 24px 0; } .depan figure, .depan figure:last-child { height: 360px; } .voucher { grid-template-columns: minmax(0, 1fr); } .voucher figure { min-height: 240px; } .jalur { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .jalur { grid-template-columns: minmax(0, 1fr); } .ruang { padding: 96px 0; } }
 </style>
 </head>
 <body>
 <div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/#portofolio">Kembali</a><a class="go" href="/pesan?desain=spa-ayu">Pesan desain ini</a></nav></div>
-<header class="wrap top"><b>Ayu Beauty</b><ul><li><a href="#isi">Perawatan</a></li><li><a href="#isi">Voucher</a></li><li><a href="#kontak">Kontak</a></li></ul><a class="btn" href="#">Booking</a></header>
-<div class="wrap lengkung"><figure><img src="/demo/img/spa-3.webp" alt="Perempuan berjubah putih bersantai"></figure><figure><img src="/demo/img/spa-1.webp" alt="Perawatan masker wajah"></figure><figure><img src="/demo/img/spa-4.webp" alt="Tamu menjalani perawatan wajah"></figure></div>
-<div class="wrap sapa"><h1>Waktu tenang<br>untuk kulit Anda</h1><p>Facial dan perawatan tubuh dengan jadwal tanpa antre, satu terapis untuk satu tamu.</p><a class="btn" href="#">Booking jadwal</a></div>
-<main id="isi"><section class="rawat"><div class="wrap dua"><div class="tempel"><figure><img src="/demo/img/spa-4.webp" alt="Perawatan wajah di ruang tenang"></figure></div><div><h2>Perawatan</h2><ul>
-<li><div><b>Facial dasar</b>60 menit</div><span>Rp 120.000</span></li><li><div><b>Facial acne care</b>75 menit</div><span>Rp 175.000</span></li><li><div><b>Brightening</b>75 menit</div><span>Rp 220.000</span></li><li><div><b>Lulur dan pijat</b>90 menit</div><span>Rp 200.000</span></li><li><div><b>Creambath</b>45 menit</div><span>Rp 90.000</span></li></ul><div class="voucher"><h2>Voucher hadiah</h2><p>Untuk ibu, sahabat, atau calon pengantin. Mulai Rp 150.000.</p></div></div></div></section></main>
-<!--lengkap-->
-<div class="lk u-kartu t-tengah k-nama" style="--l:#e9efe6;--s:#faf8f3;--t:#2f3d33;--a:#2f3d33;--at:#f4f1ea;--kl:#2f3d33;--kt:#cdd6c9;--r:32px;--f:Italiana, serif">
-<div class="lk-sek lk-pesan lk-saluran"><div class="wrap"><h2>Booking bisa melalui</h2><div class="lk-isi"><a class="lk-jalur" href="#"><b>WhatsApp</b><span>Pilih jam perawatan</span></a><a class="lk-jalur" href="#"><b>Telepon</b><span>Tanya ketersediaan</span></a><a class="lk-jalur" href="#"><b>Instagram</b><span>Kirim pesan</span></a><a class="lk-jalur" href="#"><b>Datang langsung</b><span>Jika ada ruang kosong</span></a></div><p class="lk-kecil">Pembayaran: tunai, transfer, QRIS, atau voucher.</p></div></div>
-<div class="lk-sek lk-tentang"><div class="wrap"><div><h2>Tentang kami</h2><p>Ruang perawatan khusus perempuan dengan jumlah tamu dibatasi agar tetap tenang.</p></div><ul><li><b>Khusus perempuan</b><span>Terapis dan tamu</span></li><li><b>Konsultasi kulit</b><span>Sebelum perawatan</span></li><li><b>Alat bersih</b><span>Disiapkan per tamu</span></li></ul></div></div>
-<div class="lk-sek lk-ulasan"><div class="wrap"><h2>Kata tamu</h2><div class="lk-isi"><blockquote><p>“Tenang sekali, tidak ditawari produk terus-menerus.”</p><cite>Mbak Rani</cite></blockquote><blockquote><p>“Kulit saya terasa lebih bersih.”</p><cite>Ibu Mira</cite></blockquote><blockquote><p>“Voucher-nya jadi kado untuk ibu saya.”</p><cite>Tika</cite></blockquote></div><p class="lk-kecil">Contoh ulasan. Di website Anda diisi ulasan asli dari pelanggan.</p></div></div>
-<div class="lk-sek lk-tanya"><div class="wrap"><h2>Sering ditanyakan</h2><div class="lk-isi"><details open><summary>Kulit sensitif bisa facial?</summary><p>Bisa. Sampaikan saat konsultasi agar produknya disesuaikan.</p></details><details><summary>Voucher berlaku berapa lama?</summary><p>Enam bulan sejak dibeli.</p></details><details><summary>Bisa untuk calon pengantin?</summary><p>Ada rangkaian perawatan yang dijadwalkan sebulan sebelumnya.</p></details></div></div></div>
-<div class="lk-sek lk-kontak" id="kontak"><div class="wrap"><div><h2>Sediakan waktu untuk diri sendiri</h2><p>Jl. Contoh Raya No. 12, Semarang<br>WhatsApp 0800-0000-0000 · halo@contoh.id</p><a class="btn" href="#">Booking jadwal</a></div><dl><div><dt>Senin–Sabtu</dt><dd>09.00–19.00</dd></div><div><dt>Minggu</dt><dd>10.00–17.00</dd></div><div><dt>Booking terakhir</dt><dd>17.30</dd></div></dl></div></div>
-<footer class="lk-kaki"><div class="wrap"><div class="lk-kolom"><div><b>Ayu Beauty Care</b><p>Facial dan perawatan tubuh dengan jadwal.</p></div><div><h3>Menu</h3><a href="#">Beranda</a><a href="#">Perawatan</a><a href="#">Voucher</a><a href="#kontak">Kontak</a></div><div><h3>Ikuti kami</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div></div><p class="lk-hak">© Ayu Beauty Care · Contoh desain, data fiktif · Foto: Rosa Rafael, Usen Parmanov, kimia kazemi / Unsplash</p></div></footer>
-</div>
-<!--/lengkap-->
+<header class="wrap top"><b>Ayu Beauty</b><ul><li><a href="#perawatan">Perawatan</a></li><li><a href="#ruang">Ruangan</a></li><li><a href="#voucher">Voucher</a></li><li><a href="#kontak">Kontak</a></li></ul><a class="btn" href="#booking">Booking</a></header>
+<div class="wrap depan"><div><p class="mata">Khusus perempuan</p><h1>Waktu tenang untuk kulit dan tubuh Anda</h1><p>Satu terapis untuk satu tamu, dengan jadwal tanpa antre.</p><div class="aksi"><a class="btn" href="#">Booking jadwal</a><a class="btn garis" href="#perawatan">Lihat perawatan</a></div></div><figure><img src="/demo/img/spa-1.webp" fetchpriority="high" alt="Perawatan masker wajah"></figure><figure><img src="/demo/img/spa-batu.webp" fetchpriority="high" alt="Pijat batu hangat di punggung"></figure></div>
+<main>
+<section class="rawat" id="perawatan" style="margin-top:96px"><div class="wrap"><div class="tengah"><p class="mata">Menu perawatan</p><h2>Pilih sesuai kebutuhan</h2></div><div class="tiga"><article class="kartu"><figure><img src="/demo/img/spa-masker.webp" loading="lazy" alt="Perawatan wajah"></figure><div><h3>Wajah</h3><ul><li><span>Facial dasar<small>60 menit</small></span><b>Rp 120rb</b></li><li><span>Facial acne care<small>75 menit</small></span><b>Rp 175rb</b></li><li><span>Brightening<small>75 menit</small></span><b>Rp 220rb</b></li></ul></div></article><article class="kartu"><figure><img src="/demo/img/spa-minyak.webp" loading="lazy" alt="Perawatan tubuh"></figure><div><h3>Tubuh</h3><ul><li><span>Pijat minyak<small>60 menit</small></span><b>Rp 150rb</b></li><li><span>Lulur dan pijat<small>90 menit</small></span><b>Rp 200rb</b></li><li><span>Batu hangat<small>90 menit</small></span><b>Rp 250rb</b></li></ul></div></article><article class="kartu"><figure><img src="/demo/img/spa-lilin.webp" loading="lazy" alt="Perawatan paket"></figure><div><h3>Paket</h3><ul><li><span>Paket tenang<small>Facial + pijat</small></span><b>Rp 280rb</b></li><li><span>Calon pengantin<small>3 kali datang</small></span><b>Rp 750rb</b></li><li><span>Creambath<small>45 menit</small></span><b>Rp 90rb</b></li></ul></div></article></div></div></section>
+<div class="ruang" id="ruang"><img src="/demo/img/spa-uap.webp" loading="lazy" alt="Ruang uap dengan cahaya hangat"><div class="wrap"><h2>Ruangan yang membuat Anda lupa waktu</h2><p>Ruang uap, kamar bilas, dan teh hangat setelah perawatan.</p></div></div>
+<section id="voucher"><div class="wrap"><div class="voucher"><div><h2>Voucher hadiah</h2><p>Untuk ibu, sahabat, atau calon pengantin. Mulai Rp 150.000, berlaku enam bulan.</p><a class="btn" href="#">Beli voucher</a></div><figure><img src="/demo/img/spa-4.webp" loading="lazy" alt="Tamu menjalani perawatan wajah"></figure></div></div></section>
+<section id="booking" style="padding-top:0"><div class="wrap"><div class="tengah"><h2>Booking bisa melalui</h2></div><div class="jalur"><a href="#"><b>WhatsApp</b><span>Pilih jam perawatan</span></a><a href="#"><b>Telepon</b><span>Tanya ketersediaan</span></a><a href="#"><b>Instagram</b><span>Kirim pesan</span></a><a href="#"><b>Datang langsung</b><span>Jika ada ruang kosong</span></a></div></div></section>
+<section class="rawat"><div class="wrap"><div class="tiga"><blockquote><p>“Tenang sekali, tidak ditawari produk terus-menerus.”</p><cite>Mbak Rani</cite></blockquote><blockquote><p>“Kulit saya terasa jauh lebih bersih.”</p><cite>Ibu Mira</cite></blockquote><blockquote><p>“Vouchernya jadi kado untuk ibu saya.”</p><cite>Tika</cite></blockquote></div><p class="catatan">Contoh ulasan. Di website Anda diisi ulasan asli dari pelanggan.</p></div></section>
+<section id="kontak"><div class="wrap dua" style="align-items:start"><div><h2>Kunjungi kami</h2><p style="margin:18px 0 28px">Senin–Sabtu 09.00–19.00<br>Minggu 10.00–17.00<br>Jl. Contoh Raya No. 12, Semarang<br>WhatsApp 0800-0000-0000</p><a class="btn" href="#">Buka di Peta</a></div><div><details open><summary>Kulit sensitif bisa facial?</summary><p>Bisa. Sampaikan saat konsultasi agar produknya disesuaikan.</p></details><details><summary>Cara pembayarannya?</summary><p>Tunai, transfer, QRIS, atau voucher.</p></details><details><summary>Bisa untuk calon pengantin?</summary><p>Ada rangkaian perawatan yang dijadwalkan sebulan sebelumnya.</p></details></div></div></section>
+</main>
+<footer><div class="wrap">
+  <div class="kolom">
+    <div><b>Ayu Beauty Care</b><p>Facial dan perawatan tubuh dengan jadwal.</p></div>
+    <div><h3>Menu</h3><a href="#perawatan">Perawatan</a><a href="#ruang">Ruangan</a><a href="#voucher">Voucher</a></div>
+    <div><h3>Bantuan</h3><a href="#booking">Booking</a><a href="#kontak">Tanya jawab</a><a href="#kontak">Lokasi</a></div>
+    <div><h3>Ikuti kami</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+  </div>
+  <p class="hak">© Ayu Beauty Care · Contoh desain, data fiktif · Foto dari Unsplash</p>
+</div></footer>
 </body>
 </html>
