@@ -84,7 +84,7 @@ export const projects = [
     challenge:
       'Calon klien tender meminta bukti pengalaman, sementara dokumentasi proyek tercecer di banyak ponsel.',
     solution:
-      'Profil perusahaan dengan galeri proyek terkelompok, daftar layanan, legalitas, dan formulir minta penawaran.',
+      'Profil perusahaan dengan galeri proyek, daftar layanan, cara kerja, dan formulir minta penawaran.',
     results: [
       'Target skor PageSpeed mobile 90+',
       'Portofolio proyek siap dikirim sebagai satu tautan',
@@ -113,10 +113,10 @@ export const projects = [
     tab: 'Barbershop',
     packageId: 'landing',
     name: 'Rapi Barbershop',
-    type: 'Landing Page Harga, Barber & Booking WhatsApp',
+    type: 'Landing Page Harga, Galeri & Booking WhatsApp',
     categories: ['UMKM', 'Landing Page'],
     challenge: 'Antrean dan jadwal barber diatur lewat chat, sehingga pelanggan sering datang saat kursi penuh.',
-    solution: 'Satu halaman berisi daftar harga, profil barber, jam buka, dan tombol booking yang mengisi pesan WhatsApp.',
+    solution: 'Satu halaman berisi daftar harga, galeri hasil potongan, jam kosong, dan tombol booking yang mengisi pesan WhatsApp.',
     results: ['Target skor PageSpeed mobile 90+', 'Harga jelas sebelum pelanggan bertanya', 'Booking cukup dari satu tombol'],
   },
   {
@@ -182,7 +182,7 @@ export const projects = [
     type: 'Profil Pengembang, Pilihan Unit & Jadwal Survei',
     categories: ['Company Profile'],
     challenge: 'Calon pembeli sulit membandingkan tipe unit karena brosur tersebar dan cepat usang.',
-    solution: 'Katalog tipe rumah dengan spesifikasi, alur pembelian, dan tombol jadwal survei.',
+    solution: 'Katalog tipe rumah dengan spesifikasi, simulasi cicilan, dan tombol jadwal survei.',
     results: ['Target skor PageSpeed mobile 90+', 'Semua tipe dalam satu tautan', 'Survei dijadwalkan dari satu tombol'],
   },
   {
