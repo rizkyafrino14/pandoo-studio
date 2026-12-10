@@ -57,10 +57,15 @@ export function nomor(nilai) {
 }
 const bisaWa = (hp) => hp.startsWith('628');
 
-export function pesanAwal(p) {
+// Demo dibuka dengan nama usaha calon klien (lihat public/demo/demo.js).
+export function tautanDemo(p) {
   const demo = JENIS[p.jenis]?.[1] ?? JENIS.lainnya[1];
+  return `${SITE}/demo/${demo}?${new URLSearchParams({ nama: p.nama.slice(0, 40) })}`;
+}
+
+export function pesanAwal(p) {
   const nama = process.env.NAMA_PENGIRIM || 'tim';
-  return `Halo, saya ${nama} dari Pandoo Studio. Saya menemukan ${p.nama} dan sepertinya belum punya website. Ini contoh tampilan untuk usaha sejenis: ${SITE}/demo/${demo}\n\nKalau berkenan, saya bisa buatkan contoh dengan nama ${p.nama}, gratis dilihat dan tidak harus pesan. Kalau tidak berminat, abaikan saja, saya tidak akan menghubungi lagi.`;
+  return `Halo, saya ${nama} dari Pandoo Studio. Saya menemukan ${p.nama} dan sepertinya belum punya website. Saya coba buatkan contoh tampilannya dengan nama usaha Bapak/Ibu: ${tautanDemo(p)}\n\nIsi dan harganya masih contoh. Gratis dilihat dan tidak harus pesan. Kalau tidak berminat, abaikan saja, saya tidak akan menghubungi lagi.`;
 }
 const pesanLanjut = (p) =>
   `Halo, saya menindaklanjuti pesan soal contoh website untuk ${p.nama}. Kalau belum perlu, tidak apa-apa, cukup abaikan. Terima kasih.`;
@@ -73,7 +78,7 @@ function kartu(p, teks = pesanAwal(p)) {
     p.alamat && esc(p.alamat),
     p.hp ? `+${p.hp}${bisaWa(p.hp) ? '' : ' (telepon biasa, bukan WhatsApp)'}` : 'Nomor belum ada: cek di Google Maps',
   ];
-  const tombol = [[{ text: 'Cek di Maps', url: peta }]];
+  const tombol = [[{ text: 'Cek di Maps', url: peta }, { text: 'Lihat demo', url: tautanDemo(p) }]];
   if (p.hp && bisaWa(p.hp) && p.status !== 'tolak') {
     tombol[0].push({ text: 'Buka WhatsApp', url: `https://wa.me/${p.hp}?text=${encodeURIComponent(teks)}` });
   }

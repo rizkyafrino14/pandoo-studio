@@ -4,3 +4,34 @@ if (window.self !== window.top) document.documentElement.classList.add('embed');
 document.addEventListener('click', (e) => {
   if (e.target.closest('a[href="#"]')) e.preventDefault();
 });
+
+// ?nama=... mengganti nama usaha contoh dengan nama calon klien, mis. /demo/klinik-gigi?nama=Klinik+Sehat
+// Nama yang lebih panjang ditulis lebih dulu.
+const NAMA_CONTOH = {
+  'anyam-rumah': ['Anyam Rumah'],
+  'barbershop-rapi': ['Rapi Barbershop', 'RAPI'],
+  'batik-lestari': ['BATIK LESTARI', 'Batik Lestari'],
+  'bimbel-cerdas': ['Bimbel Cerdas Mandiri', 'Cerdas Mandiri'],
+  'karya-mandiri': ['CV Karya Mandiri', 'Karya Mandiri', 'KARYA MANDIRI'],
+  'katering-bu-sari': ['Katering Bu Sari'],
+  'klinik-gigi': ['Klinik Gigi Senyum Sehat', 'Senyum Sehat'],
+  'kopi-senja': ['Kopi Senja Nusantara', 'Kopi Senja', 'KOPI SENJA'],
+};
+
+document.addEventListener('DOMContentLoaded', () => {
+  const nama = (new URLSearchParams(location.search).get('nama') || '').replace(/\s+/g, ' ').trim().slice(0, 40);
+  const contoh = NAMA_CONTOH[location.pathname.split('/').pop().replace('.html', '')];
+  if (!nama || !contoh) return;
+
+  // Hanya teks yang diubah (bukan HTML), sehingga isi tautan tidak bisa menyisipkan kode.
+  const pola = new RegExp(contoh.join('|'), 'g');
+  const ganti = (teks) => teks.replace(pola, () => nama);
+  const jalan = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  while (jalan.nextNode()) {
+    const simpul = jalan.currentNode;
+    if (!simpul.parentElement.closest('script, style, .pd')) simpul.nodeValue = ganti(simpul.nodeValue);
+  }
+  document.title = ganti(document.title);
+  const catatan = document.querySelector('.pd span');
+  if (catatan) catatan.textContent = `· untuk ${nama}, isi dan harga masih contoh`;
+});
