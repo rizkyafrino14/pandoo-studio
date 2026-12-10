@@ -22,7 +22,7 @@ export const site = {
 export const socialLinks = [
   { href: 'https://www.instagram.com/PandooStudio', label: 'Instagram' },
   { href: 'https://www.tiktok.com/@PandooStudio', label: 'TikTok' },
-  { href: 'https://www.facebook.com/PandooStudio', label: 'Facebook' },
+  { href: 'https://www.youtube.com/@PandooStudio', label: 'YouTube' },
 ];
 
 export function waLink(message) {
