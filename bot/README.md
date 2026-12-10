@@ -1,0 +1,30 @@
+# Bot pencari klien
+
+Bot Telegram pribadi: mencari usaha yang belum mencantumkan website, mencatat statusnya, dan menyiapkan pesan WhatsApp. **Bot tidak mengirim pesan ke calon klien**; Anda yang menekan kirim.
+
+## Pasang (sekali)
+
+1. Di Telegram, buka **@BotFather**, kirim `/newbot`, ikuti petunjuk, lalu salin token.
+2. Salin `bot/.env.example` menjadi `bot/.env`, isi `TELEGRAM_TOKEN` dan `NAMA_PENGIRIM`. Jangan bagikan token ke siapa pun.
+3. Jalankan `node bot/pencari-klien.mjs`, lalu kirim `/start` ke bot Anda. Ia membalas ID Anda.
+4. Isi `OWNER_ID` di `bot/.env`, hentikan bot (`Ctrl+C`), jalankan lagi.
+
+Bot hanya hidup selama perintah itu berjalan di komputer Anda.
+
+## Perintah
+
+| Perintah | Guna |
+|---|---|
+| `/cari klinik Semarang` | Cari usaha tanpa website (data OpenStreetMap, radius 10 km dari pusat kota) |
+| `/tambah nama \| nomor \| jenis \| kota` | Catat temuan dari Google Maps atau kenalan |
+| `/nomor 3 0812xxxx` | Isi nomor calon hasil `/cari` |
+| `/daftar` | Ringkasan dan antrean yang belum dihubungi |
+| `/lihat 3` | Buka satu calon |
+| `/followup` | Yang belum membalas setelah 3 hari (sekali saja) |
+
+## Batasan
+
+- Data OpenStreetMap di Indonesia belum lengkap, terutama nomor telepon. `/tambah` dari Google Maps biasanya lebih berhasil.
+- "Tanpa website" berarti tidak tercatat di peta. Selalu cek dulu.
+- Hubungi paling banyak 5 usaha per hari, satu per satu. Yang menolak ditandai **Menolak** dan tidak dihubungi lagi.
+- Data calon ada di `bot/data/` (tidak ikut git). Isinya nomor orang: jangan disebarkan.

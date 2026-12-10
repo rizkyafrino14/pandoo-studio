@@ -6,3 +6,6 @@ out/
 
 foto-asli/
 google-bisnis/
+
+bot/.env
+bot/data/
