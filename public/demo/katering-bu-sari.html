@@ -12,21 +12,45 @@
 <meta property="og:image:height" content="630">
 <title>Demo Desain: Katering Bu Sari</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/demo/demo.css">
-<link rel="stylesheet" href="/demo/tema.css">
 <script src="/demo/demo.js"></script>
-<style>:root { --judul: 'Lora'; --teks: 'Nunito Sans'; --tinta:#33241a; --dasar:#fffaf1; --lembut:#f7ead0; --gelap:#1f4328; --kartu:#fff; --aksen:#2f6b3a; --di-aksen:#fff; --lengkung:12px; }</style>
+<style>
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+.top ul { display: flex; gap: 26px; }
+.btn { display: inline-block; font-weight: 700; padding: 13px 22px; white-space: nowrap; }
+@media (max-width: 800px) { .top ul { display: none; } }
+body { font: 400 17px/1.65 Nunito, sans-serif; background: #fdf3e1; color: #3b2415; }
+.top b { font: 700 32px Caveat, cursive; color: #b23a1b; } .top ul { font-weight: 700; }
+.btn { background: #b23a1b; color: #fff; border-radius: 999px; }
+.hero { text-align: center; padding: 40px 0 0; } h1 { font-size: clamp(40px,7vw,84px); font-weight: 900; } h1 em { display: block; font: 700 1.1em Caveat, cursive; color: #b23a1b; }
+.hero p { max-width: 520px; margin: 16px auto 28px; }
+.piring { display: flex; justify-content: center; align-items: center; margin: 48px auto 0; max-width: 960px; padding: 0 16px; }
+.piring figure { aspect-ratio: 1; border-radius: 50%; overflow: hidden; border: 10px solid #fff; box-shadow: 0 30px 50px -24px rgb(59 36 21 / .6); width: 34%; flex: none; margin: 0 -3%; }
+.piring figure:nth-child(2) { width: 46%; z-index: 2; }
+.struk { padding: 96px 0; } h2 { font: 700 clamp(40px,5vw,60px) Caveat, cursive; text-align: center; margin-bottom: 32px; }
+.baris { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 28px; align-items: start; }
+.nota { background: #fff; padding: 28px 24px 36px; font-family: 'Courier New', monospace; font-size: 15px; box-shadow: 0 20px 34px -24px rgb(0 0 0 / .5); transform: rotate(-1.5deg); border-top: 10px solid #b23a1b; }
+.nota:nth-child(2) { transform: rotate(1.5deg); } .nota h3 { font-size: 20px; text-align: center; } .nota li { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px dashed #bda58a; padding: 8px 0; }
+.nota strong { display: block; text-align: center; font-size: 26px; margin-top: 18px; }
+.alur { background: #3b2415; color: #fdf3e1; padding: 80px 0; }
+.alur ol { max-width: 760px; margin: 0 auto; } .alur li { width: 62%; background: #4d3222; border-radius: 20px; padding: 20px 24px; margin-bottom: 16px; } .alur li:nth-child(even) { margin-left: 38%; background: #b23a1b; }
+.alur b { font: 700 30px Caveat, cursive; display: block; }
+.kaki { padding: 28px 0; font-size: 13px; }
+@media (max-width: 800px) { .baris { grid-template-columns: 1fr; } .alur li, .alur li:nth-child(even) { width: 100%; margin-left: 0; } }
+</style>
 </head>
 <body>
 <div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/#portofolio">Kembali</a><a class="go" href="/pesan?desain=katering-bu-sari">Pesan desain ini</a></nav></div>
-<header class="wrap top"><b>Katering Bu Sari</b><ul><li><a href="#isi">Menu</a></li><li><a href="#isi">Paket</a></li><li><a href="#isi">Cara pesan</a></li></ul><a class="btn" href="#">Pesan</a></header>
-<div class="hero-belah"><div class="wrap"><div><h1>Masakan rumahan untuk acara Anda.</h1><p class="lead">Nasi kotak, tumpeng, dan prasmanan untuk arisan, kantor, dan syukuran. Dimasak segar pada hari acara.</p><div class="aksi"><a class="btn" href="#">Pesan via WhatsApp</a><a class="btn garis" href="#isi">Lihat paket</a></div></div><figure><img src="/demo/img/katering-1.webp" alt="Nasi dengan ayam bakar, urap, dan lalapan" fetchpriority="high"></figure></div></div>
-<main id="isi">
-<section class=""><div class="wrap"><div class="kepala"><h2>Pilihan paket</h2><p>Menu bisa disesuaikan dengan selera dan anggaran.</p></div><div class="kartu"><article><figure><img src="/demo/img/katering-2.webp" alt="Nasi Kotak" loading="lazy"></figure><div class="isi"><h3>Nasi Kotak</h3><p>Nasi, lauk utama, sayur, sambal, kerupuk. Minimal 20 kotak.</p><strong>Rp 25.000 / kotak</strong></div></article><article><figure><img src="/demo/img/katering-1.webp" alt="Tumpeng Syukuran" loading="lazy"></figure><div class="isi"><h3>Tumpeng Syukuran</h3><p>Nasi kuning dengan 6 lauk dan hiasan, untuk 10 orang.</p><strong>Rp 450.000</strong></div></article><article><figure><img src="/demo/img/katering-3.webp" alt="Prasmanan" loading="lazy"></figure><div class="isi"><h3>Prasmanan</h3><p>6 menu pilihan, perlengkapan, dan petugas. Minimal 50 orang.</p><strong>Rp 55.000 / orang</strong></div></article></div></div></section>
-<section class="alt"><div class="wrap dua"><figure><img src="/demo/img/katering-3.webp" alt="Sepiring nasi dengan lauk dan sayur" loading="lazy"></figure><div><h2>Cara memesan</h2><ol class="langkah"><li><div><b>Pilih paket</b><br>Tentukan jenis dan jumlah porsi.</div></li><li><div><b>Kirim tanggal</b><br>Pesan minimal 3 hari sebelum acara.</div></li><li><div><b>Bayar DP 50%</b><br>Transfer atau QRIS.</div></li><li><div><b>Diantar</b><br>Sampai di lokasi tepat waktu.</div></li></ol></div></div></section>
-<section class="ajak gelap"><div class="wrap"><h2>Ada acara dalam waktu dekat?</h2><p>Sebutkan tanggal dan jumlah tamu, kami bantu hitungkan menunya.</p><div class="aksi"><a class="btn" href="#">Tanya menu</a></div></div></section>
-</main>
-<footer><div class="wrap">© Katering Bu Sari · Contoh desain, data fiktif · Foto: Mufid Majnun, Aldrin Rachman Pradana, Takashi Miyazaki / Unsplash</div></footer>
+<header class="wrap top"><b>Katering Bu Sari</b><ul><li><a href="#isi">Paket</a></li><li><a href="#isi">Cara pesan</a></li></ul><a class="btn" href="#">Pesan</a></header>
+<div class="hero wrap"><h1><em>Masakan rumahan</em>untuk acara Anda</h1><p>Nasi kotak, tumpeng, dan prasmanan untuk arisan, kantor, dan syukuran. Dimasak segar pada hari acara.</p><a class="btn" href="#">Pesan via WhatsApp</a></div>
+<div class="piring"><figure><img src="/demo/img/katering-2.webp" alt="Nasi dengan lauk di piring putih"></figure><figure><img src="/demo/img/katering-1.webp" alt="Nasi dengan ayam bakar dan urap"></figure><figure><img src="/demo/img/katering-3.webp" alt="Sepiring nasi, lauk, dan sayur"></figure></div>
+<main id="isi"><section class="struk"><div class="wrap"><h2>Pilih paketnya</h2><div class="baris">
+<div class="nota"><h3>NASI KOTAK</h3><ul><li><span>Nasi putih</span><span>✓</span></li><li><span>Ayam bakar</span><span>✓</span></li><li><span>Urap sayur</span><span>✓</span></li><li><span>Sambal, kerupuk</span><span>✓</span></li></ul><strong>25rb /kotak</strong></div><div class="nota"><h3>TUMPENG</h3><ul><li><span>Nasi kuning</span><span>✓</span></li><li><span>6 macam lauk</span><span>✓</span></li><li><span>Hiasan</span><span>✓</span></li><li><span>10 orang</span><span>✓</span></li></ul><strong>450rb</strong></div><div class="nota"><h3>PRASMANAN</h3><ul><li><span>6 menu</span><span>✓</span></li><li><span>Alat makan</span><span>✓</span></li><li><span>Petugas saji</span><span>✓</span></li><li><span>Min. 50 orang</span><span>✓</span></li></ul><strong>55rb /orang</strong></div></div></div></section>
+<section class="alur"><div class="wrap"><h2>Cara memesan</h2><ol>
+<li><b>1. Pilih paket</b>Tentukan jenis dan jumlah porsi.</li><li><b>2. Kirim tanggal</b>Paling lambat 3 hari sebelum acara.</li><li><b>3. DP 50%</b>Transfer atau QRIS.</li><li><b>4. Kami antar</b>Sampai di lokasi tepat waktu.</li></ol></div></section></main>
+<footer class="kaki"><div class="wrap">© Katering Bu Sari · Contoh desain, data fiktif · Foto: Mufid Majnun, Aldrin Rachman Pradana, Takashi Miyazaki / Unsplash</div></footer>
 </body>
 </html>

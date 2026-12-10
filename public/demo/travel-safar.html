@@ -12,21 +12,37 @@
 <meta property="og:image:height" content="630">
 <title>Demo Desain: Safar Berkah Tour</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/demo/demo.css">
-<link rel="stylesheet" href="/demo/tema.css">
 <script src="/demo/demo.js"></script>
-<style>:root { --judul: 'Fraunces'; --teks: 'Source Sans 3'; --tinta:#13302a; --dasar:#fbfaf6; --lembut:#eef0e6; --gelap:#0f3b30; --kartu:#fff; --aksen:#97702a; --di-aksen:#fff; --lengkung:6px; }</style>
+<style>
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+.top ul { display: flex; gap: 26px; }
+.btn { display: inline-block; font-weight: 700; padding: 13px 22px; white-space: nowrap; }
+@media (max-width: 800px) { .top ul { display: none; } }
+body { font: 400 16px/1.7 'Work Sans', sans-serif; background: #fff; color: #13302a; }
+h1, h2, .top b { font-family: Amiri, serif; font-weight: 700; }
+.atas { background: #0f3b30; color: #fff; } .top b { font-size: 28px; color: #e3c47a; } .top ul { font-size: 14px; } .btn { background: #e3c47a; color: #0f3b30; border-radius: 4px; }
+.panorama { height: clamp(300px,48vw,540px); }
+.apung { position: relative; margin: -110px auto 0; max-width: 860px; background: #fff; border-top: 6px solid #b8903f; border-radius: 0 0 8px 8px; padding: clamp(24px,5vw,52px); text-align: center; box-shadow: 0 30px 60px -30px rgb(0 0 0 / .45); } h1 { font-size: clamp(32px,5vw,58px); } .apung p { margin: 12px auto 24px; max-width: 520px; }
+h2 { font-size: clamp(30px,4vw,46px); text-align: center; margin-bottom: 28px; }
+.jadwal { padding: 88px 0; } table { width: 100%; border-collapse: collapse; } th { background: #0f3b30; color: #e3c47a; text-align: left; font-weight: 600; } th, td { padding: 18px 16px; border-bottom: 1px solid #e4dcc8; } td b { display: block; } .sisa { color: #a3431f; font-weight: 600; white-space: nowrap; }
+.linimasa { background: #f6f2e8; padding: 88px 0; } .linimasa ol { max-width: 720px; margin: 0 auto; border-left: 3px solid #b8903f; } .linimasa li { position: relative; padding: 0 0 32px 32px; } .linimasa li::before { content: ""; position: absolute; left: -11px; top: 6px; width: 19px; height: 19px; transform: rotate(45deg); background: #0f3b30; border: 3px solid #e3c47a; } .linimasa b { font: 700 24px Amiri, serif; display: block; }
+.kaki { background: #0f3b30; color: #b8cdc6; padding: 28px 0; font-size: 13px; }
+@media (max-width: 700px) { .apung { margin: -40px 14px 0; } thead { display: none; } tr { display: block; border: 1px solid #e4dcc8; border-radius: 10px; margin-bottom: 14px; padding: 8px 0; } td { display: block; border: 0; padding: 4px 16px; } }
+</style>
 </head>
 <body>
 <div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/#portofolio">Kembali</a><a class="go" href="/pesan?desain=travel-safar">Pesan desain ini</a></nav></div>
-<header class="wrap top"><b>Safar Berkah</b><ul><li><a href="#isi">Paket</a></li><li><a href="#isi">Persiapan</a></li><li><a href="#isi">Daftar</a></li></ul><a class="btn" href="#">Konsultasi</a></header>
-<div class="hero-penuh"><img src="/demo/img/travel-1.webp" alt="Ka’bah di Masjidil Haram dikelilingi jamaah" fetchpriority="high"><div class="wrap"><h1>Berangkat umrah dengan tenang.</h1><p class="lead">Jadwal, hotel, dan biaya dijelaskan di awal, dengan pendampingan sejak manasik sampai pulang.</p><div class="aksi"><a class="btn" href="#">Konsultasi gratis</a><a class="btn garis" href="#isi">Lihat paket</a></div></div></div>
-<main id="isi">
-<section class=""><div class="wrap"><div class="kepala"><h2>Paket keberangkatan</h2><p>Contoh jadwal dan harga per orang, sekamar empat.</p></div><ul class="daftar"><li><div><b>Reguler 9 hari</b><small>Hotel 600 m dari masjid</small></div><strong>Rp 29,5 juta</strong></li><li><div><b>Nyaman 12 hari</b><small>Hotel 300 m dari masjid</small></div><strong>Rp 36 juta</strong></li><li><div><b>Plus Thaif</b><small>10 hari dengan ziarah</small></div><strong>Rp 33 juta</strong></li><li><div><b>Keluarga</b><small>Sekamar berdua, 9 hari</small></div><strong>Rp 38 juta</strong></li></ul></div></section>
-<section class="alt"><div class="wrap dua"><figure><img src="/demo/img/travel-2.webp" alt="Jamaah di pelataran Masjidil Haram pada sore hari" loading="lazy"></figure><div><h2>Pendampingan sejak awal</h2><ol class="langkah"><li><div><b>Daftar</b><br>Kami bantu cek paspor dan berkas.</div></li><li><div><b>Manasik</b><br>Latihan ibadah sebelum berangkat.</div></li><li><div><b>Berangkat</b><br>Muthawif menemani selama di sana.</div></li></ol></div></div></section>
-<section class="ajak gelap"><div class="wrap"><h2>Rencanakan keberangkatan Anda</h2><p>Selalu periksa izin resmi penyelenggara sebelum membayar.</p><div class="aksi"><a class="btn" href="#">Chat via WhatsApp</a></div></div></section>
-</main>
-<footer><div class="wrap">© Safar Berkah Tour · Contoh desain, data fiktif · Foto: Sam Riz, Oktavia Ningrum / Unsplash</div></footer>
+<div class="atas"><header class="wrap top"><b>Safar Berkah</b><ul><li><a href="#isi">Keberangkatan</a></li><li><a href="#isi">Perjalanan</a></li></ul><a class="btn" href="#">Konsultasi</a></header></div>
+<div class="panorama"><img src="/demo/img/travel-1.webp" alt="Ka’bah di Masjidil Haram dikelilingi jamaah"></div>
+<div class="apung"><h1>Berangkat umrah dengan tenang</h1><p>Jadwal, hotel, dan biaya dijelaskan di awal, dengan pendampingan sejak manasik sampai pulang.</p><a class="btn" href="#">Konsultasi gratis</a></div>
+<main id="isi"><section class="jadwal"><div class="wrap"><h2>Jadwal keberangkatan</h2><table><thead><tr><th>Paket</th><th>Berangkat</th><th>Hotel</th><th>Biaya</th><th>Kursi</th></tr></thead><tbody>
+<tr><td><b>Reguler 9 hari</b></td><td>12 Februari</td><td>Hotel 600 m</td><td>Rp 29,5 juta</td><td class="sisa">12 tersisa</td></tr><tr><td><b>Nyaman 12 hari</b></td><td>3 April</td><td>Hotel 300 m</td><td>Rp 36 juta</td><td class="sisa">7 tersisa</td></tr><tr><td><b>Plus Thaif 10 hari</b></td><td>21 Mei</td><td>Hotel 450 m</td><td>Rp 33 juta</td><td class="sisa">18 tersisa</td></tr><tr><td><b>Keluarga 9 hari</b></td><td>24 Juni</td><td>Hotel 300 m</td><td>Rp 38 juta</td><td class="sisa">5 tersisa</td></tr></tbody></table><p style="font-size:13px;margin-top:14px;text-align:center">Jadwal dan harga contoh. Selalu periksa izin resmi penyelenggara sebelum membayar.</p></div></section>
+<section class="linimasa"><div class="wrap"><h2>Perjalanan Anda</h2><ol>
+<li><b>Pendaftaran</b>Cek paspor, berkas, dan pembayaran uang muka.</li><li><b>Manasik</b>Latihan tata cara ibadah bersama pembimbing.</li><li><b>Madinah</b>Ziarah dan ibadah di Masjid Nabawi.</li><li><b>Makkah</b>Umrah didampingi muthawif.</li><li><b>Pulang</b>Penjemputan di bandara.</li></ol></div></section></main>
+<footer class="kaki"><div class="wrap">© Safar Berkah Tour · Contoh desain, data fiktif · Foto: Sam Riz, Oktavia Ningrum / Unsplash</div></footer>
 </body>
 </html>

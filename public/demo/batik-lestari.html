@@ -12,22 +12,39 @@
 <meta property="og:image:height" content="630">
 <title>Demo Desain: Batik Lestari</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Karla:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/demo/demo.css">
-<link rel="stylesheet" href="/demo/tema.css">
 <script src="/demo/demo.js"></script>
-<style>:root { --judul: 'Cormorant Garamond'; --teks: 'Karla'; --tinta:#2a2118; --dasar:#faf6ef; --lembut:#f0e7d8; --gelap:#2a2118; --kartu:#fff; --aksen:#8a3320; --di-aksen:#fff; --lengkung:2px; }</style>
+<style>
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+.top ul { display: flex; gap: 26px; }
+.btn { display: inline-block; font-weight: 700; padding: 13px 22px; white-space: nowrap; }
+@media (max-width: 800px) { .top ul { display: none; } }
+body { font: 400 16px/1.7 Karla, sans-serif; background: #fff; color: #231b14; }
+.top { border-bottom: 1px solid #231b14; } .top b { font: 500 22px 'Cormorant Garamond', serif; letter-spacing: .3em; } .top ul { font-size: 13px; text-transform: uppercase; letter-spacing: .16em; } .top .btn { background: none; padding: 0; font-size: 13px; }
+h1, h2 { font-family: 'Cormorant Garamond', serif; font-weight: 500; }
+.judul { text-align: center; padding: 56px 0 40px; } h1 { font-size: clamp(54px,11vw,150px); line-height: .92; } h1 i { color: #8a3320; }
+.strip { display: grid; grid-template-columns: 1fr 2fr 1fr; gap: 12px; height: clamp(240px, 46vw, 560px); padding: 0 12px; } .strip figure { min-width: 0; min-height: 0; overflow: hidden; }
+.galeri { display: grid; grid-template-columns: repeat(12, minmax(0,1fr)); gap: 24px; padding: 96px 24px; }
+.p1 { grid-column: 1 / 6; } .p2 { grid-column: 7 / 13; margin-top: 140px; } .p3 { grid-column: 3 / 9; margin-top: -40px; }
+.p figure { aspect-ratio: 4/5; overflow: hidden; } .p2 figure { aspect-ratio: 1; } .p div { display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #231b14; margin-top: 12px; padding-top: 10px; } .p b { font: italic 500 26px 'Cormorant Garamond', serif; }
+.kutip { background: #8a3320; color: #fbefe0; text-align: center; padding: 100px 0; } .kutip h2 { font-size: clamp(30px,4.5vw,58px); max-width: 860px; margin: 0 auto 28px; } .kutip .btn { background: #fbefe0; color: #8a3320; }
+.kaki { padding: 28px 0; font-size: 13px; }
+@media (max-width: 800px) { .strip { grid-template-columns: 1fr; } .strip figure:not(:nth-child(2)) { display: none; } .galeri { grid-template-columns: 1fr; padding: 56px 18px; } .p1, .p2, .p3 { grid-column: 1; margin-top: 0; } }
+</style>
 </head>
 <body>
 <div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/#portofolio">Kembali</a><a class="go" href="/pesan?desain=batik-lestari">Pesan desain ini</a></nav></div>
-<header class="wrap top"><b>BATIK LESTARI</b><ul><li><a href="#isi">Koleksi</a></li><li><a href="#isi">Cerita</a></li><li><a href="#isi">Cara pesan</a></li></ul><a class="btn" href="#">Keranjang (0)</a></header>
-<div class="hero-penuh"><img src="/demo/img/batik-1.webp" alt="Tangan pengrajin menorehkan malam dengan canting" fetchpriority="high"><div class="wrap"><h1>Batik tulis dari tangan pengrajin.</h1><p class="lead">Setiap kain dikerjakan 2–4 minggu, lalu dikirim ke seluruh Indonesia dengan bungkus aman.</p><div class="aksi"><a class="btn" href="#">Lihat koleksi</a><a class="btn garis" href="#isi">Cerita kami</a></div></div></div>
-<main id="isi">
-<section class=""><div class="wrap"><div class="kepala"><h2>Koleksi pilihan</h2><p>Stok terbatas karena dikerjakan satu per satu.</p></div><div class="kartu"><article><figure><img src="/demo/img/batik-2.webp" alt="Parang Klasik" loading="lazy"></figure><div class="isi"><h3>Parang Klasik</h3><p>Batik tulis, panjang 2,5 m.</p><strong>Rp 650.000</strong></div></article><article><figure><img src="/demo/img/batik-1.webp" alt="Pesanan Khusus" loading="lazy"></figure><div class="isi"><h3>Pesanan Khusus</h3><p>Motif dan warna sesuai permintaan.</p><strong>mulai Rp 900.000</strong></div></article><article><figure><img src="/demo/img/batik-3.webp" alt="Kain Seragam" loading="lazy"></figure><div class="isi"><h3>Kain Seragam</h3><p>Batik cap untuk keluarga atau kantor, minimal 10 lembar.</p><strong>Rp 175.000 / lembar</strong></div></article></div></div></section>
-<section class="alt"><div class="wrap dua"><figure><img src="/demo/img/batik-3.webp" alt="Pengrajin membatik kain yang dibentangkan" loading="lazy"></figure><div><h2>Dibuat pelan, tahan lama</h2><p class="lead">Kami bekerja langsung dengan pengrajin. Pewarna dipilih agar tidak mudah luntur, dan setiap kain diperiksa sebelum dikirim.</p></div></div></section>
-<div class="fakta"><div><b>2,5 m</b><span>panjang kain</span></div><div><b>QRIS</b><span>atau transfer</span></div><div><b>Ongkir</b><span>dihitung otomatis</span></div><div><b>3 hari</b><span>masa tukar</span></div></div>
-<section class="ajak gelap"><div class="wrap"><h2>Cari kain untuk acara?</h2><p>Kirim warna dan acaranya, kami pilihkan yang cocok.</p><div class="aksi"><a class="btn" href="#">Chat admin</a></div></div></section>
-</main>
-<footer><div class="wrap">© Batik Lestari · Contoh desain, data fiktif · Foto: Mahmur Marganti, Adrian Hartanto, Ana Fiin Nangimi / Unsplash</div></footer>
+<header class="wrap top"><b>BATIK LESTARI</b><ul><li><a href="#isi">Koleksi</a></li><li><a href="#isi">Cerita</a></li></ul><a class="btn" href="#">Keranjang (0)</a></header>
+<div class="judul wrap"><h1>Ditulis tangan,<br><i>dipakai lama.</i></h1></div>
+<div class="strip"><figure><img src="/demo/img/batik-2.webp" alt="Kain batik motif parang"></figure><figure><img src="/demo/img/batik-1.webp" alt="Tangan menorehkan malam dengan canting"></figure><figure><img src="/demo/img/batik-3.webp" alt="Pengrajin membatik kain"></figure></div>
+<main id="isi"><section class="wrap galeri">
+<div class="p p1"><figure><img src="/demo/img/batik-2.webp" alt="Parang klasik"></figure><div><b>Parang Klasik</b><span>Rp 650.000</span></div></div>
+<div class="p p2"><figure><img src="/demo/img/batik-3.webp" alt="Kain seragam"></figure><div><b>Kain Seragam</b><span>Rp 175.000</span></div></div>
+<div class="p p3"><figure><img src="/demo/img/batik-1.webp" alt="Pesanan khusus"></figure><div><b>Pesanan Khusus</b><span>mulai Rp 900.000</span></div></div></section>
+<section class="kutip"><div class="wrap"><h2>“Satu kain tulis memakan dua sampai empat minggu. Kami tidak terburu-buru.”</h2><a class="btn" href="#">Chat pengrajin</a></div></section></main>
+<footer class="kaki"><div class="wrap">© Batik Lestari · Contoh desain, data fiktif · Foto: Mahmur Marganti, Adrian Hartanto, Ana Fiin Nangimi / Unsplash</div></footer>
 </body>
 </html>

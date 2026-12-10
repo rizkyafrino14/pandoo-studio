@@ -12,21 +12,36 @@
 <meta property="og:image:height" content="630">
 <title>Demo Desain: Ayu Beauty Care</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Mulish:wght@300;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/demo/demo.css">
-<link rel="stylesheet" href="/demo/tema.css">
 <script src="/demo/demo.js"></script>
-<style>:root { --judul: 'Marcellus'; --teks: 'Figtree'; --tinta:#3d2b28; --dasar:#fdf8f5; --lembut:#f6e8e1; --gelap:#4a2f2b; --kartu:#fff; --aksen:#a65c4b; --di-aksen:#fff; --lengkung:999px; --tebal:400; }</style>
+<style>
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+.top ul { display: flex; gap: 26px; }
+.btn { display: inline-block; font-weight: 700; padding: 13px 22px; white-space: nowrap; }
+@media (max-width: 800px) { .top ul { display: none; } }
+body { font: 300 17px/1.75 Mulish, sans-serif; background: #e9efe6; color: #2f3d33; }
+h1, h2, .top b { font-family: Italiana, serif; font-weight: 400; }
+.top b { font-size: 30px; } .top ul { font-weight: 600; font-size: 14px; } .btn { background: #2f3d33; color: #f4f1ea; border-radius: 999px; font-weight: 600; }
+.lengkung { display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: clamp(10px,2.5vw,32px); align-items: end; padding-top: 20px; } .lengkung figure { border-radius: 999px 999px 18px 18px; overflow: hidden; aspect-ratio: 3/5; } .lengkung figure:nth-child(2) { aspect-ratio: 3/5.8; }
+.sapa { text-align: center; padding: 48px 0 80px; } h1 { font-size: clamp(42px,7vw,94px); } .sapa p { max-width: 480px; margin: 16px auto 28px; }
+.rawat { background: #faf8f3; border-radius: 48px 48px 0 0; padding: 80px 0; } .dua { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: 56px; align-items: start; }
+.tempel { position: sticky; top: 80px; } .tempel figure { aspect-ratio: 4/5; border-radius: 999px; overflow: hidden; } h2 { font-size: clamp(34px,4vw,54px); margin-bottom: 20px; }
+.rawat li { background: #e9efe6; border-radius: 24px; padding: 22px 28px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; gap: 16px; } .rawat li b { font: 400 25px Italiana, serif; display: block; } .rawat li span { font-weight: 600; white-space: nowrap; }
+.voucher { margin-top: 32px; border: 2px dashed #7c9179; border-radius: 28px; padding: 28px; text-align: center; }
+.kaki { background: #faf8f3; padding: 28px 0; font-size: 13px; }
+@media (max-width: 800px) { .dua { grid-template-columns: 1fr; } .tempel { position: static; } .tempel figure { aspect-ratio: 4/3; border-radius: 28px; } }
+</style>
 </head>
 <body>
 <div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/#portofolio">Kembali</a><a class="go" href="/pesan?desain=spa-ayu">Pesan desain ini</a></nav></div>
-<header class="wrap top"><b>Ayu Beauty</b><ul><li><a href="#isi">Perawatan</a></li><li><a href="#isi">Harga</a></li><li><a href="#isi">Booking</a></li></ul><a class="btn" href="#">Booking</a></header>
-<div class="hero-belah"><div class="wrap"><div><h1>Waktu tenang untuk kulit Anda.</h1><p class="lead">Facial, perawatan tubuh, dan konsultasi kulit di ruang yang nyaman, dengan jadwal tanpa antre.</p><div class="aksi"><a class="btn" href="#">Booking jadwal</a><a class="btn garis" href="#isi">Lihat perawatan</a></div></div><figure><img src="/demo/img/spa-1.webp" alt="Perempuan menjalani perawatan masker wajah" fetchpriority="high"></figure></div></div>
-<main id="isi">
-<section class=""><div class="wrap"><div class="kepala"><h2>Perawatan dan harga</h2><p>Konsultasi awal tanpa biaya.</p></div><ul class="daftar"><li><div><b>Facial dasar</b><small>60 menit</small></div><strong>Rp 120.000</strong></li><li><div><b>Facial acne care</b><small>75 menit</small></div><strong>Rp 175.000</strong></li><li><div><b>Brightening</b><small>75 menit</small></div><strong>Rp 220.000</strong></li><li><div><b>Lulur dan pijat</b><small>90 menit</small></div><strong>Rp 200.000</strong></li><li><div><b>Creambath</b><small>45 menit</small></div><strong>Rp 90.000</strong></li><li><div><b>Paket pengantin</b><small>3 kali datang</small></div><strong>Rp 850.000</strong></li></ul></div></section>
-<div class="fakta"><div><b>1 : 1</b><span>satu terapis satu tamu</span></div><div><b>Steril</b><span>alat dibersihkan tiap tamu</span></div><div><b>09–20</b><span>Selasa sampai Minggu</span></div><div><b>Wanita</b><span>seluruh terapis</span></div></div>
-<section class="ajak gelap"><div class="wrap"><h2>Pilih hari Anda</h2><p>Jl. Contoh No. 5, Solo. Reservasi minimal 3 jam sebelumnya.</p><div class="aksi"><a class="btn" href="#">Booking via WhatsApp</a></div></div></section>
-</main>
-<footer><div class="wrap">© Ayu Beauty Care · Contoh desain, data fiktif · Foto: Rosa Rafael / Unsplash</div></footer>
+<header class="wrap top"><b>Ayu Beauty</b><ul><li><a href="#isi">Perawatan</a></li><li><a href="#isi">Voucher</a></li></ul><a class="btn" href="#">Booking</a></header>
+<div class="wrap lengkung"><figure><img src="/demo/img/spa-3.webp" alt="Perempuan berjubah putih bersantai"></figure><figure><img src="/demo/img/spa-1.webp" alt="Perawatan masker wajah"></figure><figure><img src="/demo/img/spa-4.webp" alt="Tamu menjalani perawatan wajah"></figure></div>
+<div class="wrap sapa"><h1>Waktu tenang<br>untuk kulit Anda</h1><p>Facial dan perawatan tubuh dengan jadwal tanpa antre, satu terapis untuk satu tamu.</p><a class="btn" href="#">Booking jadwal</a></div>
+<main id="isi"><section class="rawat"><div class="wrap dua"><div class="tempel"><figure><img src="/demo/img/spa-4.webp" alt="Perawatan wajah di ruang tenang"></figure></div><div><h2>Perawatan</h2><ul>
+<li><div><b>Facial dasar</b>60 menit</div><span>Rp 120.000</span></li><li><div><b>Facial acne care</b>75 menit</div><span>Rp 175.000</span></li><li><div><b>Brightening</b>75 menit</div><span>Rp 220.000</span></li><li><div><b>Lulur dan pijat</b>90 menit</div><span>Rp 200.000</span></li><li><div><b>Creambath</b>45 menit</div><span>Rp 90.000</span></li></ul><div class="voucher"><h2>Voucher hadiah</h2><p>Untuk ibu, sahabat, atau calon pengantin. Mulai Rp 150.000.</p></div></div></div></section></main>
+<footer class="kaki"><div class="wrap">© Ayu Beauty Care · Contoh desain, data fiktif · Foto: Rosa Rafael, Usen Parmanov, kimia kazemi / Unsplash</div></footer>
 </body>
 </html>

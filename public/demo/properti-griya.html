@@ -12,21 +12,39 @@
 <meta property="og:image:height" content="630">
 <title>Demo Desain: Griya Asri Properti</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/demo/demo.css">
-<link rel="stylesheet" href="/demo/tema.css">
 <script src="/demo/demo.js"></script>
-<style>:root { --judul: 'Manrope'; --teks: 'Manrope'; --tinta:#102532; --dasar:#fff; --lembut:#eef4f6; --gelap:#0d2a38; --kartu:#fff; --aksen:#0d6e78; --di-aksen:#fff; --lengkung:8px; --tebal:800; }</style>
+<style>
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+.top ul { display: flex; gap: 26px; }
+.btn { display: inline-block; font-weight: 700; padding: 13px 22px; white-space: nowrap; }
+@media (max-width: 800px) { .top ul { display: none; } }
+body { font: 400 15px/1.6 Sora, sans-serif; background: #f5f6f8; color: #131a26; }
+.bar { background: #fff; border-bottom: 1px solid #e3e6ec; } .top b { font-weight: 800; color: #e4572e; font-size: 20px; } .top ul { font-weight: 600; font-size: 13px; } .btn { background: #e4572e; color: #fff; border-radius: 10px; }
+.sampul { margin-top: 20px; border-radius: 24px; overflow: hidden; height: clamp(260px,38vw,440px); position: relative; } .sampul h1 { position: absolute; left: 0; bottom: 56px; padding: 18px 28px; background: #fff; border-radius: 0 18px 0 0; font-size: clamp(24px,3.4vw,42px); font-weight: 800; max-width: 640px; bottom: 0; }
+.cari { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)) auto; gap: 12px; background: #fff; border-radius: 18px; padding: 18px; margin-top: 16px; box-shadow: 0 20px 40px -30px rgb(0 0 0 / .4); } .cari label { font-size: 12px; font-weight: 600; color: #667; display: block; } .cari select { width: 100%; border: 1px solid #d9dde5; border-radius: 10px; padding: 11px; font: inherit; background: #fff; } .cari .btn { align-self: end; }
+.isi { display: grid; grid-template-columns: minmax(0,1fr) 340px; gap: 28px; padding-top: 48px; align-items: start; } h2 { font-size: 26px; font-weight: 800; margin-bottom: 16px; }
+.unit { display: grid; grid-template-columns: 260px minmax(0,1fr); background: #fff; border-radius: 18px; overflow: hidden; margin-bottom: 16px; } .unit figure { min-height: 200px; } .unit div { padding: 22px; } .unit h3 { font-size: 19px; } .unit strong { display: block; color: #e4572e; font-size: 20px; margin: 6px 0 12px; } .tag { display: flex; flex-wrap: wrap; gap: 8px; } .tag span { background: #f0f2f6; border-radius: 8px; padding: 5px 10px; font-size: 12px; font-weight: 600; }
+.hitung { background: #131a26; color: #fff; border-radius: 18px; padding: 26px; position: sticky; top: 72px; } .hitung label { display: block; margin: 16px 0 6px; font-size: 13px; opacity: .8; } .hitung input { width: 100%; accent-color: #e4572e; } .hasil { font-size: 30px; font-weight: 800; margin-top: 18px; color: #ffb199; }
+.kaki { padding: 32px 0; font-size: 12px; color: #667; }
+@media (max-width: 960px) { .isi { grid-template-columns: 1fr; } .hitung { position: static; } }
+@media (max-width: 700px) { .cari { grid-template-columns: 1fr; } .unit { grid-template-columns: 1fr; } .sampul h1 { position: static; border-radius: 0; } .sampul { height: auto; background: #fff; } .sampul img { height: 220px; } }
+</style>
 </head>
 <body>
 <div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/#portofolio">Kembali</a><a class="go" href="/pesan?desain=properti-griya">Pesan desain ini</a></nav></div>
-<header class="wrap top"><b>Griya Asri</b><ul><li><a href="#isi">Unit</a></li><li><a href="#isi">Lokasi</a></li><li><a href="#isi">Survei</a></li></ul><a class="btn" href="#">Jadwal survei</a></header>
-<div class="hero-penuh"><img src="/demo/img/properti-1.webp" alt="Rumah modern dua lantai dengan kolam" fetchpriority="high"><div class="wrap"><h1>Rumah yang nyaman untuk tumbuh bersama.</h1><p class="lead">Pilihan unit siap bangun dan siap huni, lengkap dengan simulasi cicilan dan jadwal survei.</p><div class="aksi"><a class="btn" href="#">Jadwalkan survei</a><a class="btn garis" href="#isi">Lihat unit</a></div></div></div>
-<main id="isi">
-<section class=""><div class="wrap"><div class="kepala"><h2>Pilihan unit</h2><p>Harga contoh, bisa berubah sesuai ketersediaan.</p></div><div class="kartu"><article><figure><img src="/demo/img/properti-2.webp" alt="Tipe Cendana" loading="lazy"></figure><div class="isi"><h3>Tipe Cendana</h3><p>LT 90, LB 60, 2 kamar tidur, carport.</p><strong>mulai Rp 485 juta</strong></div></article><article><figure><img src="/demo/img/properti-3.webp" alt="Tipe Mahoni" loading="lazy"></figure><div class="isi"><h3>Tipe Mahoni</h3><p>LT 120, LB 90, 3 kamar tidur, taman.</p><strong>mulai Rp 720 juta</strong></div></article><article><figure><img src="/demo/img/properti-1.webp" alt="Tipe Jati" loading="lazy"></figure><div class="isi"><h3>Tipe Jati</h3><p>LT 180, LB 150, 4 kamar tidur, kolam.</p><strong>mulai Rp 1,3 miliar</strong></div></article></div></div></section>
-<section class="alt"><div class="wrap dua"><figure><img src="/demo/img/properti-3.webp" alt="Rumah modern dengan kolam dan balkon" loading="lazy"></figure><div><h2>Dari lihat unit sampai serah terima</h2><ol class="langkah"><li><div><b>Survei</b><br>Pilih hari, tim kami menemani.</div></li><li><div><b>Simulasi</b><br>Cicilan dihitung sesuai kemampuan.</div></li><li><div><b>Booking</b><br>Tanda jadi tercatat resmi.</div></li><li><div><b>Serah terima</b><br>Unit diperiksa bersama.</div></li></ol></div></div></section>
-<section class="ajak gelap"><div class="wrap"><h2>Lihat langsung unitnya</h2><p>Kantor pemasaran: Jl. Contoh Asri No. 1, Bogor.</p><div class="aksi"><a class="btn" href="#">Jadwalkan survei</a></div></div></section>
-</main>
-<footer><div class="wrap">© Griya Asri Properti · Contoh desain, data fiktif · Foto: Frames For Your Heart, Naksha Banwao, Ярослав Алексеенко / Unsplash</div></footer>
+<div class="bar"><header class="wrap top"><b>Griya Asri</b><ul><li><a href="#isi">Unit</a></li><li><a href="#isi">Cicilan</a></li></ul><a class="btn" href="#">Jadwal survei</a></header></div>
+<div class="wrap"><div class="sampul"><img src="/demo/img/properti-1.webp" alt="Rumah modern dengan kolam"><h1>Temukan rumah yang pas untuk keluarga</h1></div>
+<div class="cari"><div><label>Tipe<select><option>Semua tipe</option><option>Cendana</option><option>Mahoni</option><option>Jati</option></select></label></div><div><label>Kamar tidur<select><option>2 atau lebih</option><option>3 atau lebih</option><option>4</option></select></label></div><div><label>Anggaran<select><option>Sampai 500 juta</option><option>Sampai 800 juta</option><option>Di atas 800 juta</option></select></label></div><a class="btn" href="#">Cari unit</a></div></div>
+<main id="isi" class="wrap isi"><div><h2>Unit tersedia</h2>
+<article class="unit"><figure><img src="/demo/img/properti-2.webp" alt="Tipe Cendana"></figure><div><h3>Tipe Cendana</h3><strong>Rp 485 juta</strong><div class="tag"><span>LT 90</span><span>LB 60</span><span>2 KT</span><span>Carport</span></div></div></article><article class="unit"><figure><img src="/demo/img/properti-3.webp" alt="Tipe Mahoni"></figure><div><h3>Tipe Mahoni</h3><strong>Rp 720 juta</strong><div class="tag"><span>LT 120</span><span>LB 90</span><span>3 KT</span><span>Taman</span></div></div></article><article class="unit"><figure><img src="/demo/img/properti-1.webp" alt="Tipe Jati"></figure><div><h3>Tipe Jati</h3><strong>Rp 1,3 miliar</strong><div class="tag"><span>LT 180</span><span>LB 150</span><span>4 KT</span><span>Kolam</span></div></div></article></div>
+<aside class="hitung"><h2>Simulasi cicilan</h2><label>Harga rumah: <b id="vh"></b></label><input id="h" type="range" min="300" max="1300" step="5" value="485"><label>Lama cicilan: <b id="vt"></b></label><input id="t" type="range" min="5" max="25" value="15"><div class="hasil" id="c"></div><p style="font-size:12px;opacity:.6;margin-top:8px">Perkiraan kasar: DP 15%, bunga 9% per tahun. Angka resmi dari bank.</p></aside></main>
+<script>
+(() => { const $ = (i) => document.getElementById(i); const hitung = () => { const h = +$('h').value, t = +$('t').value, p = h * 1e6 * .85, r = .09 / 12, n = t * 12; $('vh').textContent = 'Rp ' + h + ' juta'; $('vt').textContent = t + ' tahun'; $('c').textContent = 'Rp ' + Math.round(p * r / (1 - (1 + r) ** -n) / 1000).toLocaleString('id-ID') + '.000/bln'; }; $('h').oninput = $('t').oninput = hitung; hitung(); })();
+</script>
+<footer class="kaki"><div class="wrap">© Griya Asri Properti · Contoh desain, data fiktif · Foto: Frames For Your Heart, Naksha Banwao, Ярослав Алексеенко / Unsplash</div></footer>
 </body>
 </html>

@@ -12,21 +12,39 @@
 <meta property="og:image:height" content="630">
 <title>Demo Desain: Sagara Dining</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Jost:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600&family=Jost:wght@300;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/demo/demo.css">
-<link rel="stylesheet" href="/demo/tema.css">
 <script src="/demo/demo.js"></script>
-<style>:root { --judul: 'Playfair Display'; --teks: 'Jost'; --tinta:#efe7da; --dasar:#14110e; --lembut:#1c1813; --gelap:#0c0a08; --kartu:#211c16; --aksen:#c89b5b; --di-aksen:#17120c; --lengkung:2px; --tebal:500; }</style>
+<style>
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+.top ul { display: flex; gap: 26px; }
+.btn { display: inline-block; font-weight: 700; padding: 13px 22px; white-space: nowrap; }
+@media (max-width: 800px) { .top ul { display: none; } }
+body { font: 300 17px/1.7 Jost, sans-serif; background: #0f1713; color: #e8dfc9; }
+h1, h2, h3, .top b { font-family: Cormorant, serif; font-weight: 500; }
+.layar { position: relative; isolation: isolate; min-height: 88vh; display: flex; flex-direction: column; text-align: center; }
+.layar > img { position: absolute; inset: 0; z-index: -2; } .layar::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(circle at 50% 55%, rgb(10 16 13 / .55), rgb(10 16 13 / .93)); }
+.top { justify-content: center; flex-direction: column; padding: 18px 0; gap: 8px; } .top b { font-size: 34px; letter-spacing: .24em; text-transform: uppercase; } .top ul { font-size: 12px; letter-spacing: .3em; text-transform: uppercase; } .top .btn { display: none; }
+.menu-hp { position: absolute; right: 12px; top: 16px; }
+.tengah { margin: auto; padding: 40px 20px 80px; } h1 { font-size: clamp(46px,8vw,112px); } .tengah p { letter-spacing: .3em; text-transform: uppercase; font-size: 12px; color: #c9a86a; margin-bottom: 18px; }
+.btn { border: 1px solid #c9a86a; color: #e8dfc9; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; font-size: 12px; margin-top: 32px; }
+.kartu { max-width: 900px; margin: -60px auto 80px; position: relative; background: #f3ecdc; color: #1d2620; padding: clamp(28px,6vw,72px); outline: 1px solid #9a8250; outline-offset: -14px; text-align: center; }
+.kartu h2 { font-size: 46px; } .kartu h3 { font-size: 15px; font-family: Jost; letter-spacing: .3em; text-transform: uppercase; color: #8a6d2f; margin: 40px 0 8px; }
+.kartu li { padding: 14px 0; } .kartu b { display: block; font: 600 26px Cormorant, serif; } .kartu span { font-size: 14px; } .kartu em { font-style: normal; display: block; color: #8a6d2f; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; } .duo figure { min-height: 420px; } .duo div { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: clamp(32px,6vw,96px); background: #17231d; } .duo h2 { font-size: clamp(34px,4vw,54px); margin-bottom: 16px; }
+.kaki { text-align: center; padding: 28px 0; font-size: 13px; opacity: .6; }
+@media (max-width: 800px) { .duo { grid-template-columns: 1fr; } .kartu { margin: -40px 14px 56px; } .duo figure { min-height: 260px; } }
+</style>
 </head>
 <body>
 <div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/#portofolio">Kembali</a><a class="go" href="/pesan?desain=restoran-sagara">Pesan desain ini</a></nav></div>
-<header class="wrap top"><b>Sagara Dining</b><ul><li><a href="#isi">Menu</a></li><li><a href="#isi">Ruang</a></li><li><a href="#isi">Reservasi</a></li></ul><a class="btn" href="#">Reservasi</a></header>
-<div class="hero-penuh"><img src="/demo/img/restoran-1.webp" alt="Ruang makan restoran dengan meja kayu dan lampu hangat" fetchpriority="high"><div class="wrap"><h1>Makan malam yang layak dikenang.</h1><p class="lead">Masakan Nusantara dengan sentuhan modern, untuk keluarga, tamu kantor, dan perayaan.</p><div class="aksi"><a class="btn" href="#">Reservasi meja</a><a class="btn garis" href="#isi">Lihat menu</a></div></div></div>
-<main id="isi">
-<section class=""><div class="wrap"><div class="kepala"><h2>Menu andalan</h2><p>Bahan segar dari pemasok lokal.</p></div><ul class="daftar"><li><div><b>Iga bakar rempah</b><small>Sambal matah, nasi daun jeruk</small></div><strong>Rp 128.000</strong></li><li><div><b>Kakap asam padeh</b><small>Kuah segar belimbing wuluh</small></div><strong>Rp 112.000</strong></li><li><div><b>Ayam betutu</b><small>Dimasak lambat 6 jam</small></div><strong>Rp 98.000</strong></li><li><div><b>Rawon wagyu</b><small>Telur asin, tauge pendek</small></div><strong>Rp 135.000</strong></li><li><div><b>Es teler pandan</b><small>Alpukat, nangka, kelapa muda</small></div><strong>Rp 42.000</strong></li><li><div><b>Paket keluarga</b><small>Untuk 4 orang</small></div><strong>Rp 420.000</strong></li></ul></div></section>
-<section class="alt"><div class="wrap dua"><figure><img src="/demo/img/restoran-2.webp" alt="Meja makan dengan gelas anggur di dekat jendela kayu" loading="lazy"></figure><div><h2>Ruang privat untuk acara</h2><p class="lead">Kapasitas sampai 24 orang, dengan layar presentasi dan menu yang bisa disusun bersama tim dapur.</p></div></div></section>
-<section class="ajak gelap"><div class="wrap"><h2>Amankan meja Anda</h2><p>Jl. Contoh Raya No. 21, Semarang. Buka pukul 11.00–22.00.</p><div class="aksi"><a class="btn" href="#">Reservasi via WhatsApp</a></div></div></section>
-</main>
-<footer><div class="wrap">© Sagara Dining · Contoh desain, data fiktif · Foto: Jason Leung, Nikita Tikhomirov / Unsplash</div></footer>
+<div class="layar"><img src="/demo/img/restoran-1.webp" alt="Ruang makan restoran dengan lampu hangat"><header class="wrap top"><b>Sagara Dining</b><ul><li><a href="#isi">Menu</a></li><li><a href="#isi">Ruang privat</a></li><li><a href="#isi">Reservasi</a></li></ul></header>
+<div class="tengah"><p>Semarang · sejak sore hingga malam</p><h1>Makan malam yang<br>layak dikenang</h1><a class="btn" href="#">Reservasi meja</a></div></div>
+<main id="isi"><div class="kartu"><h2>Menu</h2>
+<h3>Pembuka</h3><ul><li><b>Lumpia rebung muda</b><span>Saus tauco manis</span><em>48K</em></li><li><b>Sup buntut bening</b><span>Kaldu 8 jam</span><em>86K</em></li></ul><h3>Utama</h3><ul><li><b>Iga bakar rempah</b><span>Sambal matah, nasi daun jeruk</span><em>128K</em></li><li><b>Kakap asam padeh</b><span>Belimbing wuluh</span><em>112K</em></li><li><b>Ayam betutu</b><span>Dimasak lambat 6 jam</span><em>98K</em></li></ul><h3>Penutup</h3><ul><li><b>Es teler pandan</b><span>Alpukat, nangka, kelapa muda</span><em>42K</em></li></ul></div>
+<div class="duo"><figure><img src="/demo/img/restoran-2.webp" alt="Meja makan dengan gelas di dekat jendela"></figure><div><h2>Ruang privat untuk 24 tamu</h2><p>Layar presentasi dan menu yang disusun bersama tim dapur.</p><a class="btn" href="#">Tanya jadwal</a></div></div></main>
+<footer class="kaki"><div class="wrap">© Sagara Dining · Contoh desain, data fiktif · Foto: Jason Leung, Nikita Tikhomirov / Unsplash</div></footer>
 </body>
 </html>
