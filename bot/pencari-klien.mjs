@@ -306,6 +306,10 @@ async function jalankan() {
   };
 
   console.log('Bot berjalan. Tekan Ctrl+C untuk berhenti.');
+  // Tombol di samping kolom ketik. Saat ini isinya prototipe dengan data contoh.
+  await api('setChatMenuButton', {
+    menu_button: { type: 'web_app', text: 'Buka aplikasi', web_app: { url: `${SITE}/mini-app/` } },
+  }).catch((galat) => console.error(galat.message));
   let offset = 0;
   for (;;) {
     let updates;
