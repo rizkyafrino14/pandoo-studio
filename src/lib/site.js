@@ -44,6 +44,46 @@ export const navLinks = [
 // Urutan: terbaru di atas. Kartu pratinjau di menu header memakai artikel pertama.
 export const articleLinks = [
   {
+    href: '/artikel/harga-9900',
+    label: 'Kenapa Harga 9.900 Terasa Murah',
+    title: 'Kenapa Harga 9.900 Terasa Lebih Murah dari 10.000',
+    desc: 'Efek angka kiri, kapan harga ganjil cocok, dan kapan harga bulat lebih baik.',
+    date: '2026-12-11',
+    image: { src: '/images/artikel/harga-9900.webp', alt: 'Deretan kain batik berwarna yang dipajang' },
+  },
+  {
+    href: '/artikel/menata-warung',
+    label: 'Cara Menata Warung',
+    title: 'Cara Menata Warung agar Pembeli Melihat Lebih Banyak Barang',
+    desc: 'Area kasir, posisi barang yang paling dicari, dan jalan yang tetap lega.',
+    date: '2026-12-11',
+    image: { src: '/images/artikel/menata-warung.webp', alt: 'Rak dan meja layanan di sebuah kedai' },
+  },
+  {
+    href: '/artikel/foto-produk-dengan-hp',
+    label: 'Foto Produk dengan HP',
+    title: 'Cara Foto Produk dengan HP agar Terlihat Menarik',
+    desc: 'Cahaya jendela, latar sederhana, sudut ambil, dan suntingan seperlunya.',
+    date: '2026-12-11',
+    image: { src: '/images/artikel/foto-produk.webp', alt: 'Hidangan nasi dengan lauk di atas daun pisang' },
+  },
+  {
+    href: '/artikel/balas-chat-pelanggan',
+    label: 'Contoh Balasan Chat Pelanggan',
+    title: 'Contoh Balasan Chat Pelanggan di WhatsApp yang Cepat dan Ramah',
+    desc: 'Salam pembuka, jawaban harga, pesan di luar jam buka, dan konfirmasi pesanan.',
+    date: '2026-12-11',
+    image: { src: '/images/artikel/balas-chat.webp', alt: 'Barista menuang minuman di meja kerja' },
+  },
+  {
+    href: '/artikel/minta-ulasan-pelanggan',
+    label: 'Cara Minta Ulasan Pelanggan',
+    title: 'Cara Minta Ulasan Pelanggan tanpa Membuat Mereka Risih',
+    desc: 'Waktu yang tepat, contoh kalimat, dan cara membalas ulasan buruk.',
+    date: '2026-12-11',
+    image: { src: '/images/artikel/minta-ulasan.webp', alt: 'Dua perajin mengerjakan kain batik' },
+  },
+  {
     href: '/artikel/info-wajib-website-usaha',
     label: '5 Info Wajib di Website Usaha',
     title: '5 Info Wajib di Website Usaha agar Pembeli Tidak Ragu',
