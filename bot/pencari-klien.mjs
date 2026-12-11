@@ -9,6 +9,7 @@ import { tmpdir } from 'node:os';
 import { promisify } from 'node:util';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { BANTUAN_PESANAN, PERINTAH_PESANAN, pengingatJatuhTempo, perintahPesanan, tandaiTerkirim } from './pesanan.mjs';
 
 const dir = dirname(fileURLToPath(import.meta.url));
 const envFile = join(dir, '.env');
@@ -96,7 +97,7 @@ function kartu(p, teks = pesanAwal(p)) {
     `<b>#${p.id} ${esc(p.nama)}</b>`,
     `${esc(p.jenis)} · ${esc(p.kota || '-')} · ${STATUS[p.status]}`,
     p.alamat && esc(p.alamat),
-    p.hp ? `+${p.hp}${bisaWa(p.hp) ? '' : ' (telepon biasa, bukan WhatsApp)'}` : 'Nomor belum ada: cek di Google Maps',
+    p.hp ? `+${p.hp}${bisaWa(p.hp) ? '' : ' (telepon biasa, bukan WhatsApp)'}` : `Nomor belum ada, jadi tombol WhatsApp belum muncul. Tekan "Cek di Maps", salin nomornya, lalu kirim: <code>/nomor ${p.id} 08xxxx</code>`,
   ];
   const tombol = [[{ text: 'Cek di Maps', url: peta }, { text: 'Lihat demo', url: tautanDemo(p) }]];
   if (p.hp && bisaWa(p.hp) && p.status !== 'tolak') {
@@ -180,15 +181,19 @@ const BANTUAN = `<b>Pencari klien Pandoo</b>
 /followup — yang perlu ditindaklanjuti
 /lihat nomor — buka satu calon
 
-Jenis: ${Object.keys(JENIS).filter((j) => j !== 'lainnya').join(', ')}`;
+Jenis: ${Object.keys(JENIS).filter((j) => j !== 'lainnya').join(', ')}
+
+${BANTUAN_PESANAN}`;
 
 // kirim(isi) = satu pesan balasan. Dipisah agar bisa diuji tanpa Telegram.
 export async function tangani(teks, kirim) {
   const [perintah, ...sisa] = teks.trim().split(/\s+/);
   const arg = sisa.join(' ');
   const db = load();
+  const nama = perintah.toLowerCase().replace(/@\w+$/, '');
+  if (PERINTAH_PESANAN.includes(nama)) return kirim({ text: perintahPesanan(nama, arg) });
 
-  switch (perintah.toLowerCase().replace(/@\w+$/, '')) {
+  switch (nama) {
     case '/cari': {
       const jenis = (sisa[0] || '').toLowerCase();
       const kota = sisa.slice(1).join(' ').replace(/[^\p{L} .-]/gu, '').replace(/\./g, '').trim();
@@ -304,6 +309,15 @@ async function jalankan() {
   let offset = 0;
   for (;;) {
     let updates;
+    // Diperiksa tiap putaran (sekitar 30 detik). Yang terlewat saat komputer mati terkirim begitu bot hidup.
+    try {
+      for (const r of pemilik ? pengingatJatuhTempo() : []) {
+        await api('sendMessage', { chat_id: pemilik, parse_mode: 'HTML', text: r.teks });
+        tandaiTerkirim(r.id, r.kunci);
+      }
+    } catch (galat) {
+      console.error(galat.message);
+    }
     try {
       updates = await api('getUpdates', { offset, timeout: 30 });
     } catch (galat) {

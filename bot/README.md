@@ -22,6 +22,17 @@ Bot hanya hidup selama perintah itu berjalan di komputer Anda.
 | `/lihat 3` | Buka satu calon |
 | `/followup` | Yang belum membalas setelah 3 hari (sekali saja) |
 
+## Pesanan klien dan pengingat
+
+| Perintah | Guna |
+|---|---|
+| `/pesanan Dapur Bu Sari \| Landing Page \| 675000 \| 18-12-2026` | Catat pesanan (nama, paket, harga, tenggat). DP dihitung 50% |
+| `/pesanan` | Daftar pesanan dan total yang belum dibayar |
+| `/dp 1`, `/selesai 1`, `/lunas 1` | Tandai DP masuk, website jadi, lunas |
+| `/perpanjang 1 \| domain \| 11-12-2027` | Catat tanggal habis domain atau hosting |
+
+Pengingat dikirim ke Anda saja: DP belum masuk 3 hari, tenggat H-1, pelunasan belum masuk 3 hari setelah selesai, serta 30 dan 7 hari sebelum domain/hosting habis. Pengingat hanya terkirim saat bot hidup; yang terlewat menyusul. Data di `bot/data/pesanan.json`.
+
 ## Menampilkan desain
 
 Tautan demo menampilkan gambar pratinjau di WhatsApp. Tombol **Gambar demo untuk dikirim** membuat foto demo berisi nama usaha calon klien (memakai Microsoft Edge di komputer ini); bagikan foto itu ke WhatsApp, karena tautan WhatsApp tidak bisa melampirkan gambar otomatis.
