@@ -1,4 +1,5 @@
 import { Plus_Jakarta_Sans } from 'next/font/google';
+import Script from 'next/script';
 import { MessageCircle } from 'lucide-react';
 import Navbar from './Navbar';
 import Footer from './Footer';
@@ -37,6 +38,9 @@ export default function RootShell({ children, headSchemas = [] }) {
         >
           <MessageCircle className="size-5" aria-hidden="true" />
         </a>
+        {/* Vercel Web Analytics: tanpa cookie, hasilnya hanya terlihat di dasbor Vercel. Aktifkan dulu di dasbor. */}
+        <Script id="va-queue">{`window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}`}</Script>
+        <Script src="/_vercel/insights/script.js" />
       </body>
     </html>
   );
