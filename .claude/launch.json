@@ -1,6 +1,7 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "pandoo-preview", "runtimeExecutable": "node", "runtimeArgs": ["scripts/serve.mjs"], "port": 4173 }
+    { "name": "pandoo-preview", "runtimeExecutable": "node", "runtimeArgs": ["scripts/serve.mjs"], "port": 4173 },
+    { "name": "pandoo-app", "runtimeExecutable": "node", "runtimeArgs": ["server/node_modules/wrangler/bin/wrangler.js", "dev", "--config", "server/wrangler.jsonc", "--port", "8787"], "port": 8787 }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "name": "pandoo-app",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-06-01",
+  "assets": { "directory": "./public" },
+  "triggers": { "crons": ["*/5 * * * *"] },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "pandoo", "database_id": "75588643-2140-4039-9b75-84f7e92ea6f5" }
+  ]
+  // TELEGRAM_TOKEN dan OWNER_ID diisi sebagai secret (`wrangler secret put`), tidak ditulis di sini.
+  // OWNER_ID boleh berisi beberapa ID Telegram, dipisah koma.
+}

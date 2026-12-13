@@ -2,6 +2,8 @@
 
 Bot Telegram pribadi: mencari usaha yang belum mencantumkan website, mencatat statusnya, dan menyiapkan pesan WhatsApp. **Bot tidak mengirim pesan ke calon klien**; Anda yang menekan kirim.
 
+> **Sejak 13 Desember 2026 bot berjalan di server** (folder `server/`, data di database Cloudflare). Jangan jalankan `pencari-klien.mjs` lagi: ia akan bentrok dengan server. Petunjuk di bawah berlaku untuk versi lama di laptop, dan `bot/data/` tinggal cadangan.
+
 ## Pasang (sekali)
 
 1. Di Telegram, buka **@BotFather**, kirim `/newbot`, ikuti petunjuk, lalu salin token.
