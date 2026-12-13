@@ -306,9 +306,9 @@ async function jalankan() {
   };
 
   console.log('Bot berjalan. Tekan Ctrl+C untuk berhenti.');
-  // Tombol di samping kolom ketik. Saat ini isinya prototipe dengan data contoh.
+  // Tombol di samping kolom ketik: Mini App di server (lihat folder server/).
   await api('setChatMenuButton', {
-    menu_button: { type: 'web_app', text: 'Buka aplikasi', web_app: { url: `${SITE}/mini-app/` } },
+    menu_button: { type: 'web_app', text: 'Buka aplikasi', web_app: { url: 'https://pandoo-app.pandoo-server.workers.dev/' } },
   }).catch((galat) => console.error(galat.message));
   let offset = 0;
   for (;;) {
