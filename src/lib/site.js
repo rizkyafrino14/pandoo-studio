@@ -44,6 +44,46 @@ export const navLinks = [
 // Urutan: terbaru di atas. Kartu pratinjau di menu header memakai artikel pertama.
 export const articleLinks = [
   {
+    href: '/artikel/rapat-singkat-usaha-kecil',
+    label: 'Rapat Singkat',
+    title: 'Rapat Lama tapi Tak Ada Keputusan? Coba Cara Ini agar Selesai dalam 15 Menit',
+    desc: 'Satu tujuan, batas waktu, dan tugas yang jelas pemiliknya.',
+    date: '2026-12-14',
+    image: { src: '/images/artikel/rapat-singkat.webp', alt: 'Empat orang berdiskusi di sekitar laptop di ruang kantor' },
+  },
+  {
+    href: '/artikel/giveaway-usaha-aman',
+    label: 'Giveaway Usaha',
+    title: 'Mau Bikin Giveaway untuk Usaha? Pahami Dulu Izin, Pajak, dan Risiko Penipuannya',
+    desc: 'Syarat jelas, izin, pajak hadiah, dan waspada akun tiruan.',
+    date: '2026-12-14',
+    image: { src: '/images/artikel/giveaway.webp', alt: 'Kotak hadiah berbungkus kertas cokelat dengan pita merah muda' },
+  },
+  {
+    href: '/artikel/layanan-pesan-antar-makanan',
+    label: 'Pesan Antar Makanan',
+    title: 'Mau Buka Layanan Pesan Antar Sendiri? Jangan Sampai Makanan Basi di Jalan',
+    desc: 'Area antar, ongkos kirim, kemasan, dan keamanan makanan.',
+    date: '2026-12-14',
+    image: { src: '/images/artikel/pesan-antar.webp', alt: 'Pengendara motor membawa keranjang barang di jalan kota' },
+  },
+  {
+    href: '/artikel/website-lambat-saat-ramai',
+    label: 'Website Lambat',
+    title: 'Website Lemot atau Tumbang Saat Ramai Pengunjung? Ini Penyebab yang Sering Terjadi',
+    desc: 'Gambar terlalu besar, hosting kewalahan, dan cara memeriksanya.',
+    date: '2026-12-14',
+    image: { src: '/images/artikel/website-lambat.webp', alt: 'Tulisan loading dengan batang proses di dinding hitam' },
+  },
+  {
+    href: '/artikel/mencari-karyawan-pertama',
+    label: 'Karyawan Pertama',
+    title: 'Mau Rekrut Karyawan Pertama? Jangan Cuma Pasang Tulisan Lowongan',
+    desc: 'Tulis tugasnya, wawancara dengan contoh kasus, sepakati tertulis.',
+    date: '2026-12-14',
+    image: { src: '/images/artikel/karyawan-pertama.webp', alt: 'Dua perempuan berbincang di meja dengan laptop dan buku catatan' },
+  },
+  {
     href: '/artikel/promo-tanpa-bikin-rugi',
     label: 'Promo Tanpa Rugi',
     title: 'Promo Ramai tapi Untung Menipis? Begini Cara Membuat Diskon yang Tidak Bikin Rugi',
