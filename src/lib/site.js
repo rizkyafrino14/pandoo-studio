@@ -35,7 +35,7 @@ export const defaultWaMessage =
 export const navLinks = [
   { href: '/#tentang', label: 'Tentang Kami' },
   { href: '/#layanan', label: 'Layanan' },
-  { href: '/#portofolio', label: 'Portofolio' },
+  { href: '/portofolio', label: 'Portofolio' },
   { href: '/#harga', label: 'Paket Harga' },
   { href: '/#pembayaran', label: 'Pembayaran' },
   { href: '/#faq', label: 'FAQ' },

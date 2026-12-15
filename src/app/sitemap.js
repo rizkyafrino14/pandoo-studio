@@ -7,6 +7,7 @@ export default function sitemap() {
   return [
     { url: site.url, lastModified, changeFrequency: 'monthly', priority: 1 },
     { url: `${site.url}/pesan`, lastModified, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${site.url}/portofolio`, lastModified, changeFrequency: 'monthly', priority: 0.8 },
     ...serviceLinks.map((l) => ({
       url: `${site.url}${l.href}`,
       lastModified,

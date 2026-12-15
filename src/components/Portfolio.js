@@ -4,13 +4,16 @@ import { useRef, useState } from 'react';
 import Link from 'next/link';
 import { ArrowRight, X } from 'lucide-react';
 import DemoFrame from './DemoFrame';
-import { featuredProjects, portfolioCategories, projects } from '@/lib/content';
+import { portfolioCategories, projects } from '@/lib/content';
 
-export default function Portfolio() {
-  const [filter, setFilter] = useState('Semua');
+// `all`: dipakai halaman /portofolio (ada tab "Semua"). Di beranda tab itu diganti tautan ke /portofolio
+// dan tiap kategori dibatasi enam desain.
+export default function Portfolio({ all = false }) {
+  const [filter, setFilter] = useState(all ? 'Semua' : 'UMKM');
   const [active, setActive] = useState(null);
   const dialogRef = useRef(null);
-  const visible = filter === 'Semua' ? featuredProjects : projects.filter((p) => p.categories.includes(filter));
+  const matched = filter === 'Semua' ? projects : projects.filter((p) => p.categories.includes(filter));
+  const visible = all ? matched : matched.slice(0, 6);
 
   // <dialog> bawaan browser sudah menangani fokus dan tombol Esc.
   const open = (project) => {
@@ -23,7 +26,7 @@ export default function Portfolio() {
   return (
     <>
       <div role="group" aria-label="Filter kategori portofolio" className="mx-auto mt-10 flex w-fit max-w-full flex-wrap justify-center gap-1 rounded-xl bg-white p-1.5 shadow-sm">
-        {portfolioCategories.map((c) => (
+        {portfolioCategories.filter((c) => all || c !== 'Semua').map((c) => (
           <button
             key={c}
             type="button"
@@ -36,6 +39,11 @@ export default function Portfolio() {
             {c}
           </button>
         ))}
+        {!all && (
+          <Link href="/portofolio" className="inline-flex min-h-10 items-center gap-1.5 rounded-lg px-4 text-sm font-semibold text-accent">
+            Lihat semua desain <ArrowRight className="size-4" aria-hidden="true" />
+          </Link>
+        )}
       </div>
 
       <ul className="mt-12 grid gap-6 md:grid-cols-2">

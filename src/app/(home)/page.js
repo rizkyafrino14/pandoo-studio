@@ -121,6 +121,9 @@ export default function HomePage() {
             Setiap contoh adalah halaman web sungguhan. Nama bisnis dan datanya fiktif.
           </Heading>
           <Portfolio />
+          <p className="mt-10 text-center">
+            <a href="/portofolio" className="btn btn-outline">Lihat semua desain</a>
+          </p>
         </div>
       </section>
 
