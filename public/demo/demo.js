@@ -35,6 +35,15 @@ const NAMA_CONTOH = {
   'spa-ayu': ['Ayu Beauty Care', 'Ayu Beauty'],
   'properti-griya': ['Griya Asri Properti', 'Griya Asri'],
   'travel-safar': ['Safar Berkah Tour', 'Safar Berkah'],
+  'laundry-wangi': ['Laundry Wangi'],
+  'bengkel-maju': ['Maju Motor'],
+  'kue-melati': ['Dapur Kue Melati'],
+  'studio-cahaya': ['Studio Cahaya'],
+  'skincare-embun': ['Embun Skin'],
+  'konsultan-arah': ['Arah Konsultan'],
+  'acara-temu': ['Temu Usaha 2027'],
+  'kreator-dimas': ['Dimas Arya'],
+  'sekolah-cendana': ['SMP Tunas Cendana'],
 };
 
 document.addEventListener('DOMContentLoaded', () => {

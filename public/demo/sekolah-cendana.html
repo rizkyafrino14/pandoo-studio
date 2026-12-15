@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contoh website untuk usaha Anda | Pandoo Studio">
+<meta property="og:description" content="Ketuk untuk melihat tampilan lengkapnya. Isi dan harga masih contoh.">
+<meta property="og:image" content="https://pandoo.web.id/demo/og/sekolah-cendana.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<title>Demo Desain: SMP Tunas Cendana</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Lora:wght@600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/demo/demo.css">
+<link rel="stylesheet" href="/demo/dasar.css">
+<script src="/demo/demo.js"></script>
+<style>
+body { overflow-x: hidden; }
+body { font: 400 16px/1.7 'Nunito', sans-serif; background: #fffdf3 linear-gradient(rgb(38 92 170 / .1) 1px, #0000 1px) 0 0 / 100% 32px; color: #1c2b24; }
+h1, h2, h3, .top b { font-family: 'Lora', serif; font-weight: 600; line-height: 1.12; }
+h2 { font-size: clamp(34px, 4.4vw, 54px); }
+.kapur { font-family: 'Kalam', cursive; }
+.top b { font-size: 22px; } .top ul { font-weight: 700; font-size: 15px; }
+.btn { background: #f2b21b; color: #20180a; font-weight: 700; padding: 13px 24px; border-radius: 6px; } .btn.g { background: none; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.papan { background: #1f4d3a; color: #f4fbf6; border: 16px solid #9a6b3f; border-radius: 14px; box-shadow: 0 30px 50px -30px rgb(0 0 0 / .6), inset 0 0 90px rgb(0 0 0 / .35); padding: clamp(24px, 5vw, 64px); display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 44px; align-items: center; }
+h1 { font: 700 clamp(40px, 5.6vw, 76px)/1.2 'Kalam', cursive; } h1 u { text-decoration: underline wavy #f2b21b 3px; text-underline-offset: 10px; }
+.papan p { margin: 20px 0 30px; max-width: 440px; }
+.tempel { background: #fff; padding: 12px 12px 40px; transform: rotate(3deg); position: relative; color: #1c2b24; } .tempel figure { aspect-ratio: 4/3; } .tempel::before { content: ""; position: absolute; top: -14px; left: 50%; width: 110px; height: 30px; margin-left: -55px; background: rgb(242 178 27 / .75); transform: rotate(-4deg); } .tempel span { position: absolute; bottom: 8px; left: 16px; font: 700 18px 'Kalam', cursive; }
+.buku { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; margin-top: 40px; }
+.buku article { background: var(--w); color: #fff; border-radius: 6px 20px 20px 6px; padding: 34px 26px 60px 44px; position: relative; box-shadow: 8px 10px 0 rgb(0 0 0 / .12); } .buku article::before { content: ""; position: absolute; left: 16px; top: 0; bottom: 0; width: 4px; background: rgb(255 255 255 / .35); } .buku h3 { font-size: 28px; margin-bottom: 12px; }
+.mading { background: #c99a66 radial-gradient(rgb(80 45 10 / .25) 2px, #0000 2px) 0 0 / 14px 14px; } .mading h2 { color: #fff; text-shadow: 0 2px 0 rgb(0 0 0 / .3); }
+.lembar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 34px; margin-top: 40px; }
+.lembar div { background: var(--w); padding: 34px 24px 26px; transform: rotate(var(--r)); box-shadow: 0 16px 22px -12px rgb(0 0 0 / .55); position: relative; } .lembar div::before { content: ""; position: absolute; top: 10px; left: 50%; width: 16px; height: 16px; border-radius: 50%; background: #d63b2f; box-shadow: inset -3px -3px 4px rgb(0 0 0 / .3); } .lembar time { font: 700 22px 'Kalam', cursive; color: #1f4d3a; } .lembar h3 { font-size: 22px; margin: 6px 0; }
+.ppdb ol { list-style: none; margin-top: 40px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); } .ppdb li { text-align: center; padding: 0 14px; border-top: 4px dashed #1f4d3a; } .ppdb li b { display: grid; place-items: center; width: 62px; height: 62px; margin: -33px auto 16px; border-radius: 50%; background: #1f4d3a; color: #fff; font: 700 28px 'Kalam', cursive; } .ppdb strong { display: block; font-size: 19px; }
+.kunjung { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; } .kunjung figure { height: 360px; border: 12px solid #fff; transform: rotate(-2deg); box-shadow: 0 24px 40px -24px rgb(0 0 0 / .5); }
+.ajakan .papan { display: block; text-align: center; }
+footer { background: #13321f; color: #f4fbf6; }
+@media (max-width: 900px) { .papan, .kunjung { grid-template-columns: 1fr; } .buku, .lembar { grid-template-columns: 1fr; } .ppdb ol { grid-template-columns: 1fr 1fr; row-gap: 50px; } }
+@media (max-width: 600px) { body h1 { font-size: 36px !important; } .papan { border-width: 9px; } .ppdb ol { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· sekolah ini fiktif</span></div><nav><a href="/portofolio">Kembali</a><a class="go" href="/pesan?desain=sekolah-cendana">Pesan desain ini</a></nav></div>
+<header class="wrap top"><b>SMP Tunas Cendana</b><ul><li><a href="#program">Program</a></li><li><a href="#mading">Mading</a></li><li><a href="#ppdb">PPDB</a></li><li><a href="#tanya">Tanya jawab</a></li></ul><a class="btn" href="#">Daftar</a></header>
+<div class="wrap" style="padding-top:12px;padding-bottom:30px"><div class="papan">
+  <div><h1>Selamat datang! Di sini setiap anak <u>dikenal namanya.</u></h1><p>Kelas kecil, paling banyak 28 murid. Penerimaan murid baru dibuka Februari.</p><div class="aksi"><a class="btn" href="#">Tanya pendaftaran</a><a class="btn g" href="#ppdb">Info PPDB</a></div></div>
+  <div class="tempel"><figure><img src="/demo/img/sekolah-1.webp" fetchpriority="high" alt="Ruang kelas dengan papan tulis"></figure><span>ruang kelas 7</span></div>
+</div></div>
+<main>
+<section id="program"><div class="wrap"><h2>Tiga kebiasaan di sekolah kami</h2><div class="buku"><article style="--w:#c0462f"><h3>Literasi pagi</h3>15 menit membaca sebelum pelajaran pertama.</article><article style="--w:#1f5f8b"><h3>Kebun sekolah</h3>Belajar IPA lewat menanam dan mencatat.</article><article style="--w:#1f4d3a"><h3>Klub digital</h3>Mengetik, desain dasar, dan aman berinternet.</article></div></div></section>
+<section class="mading" id="mading"><div class="wrap"><h2>Mading pengumuman</h2><div class="lembar"><div style="--w:#fff7a8;--r:-2deg"><time>4 Januari 2027</time><h3>Semester genap mulai</h3><p>Semua murid masuk pukul 07.00.</p></div><div style="--w:#fff;--r:1.5deg"><time>16 Januari 2027</time><h3>Pertemuan orang tua</h3><p>Khusus wali murid kelas 9.</p></div><div style="--w:#ffd9d2;--r:-1deg"><time>1 Februari 2027</time><h3>PPDB gelombang 1</h3><p>Formulir dibuka daring dan di sekolah.</p></div></div></div></section>
+<section class="ppdb" id="ppdb"><div class="wrap"><h2>Cara mendaftar</h2><ol><li><b>1</b><strong>Isi formulir</strong>Daring atau di sekolah.</li><li><b>2</b><strong>Serahkan berkas</strong>Rapor dan kartu keluarga.</li><li><b>3</b><strong>Kenalan</strong>Ngobrol dengan anak dan orang tua.</li><li><b>4</b><strong>Pengumuman</strong>Lewat WhatsApp.</li></ol></div></section>
+<section><div class="wrap kunjung"><figure><img src="/demo/img/sekolah-2.webp" loading="lazy" alt="Ruang kelas dengan meja dan kursi"></figure><div><h2>Datang dan lihat sendiri</h2><p style="margin:16px 0 26px">Orang tua bisa berkunjung pada hari sekolah dengan membuat janji lebih dulu.</p><a class="btn" href="#">Buat janji kunjungan</a></div></div></section>
+<section id="tanya" style="padding-top:0"><div class="wrap"><h2 style="margin-bottom:20px">Sering ditanyakan</h2><details open><summary>Ada keringanan biaya?</summary><p>Ada, diajukan saat pendaftaran.</p></details><details><summary>Ada antar-jemput?</summary><p>Belum tersedia.</p></details><details><summary>Jam tata usaha?</summary><p>07.00–14.00 pada hari sekolah.</p></details></div></section>
+<section class="ajakan" id="kontak" style="padding-top:0"><div class="wrap"><div class="papan"><h2 class="kapur">Pendaftaran mulai Februari</h2><p style="margin-inline:auto">Tanyakan syarat dan biayanya sekarang.</p><a class="btn" href="#">Hubungi panitia</a></div></div></section>
+</main>
+<footer><div class="wrap">
+  <div class="kolom">
+    <div><b>SMP Tunas Cendana</b><p>Sekolah menengah pertama dengan kelas kecil.</p></div>
+    <div><h3>Menu</h3><a href="#program">Program</a><a href="#mading">Mading</a><a href="#ppdb">PPDB</a><a href="#tanya">Tanya jawab</a></div>
+    <div><h3>Kontak</h3><p>Jl. Contoh Raya No. 12, Semarang<br>WhatsApp 0800-0000-0000<br>halo@contoh.id</p></div>
+    <div><h3>Ikuti kami</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+  </div>
+  <p class="hak">© SMP Tunas Cendana · Contoh desain, data fiktif · Foto dari Unsplash</p>
+</div></footer>
+</body>
+</html>

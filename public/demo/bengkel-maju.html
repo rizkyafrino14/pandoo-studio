@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contoh website untuk usaha Anda | Pandoo Studio">
+<meta property="og:description" content="Ketuk untuk melihat tampilan lengkapnya. Isi dan harga masih contoh.">
+<meta property="og:image" content="https://pandoo.web.id/demo/og/bengkel-maju.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<title>Demo Desain: Maju Motor</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/demo/demo.css">
+<link rel="stylesheet" href="/demo/dasar.css">
+<script src="/demo/demo.js"></script>
+<style>
+:root { --oranye: #ff4d0a; --hitam: #161513; --semen: #d9d5cb; --nota: #fffdf4; }
+body { font: 400 15px/1.7 'Space Mono', monospace; background: var(--semen); color: var(--hitam); overflow-x: hidden; }
+h1, h2, h3, .top b { font-family: 'Big Shoulders Display', sans-serif; font-weight: 900; text-transform: uppercase; line-height: .9; }
+h2 { font-size: clamp(52px, 8vw, 108px); }
+.garis { height: 16px; background: repeating-linear-gradient(-45deg, var(--hitam) 0 16px, var(--oranye) 16px 32px); }
+.top { border-bottom: 3px solid var(--hitam); max-width: none; padding-inline: clamp(18px, 4vw, 56px); } .top b { font-size: 38px; } .top ul { font-weight: 700; text-transform: uppercase; font-size: 13px; }
+.btn { background: var(--hitam); color: var(--nota); font: 700 14px 'Space Mono', monospace; text-transform: uppercase; padding: 16px 24px; }
+.btn.o { background: var(--oranye); color: var(--hitam); }
+.depan { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); border-bottom: 3px solid var(--hitam); }
+.kiri { padding: 40px clamp(18px, 4vw, 56px) 48px; background: var(--oranye); }
+h1 { font-size: clamp(76px, 12.5vw, 188px); line-height: .82; }
+h1 em { font-style: normal; display: block; color: transparent; -webkit-text-stroke: 3px var(--hitam); }
+.kiri p { max-width: 480px; margin: 26px 0 28px; font-weight: 700; }
+.kanan { position: relative; min-height: 440px; border-left: 3px solid var(--hitam); } .kanan img { position: absolute; inset: 0; filter: grayscale(1) contrast(1.15); }
+.label { position: absolute; left: -3px; bottom: 26px; background: var(--nota); border: 3px solid var(--hitam); padding: 12px 18px; font-weight: 700; line-height: 1.4; }
+.jalan { background: var(--hitam); color: var(--nota); white-space: nowrap; overflow: hidden; font: 900 34px/2 'Big Shoulders Display', sans-serif; text-transform: uppercase; }
+.jalan div { display: inline-block; animation: jalan 24s linear infinite; } .jalan span { color: var(--oranye); padding: 0 18px; }
+@keyframes jalan { to { transform: translateX(-50%); } }
+.meja { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+.nota { background: var(--nota); padding: 34px clamp(18px, 4vw, 40px) 40px; box-shadow: 14px 14px 0 rgb(22 21 19 / .18); position: relative; }
+.nota::before, .nota::after { content: ""; position: absolute; left: 0; right: 0; height: 12px; background: linear-gradient(135deg, var(--semen) 6px, #0000 0) 0 0 / 12px 12px, linear-gradient(-135deg, var(--semen) 6px, #0000 0) 0 0 / 12px 12px; }
+.nota::before { top: 0; } .nota::after { bottom: 0; transform: scaleY(-1); }
+.nota header { display: flex; justify-content: space-between; gap: 12px; border-bottom: 2px dashed var(--hitam); padding-bottom: 12px; font-weight: 700; font-size: 13px; }
+.nota dl div { display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-bottom: 1px dashed rgb(22 21 19 / .3); } .nota dt b { display: block; } .nota dt { font-size: 14px; } .nota dd { font-weight: 700; white-space: nowrap; }
+.stempel { display: inline-block; margin-top: 22px; border: 4px double var(--oranye); color: var(--oranye); font: 900 30px 'Big Shoulders Display', sans-serif; text-transform: uppercase; padding: 4px 16px; transform: rotate(-7deg); }
+.alur { background: var(--hitam); color: var(--nota); }
+.alur ol { list-style: none; margin-top: 40px; }
+.alur li { display: grid; grid-template-columns: 160px minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: center; border-top: 2px solid rgb(255 253 244 / .25); padding: 22px 0; }
+.alur li b { font: 900 92px/.8 'Big Shoulders Display', sans-serif; color: var(--oranye); } .alur li h3 { font-size: 40px; }
+.foto { display: grid; grid-template-columns: 1fr 1fr; border-block: 3px solid var(--hitam); } .foto figure { height: 420px; position: relative; } .foto img { filter: grayscale(1) contrast(1.1); } .foto figure + figure { border-left: 3px solid var(--hitam); }
+.foto figcaption { position: absolute; left: 0; bottom: 0; background: var(--oranye); font-weight: 700; padding: 8px 16px; border: 3px solid var(--hitam); border-width: 3px 3px 0 0; }
+.tanya { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 3px solid var(--hitam); margin-top: 36px; } .tanya div { padding: 24px; background: var(--nota); } .tanya div + div { border-left: 3px solid var(--hitam); } .tanya h3 { font-size: 30px; margin-bottom: 10px; }
+.ajakan { background: var(--oranye); border-top: 3px solid var(--hitam); text-align: center; } .ajakan p { margin: 18px 0 28px; font-weight: 700; }
+footer { background: var(--hitam); color: var(--nota); }
+@media (max-width: 900px) { .depan, .meja { grid-template-columns: minmax(0, 1fr); } .kanan { border-left: 0; border-top: 3px solid var(--hitam); min-height: 340px; } .tanya { grid-template-columns: 1fr; } .tanya div + div { border-left: 0; border-top: 3px solid var(--hitam); } .alur li { grid-template-columns: 80px minmax(0, 1fr); } .alur li b { font-size: 60px; } .alur li p { grid-column: 2; } }
+@media (max-width: 600px) { .foto { grid-template-columns: 1fr; } .foto figure { height: 260px; } .foto figure + figure { border-left: 0; border-top: 3px solid var(--hitam); } }
+@media (prefers-reduced-motion: reduce) { .jalan div { animation: none; } }
+@media (max-width: 600px) { body h1 { font-size: 66px !important; line-height: .9; } body h1 em { -webkit-text-stroke-width: 2px; } }
+</style>
+</head>
+<body>
+<div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/portofolio">Kembali</a><a class="go" href="/pesan?desain=bengkel-maju">Pesan desain ini</a></nav></div>
+<div class="garis" aria-hidden="true"></div>
+<header class="wrap top"><b>Maju Motor</b><ul><li><a href="#harga">Harga</a></li><li><a href="#alur">Alur</a></li><li><a href="#bengkel">Bengkel</a></li><li><a href="#tanya">Tanya</a></li></ul><a class="btn" href="#">Booking</a></header>
+<div class="depan">
+  <div class="kiri"><h1>Motor beres <em>tanpa kaget</em> di kasir</h1><p>Diperiksa dulu, biaya dikirim ke WhatsApp Anda, baru dikerjakan setelah Anda bilang setuju.</p><div class="aksi"><a class="btn" href="#">Booking servis</a><a class="btn" style="background:var(--nota);color:var(--hitam)" href="#harga">Lihat harga</a></div></div>
+  <div class="kanan"><img src="/demo/img/bengkel-2.webp" fetchpriority="high" alt="Mekanik mengerjakan motor di bengkel"><div class="label">BUKA SEN–SAB<br>08.00–17.00</div></div>
+</div>
+<div class="jalan" aria-hidden="true"><div>Servis ringan<span>✚</span>Ganti oli<span>✚</span>CVT<span>✚</span>Rem<span>✚</span>Kelistrikan<span>✚</span>Turun mesin<span>✚</span>Servis ringan<span>✚</span>Ganti oli<span>✚</span>CVT<span>✚</span>Rem<span>✚</span>Kelistrikan<span>✚</span>Turun mesin<span>✚</span></div></div>
+<main>
+<section id="harga"><div class="wrap meja">
+  <div><h2>Harga ditempel di depan</h2><p style="margin-top:22px;max-width:380px">Ini harga jasa. Suku cadang disebutkan dan disetujui dulu sebelum dipasang.</p><div class="stempel">Setuju dulu, baru kerja</div></div>
+  <div class="nota"><header><span>NOTA PERKIRAAN</span><span>No. CONTOH-001</span></header>
+    <dl><div><dt><b>Servis ringan</b>cek 12 titik</dt><dd>50.000</dd></div><div><dt><b>Ganti oli</b>jasa pasang</dt><dd>10.000</dd></div><div><dt><b>Servis CVT</b>motor matik</dt><dd>75.000</dd></div><div><dt><b>Rem depan belakang</b>bersihkan dan setel</dt><dd>35.000</dd></div><div><dt><b>Kelistrikan</b>pemeriksaan</dt><dd>40.000</dd></div><div><dt><b>Turun mesin</b>setelah diperiksa</dt><dd>mulai 350.000</dd></div></dl>
+    <p style="margin-top:18px;font-size:13px">Semua dalam rupiah. Garansi jasa 7 hari.</p>
+  </div>
+</div></section>
+<section class="alur" id="alur"><div class="wrap"><h2>Alur servis</h2><ol>
+  <li><b>01</b><h3>Booking jam</h3><p>Pilih waktu datang supaya tidak antre lama.</p></li>
+  <li><b>02</b><h3>Diperiksa</h3><p>Keluhan dicek bersama Anda di depan motor.</p></li>
+  <li><b>03</b><h3>Anda setuju</h3><p>Rincian biaya dikirim lewat WhatsApp.</p></li>
+  <li><b>04</b><h3>Diambil</h3><p>Suku cadang lama kami kembalikan ke Anda.</p></li>
+</ol></div></section>
+<div class="foto" id="bengkel"><figure><img src="/demo/img/bengkel-1.webp" loading="lazy" alt="Mekanik memperbaiki motor"><figcaption>AREA KERJA</figcaption></figure><figure><img src="/demo/img/bengkel-3.webp" loading="lazy" alt="Mekanik memegang mesin"><figcaption>BONGKAR MESIN</figcaption></figure></div>
+<section id="tanya"><div class="wrap"><h2>Sering ditanya</h2><div class="tanya"><div><h3>Ada garansi?</h3><p>Garansi jasa 7 hari untuk pekerjaan yang sama.</p></div><div><h3>Bawa part sendiri?</h3><p>Boleh. Garansinya hanya untuk jasa.</p></div><div><h3>Motor mogok?</h3><p>Di sekitar bengkel bisa dijemput, tanyakan dulu.</p></div></div></div></section>
+<section class="ajakan" id="kontak"><div class="wrap"><h2>Bunyinya aneh?</h2><p>Rekam suaranya, kirim ke mekanik. Jl. Contoh Raya No. 12, Semarang.</p><a class="btn" href="#">Chat mekanik</a></div></section>
+</main>
+<footer><div class="wrap">
+  <div class="kolom">
+    <div><b>Maju Motor</b><p>Servis dan suku cadang motor harian.</p></div>
+    <div><h3>Menu</h3><a href="#harga">Harga</a><a href="#alur">Alur servis</a><a href="#bengkel">Bengkel</a></div>
+    <div><h3>Kontak</h3><p>WhatsApp 0800-0000-0000<br>halo@contoh.id</p></div>
+    <div><h3>Ikuti kami</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+  </div>
+  <p class="hak">© Maju Motor · Contoh desain, data fiktif · Foto dari Unsplash</p>
+</div></footer>
+</body>
+</html>

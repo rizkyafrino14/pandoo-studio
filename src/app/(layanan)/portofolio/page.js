@@ -2,7 +2,6 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import JsonLd from '@/components/JsonLd';
 import Portfolio from '@/components/Portfolio';
-import { projects } from '@/lib/content';
 import { pageMetadata } from '@/lib/seo';
 import { site, waLink } from '@/lib/site';
 
@@ -10,8 +9,8 @@ const path = '/portofolio';
 
 export const metadata = pageMetadata({
   path,
-  title: `Portofolio: ${projects.length} Contoh Desain Website | Pandoo Studio`,
-  description: `Lihat ${projects.length} contoh desain website untuk klinik, kedai kopi, katering, barbershop, toko online, dan usaha lain. Coba langsung, lalu pilih yang cocok.`,
+  title: 'Portofolio: Contoh Desain Website | Pandoo Studio',
+  description: `Lihat puluhan contoh desain website untuk klinik, kedai kopi, katering, barbershop, toko online, dan usaha lain. Coba langsung, lalu pilih yang cocok.`,
 });
 
 const breadcrumb = {
@@ -34,7 +33,7 @@ export default function Page() {
             <Link href="/" className="underline">Beranda</Link> / <span aria-current="page">Portofolio</span>
           </nav>
           <h1 className="mt-8 max-w-4xl text-4xl leading-[1.1] font-bold tracking-[-0.04em] text-balance sm:text-6xl">
-            {projects.length} desain website untuk dicoba langsung
+            Puluhan desain website untuk dicoba langsung
           </h1>
           <p className="lead max-w-2xl">
             Setiap contoh adalah halaman web sungguhan yang bisa dibuka dan digulir. Nama bisnis dan datanya fiktif, dibuat untuk menunjukkan desain.
