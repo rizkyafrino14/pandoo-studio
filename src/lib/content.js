@@ -332,7 +332,7 @@ const baseExtraPackages = [
     name: 'Paket Template',
     price: 'Rp 850.000',
     launch: { price: 'Rp 650.000' },
-    tagline: 'Pilih satu dari 8 desain siap pakai, Anda kirim teks dan foto.',
+    tagline: 'Pilih satu dari 12 desain siap pakai, Anda kirim teks dan foto.',
     items: ['Domain dan hosting gratis 1 tahun', 'Teks dan foto dari Anda, kami pasang', 'Selesai 2–3 hari kerja', 'Perpanjangan Rp 450.000 per tahun'],
   },
   {
