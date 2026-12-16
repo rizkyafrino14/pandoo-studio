@@ -19,15 +19,42 @@ const JENIS = {
   barbershop: ['Barbershop', ['shop=hairdresser'], 'barbershop-rapi'],
   bimbel: ['Bimbel', ['amenity=prep_school', 'amenity=language_school'], 'bimbel-cerdas'],
   kontraktor: ['Kontraktor', ['office=construction_company', 'craft=builder'], 'karya-mandiri'],
-  bengkel: ['Bengkel', ['shop=car_repair', 'shop=motorcycle_repair'], 'karya-mandiri'],
+  bengkel: ['Bengkel', ['shop=car_repair', 'shop=motorcycle_repair'], 'bengkel-maju'],
   toko: ['Toko', ['shop=clothes', 'shop=craft', 'shop=furniture'], 'batik-lestari'],
+  laundry: ['Laundry', ['shop=laundry'], 'laundry-wangi'],
+  kue: ['Kue', ['shop=bakery', 'shop=pastry'], 'kue-melati'],
+  studio: ['Studio', ['shop=photo', 'craft=photographer'], 'studio-cahaya'],
+  skincare: ['Skincare', ['shop=cosmetics'], 'skincare-embun'],
+  konsultan: ['Konsultan', ['office=consulting', 'office=accountant'], 'konsultan-arah'],
 };
 const jenisDari = (kata) => JENIS[String(kata || '').toLowerCase()];
 const demoDari = (kategori) => jenisDari(kategori)?.[2] ?? 'karya-mandiri';
+// Semua demo di pandoo.web.id/portofolio. Tambahkan di sini kalau ada demo baru.
+const DESAIN = {
+  'klinik-gigi': 'Klinik gigi', 'kopi-senja': 'Kedai kopi', 'restoran-sagara': 'Restoran', 'katering-bu-sari': 'Katering',
+  'kue-melati': 'Toko kue', 'barbershop-rapi': 'Barbershop', 'spa-ayu': 'Salon & spa', 'skincare-embun': 'Skincare',
+  'laundry-wangi': 'Laundry', 'bengkel-maju': 'Bengkel', 'karya-mandiri': 'Kontraktor', 'properti-griya': 'Properti',
+  'travel-safar': 'Travel umrah', 'konsultan-arah': 'Konsultan', 'bimbel-cerdas': 'Bimbel', 'sekolah-cendana': 'Sekolah',
+  'studio-cahaya': 'Studio foto', 'kreator-dimas': 'Freelancer', 'acara-temu': 'Acara', 'anyam-rumah': 'Toko kerajinan',
+  'batik-lestari': 'Toko batik',
+};
+// Desain lain yang juga masuk akal untuk kategori itu, ditawarkan setelah desain utamanya.
+const MIRIP = {
+  klinik: ['spa-ayu', 'konsultan-arah'], kafe: ['kue-melati', 'restoran-sagara'], restoran: ['katering-bu-sari', 'kopi-senja'],
+  salon: ['skincare-embun', 'barbershop-rapi'], properti: ['karya-mandiri', 'konsultan-arah'], travel: ['acara-temu', 'properti-griya'],
+  katering: ['kue-melati', 'restoran-sagara'], barbershop: ['spa-ayu', 'studio-cahaya'], bimbel: ['sekolah-cendana', 'acara-temu'],
+  kontraktor: ['properti-griya', 'bengkel-maju'], bengkel: ['karya-mandiri', 'laundry-wangi'], toko: ['anyam-rumah', 'skincare-embun'],
+  laundry: ['bengkel-maju', 'katering-bu-sari'], kue: ['katering-bu-sari', 'kopi-senja'], studio: ['kreator-dimas', 'acara-temu'],
+  skincare: ['spa-ayu', 'anyam-rumah'], konsultan: ['karya-mandiri', 'kreator-dimas'],
+};
+
 // Instansi pemerintah dan lembaga besar bukan sasaran jasa ini.
 const BUKAN_CALON = /posyandu|puskesmas|pustu|rumah sakit|\brs(ud|up)?\b|negeri|dinas|kelurahan/i;
 
 // tombol -> status di aplikasi
+// Calon yang boleh dihapus /clear: belum disentuh sama sekali. Yang menolak sengaja tetap ada agar tidak ditemukan lagi.
+const BISA_DIHAPUS = "status = 'New' AND dihubungi IS NULL AND tindak IS NULL AND id NOT IN (SELECT lead_id FROM riwayat)";
+
 const TOMBOL_STATUS = { dihubungi: ['Dihubungi', 'Contacted'], balas: ['Membalas', 'Interested'], deal: ['Deal', 'Converted'], tolak: ['Menolak', 'Lost'] };
 const LABEL = { New: 'Baru', Contacted: 'Dihubungi', Interested: 'Membalas', Negotiation: 'Negosiasi', Converted: 'Deal', Lost: 'Menolak' };
 
@@ -65,7 +92,7 @@ export async function telegram(env, metode, isi) {
 }
 
 /* ---------- Calon klien ---------- */
-const tautanDemo = (p) => `${SITE}/demo/${demoDari(p.kategori)}?${new URLSearchParams({ nama: p.nama.slice(0, 40) })}`;
+const tautanDemo = (p) => `${SITE}/demo/${DESAIN[p.desain] ? p.desain : demoDari(p.kategori)}?${new URLSearchParams({ nama: p.nama.slice(0, 40) })}`;
 
 function kartu(env, p, teks) {
   const pengirim = env.NAMA_PENGIRIM || 'tim';
@@ -74,7 +101,10 @@ function kartu(env, p, teks) {
   const bisaWa = hp.startsWith('628');
   const peta = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${p.nama} ${p.kota}`)}`;
   const tombol = [[{ text: 'Cek di Maps', url: peta }, { text: 'Lihat demo', url: tautanDemo(p) }]];
-  if (bisaWa && p.status !== 'Lost') tombol[0].push({ text: 'Buka WhatsApp', url: `https://wa.me/${hp}?text=${encodeURIComponent(pesan)}` });
+  // Pesan pertama baru bisa dikirim setelah desainnya dipilih. Pesan tindak lanjut (teks) tidak perlu.
+  const perluPilih = !teks && !DESAIN[p.desain] && p.status === 'New';
+  if (bisaWa && p.status !== 'Lost' && !perluPilih) tombol[0].push({ text: 'Buka WhatsApp', url: `https://wa.me/${hp}?text=${encodeURIComponent(pesan)}` });
+  if (!teks && p.status !== 'Lost') tombol.push([{ text: DESAIN[p.desain] ? `Ganti desain (${DESAIN[p.desain]})` : '🎨 Pilih desain dulu', callback_data: `d:saran:${p.id}` }]);
   tombol.push(Object.entries(TOMBOL_STATUS).map(([k, [nama]]) => ({ text: nama, callback_data: `s:${k}:${p.id}` })));
   const baris = [
     `<b>#${p.id} ${esc(p.nama)}</b>`,
@@ -83,6 +113,41 @@ function kartu(env, p, teks) {
     hp ? `+${hp}${bisaWa ? '' : ' (telepon biasa, bukan WhatsApp)'}` : `Nomor belum ada, jadi tombol WhatsApp belum muncul. Tekan "Cek di Maps", lalu kirim: <code>/nomor ${p.id} 08xxxx</code>`,
   ];
   return { text: baris.filter(Boolean).join('\n'), reply_markup: { inline_keyboard: tombol } };
+}
+
+function tombolDesain(p, semua) {
+  const kata = String(p.kategori).toLowerCase();
+  const saran = [demoDari(p.kategori), ...(MIRIP[kata] || ['konsultan-arah', 'kreator-dimas'])];
+  const ids = semua ? Object.keys(DESAIN) : saran;
+  const satu = (id) => ({ text: (id === saran[0] && !semua ? '⭐ ' : '') + DESAIN[id], callback_data: `d:${id}:${p.id}` });
+  const baris = [];
+  for (let i = 0; i < ids.length; i += semua ? 2 : 1) baris.push(ids.slice(i, i + (semua ? 2 : 1)).map(satu));
+  if (!semua) baris.push([{ text: 'Semua desain…', callback_data: `d:semua:${p.id}` }]);
+  baris.push([{ text: '← Batal', callback_data: `d:batal:${p.id}` }]);
+  return { inline_keyboard: baris };
+}
+
+async function pilihDesain(env, q, pilihan, id) {
+  const p = await env.DB.prepare('SELECT * FROM leads WHERE id = ?').bind(Number(id) || 0).first();
+  let teks = 'Calon tidak ditemukan.';
+  if (p && q.message) {
+    const di = { chat_id: q.message.chat.id, message_id: q.message.message_id };
+    let isi;
+    if (pilihan === 'saran' || pilihan === 'semua') {
+      teks = 'Pilih desain yang paling cocok';
+      isi = { reply_markup: tombolDesain(p, pilihan === 'semua') };
+    } else if (pilihan === 'batal') {
+      teks = 'Batal';
+      isi = { reply_markup: kartu(env, p).reply_markup };
+    } else if (DESAIN[pilihan]) {
+      await env.DB.prepare('UPDATE leads SET desain = ? WHERE id = ?').bind(pilihan, p.id).run();
+      teks = `Desain: ${DESAIN[pilihan]}`;
+      isi = { reply_markup: kartu(env, { ...p, desain: pilihan }).reply_markup };
+    } else teks = 'Desain tidak dikenal.';
+    // Ketukan ganda membuat Telegram menjawab "message is not modified"; itu bukan masalah.
+    if (isi) await telegram(env, 'editMessageReplyMarkup', { ...di, ...isi }).catch((e) => { if (!/not modified/.test(e.message)) throw e; });
+  }
+  await telegram(env, 'answerCallbackQuery', { callback_query_id: q.id, text: teks });
 }
 
 // Menambah calon kalau nomor (atau nama + kota) belum ada.
@@ -145,6 +210,7 @@ Tombol <b>Buka aplikasi</b> membuka tampilan lengkapnya.
 /daftar — ringkasan dan yang belum dihubungi
 /followup — yang perlu ditindaklanjuti
 /lihat 3 — buka satu calon
+/clear — kosongkan daftar yang belum dihubungi dan bersihkan chat
 
 <b>Pesanan</b>
 /pesanan nama | paket | harga | tenggat
@@ -229,6 +295,20 @@ export async function tangani(teks, env, kirim) {
       }
       return;
     }
+    case '/clear': {
+      const n = (await db.prepare(`SELECT COUNT(*) AS n FROM leads WHERE ${BISA_DIHAPUS}`).first()).n;
+      return kirim({
+        text: [
+          '<b>Bersihkan bot?</b>',
+          '',
+          `Dihapus: ${n} calon yang belum dihubungi, dan pesan di chat ini (Telegram hanya mengizinkan yang umurnya di bawah 48 jam).`,
+          'Calon yang dihapus bisa muncul lagi saat /cari.',
+          '',
+          'Tetap disimpan: yang menolak (tidak akan muncul lagi), yang sudah dihubungi, yang punya catatan atau jadwal follow-up, dan semua pesanan.',
+        ].join('\n'),
+        reply_markup: { inline_keyboard: [[{ text: 'Ya, bersihkan', callback_data: 'c:ya' }, { text: 'Batal', callback_data: 'c:batal' }]] },
+      });
+    }
     case '/pesanan': {
       if (!arg) {
         const { results } = await db.prepare('SELECT * FROM orders ORDER BY id').all();
@@ -281,6 +361,22 @@ export async function tangani(teks, env, kirim) {
   }
 }
 
+async function bersihkan(env, q, pilihan) {
+  const chat_id = q.message?.chat.id;
+  if (pilihan !== 'ya' || !chat_id) {
+    if (chat_id) await telegram(env, 'deleteMessage', { chat_id, message_id: q.message.message_id }).catch(() => {});
+    return telegram(env, 'answerCallbackQuery', { callback_query_id: q.id, text: 'Batal, tidak ada yang dihapus.' });
+  }
+  const { results } = await env.DB.prepare(`DELETE FROM leads WHERE ${BISA_DIHAPUS} RETURNING id`).all();
+  await telegram(env, 'answerCallbackQuery', { callback_query_id: q.id, text: 'Membersihkan…' });
+  // Di chat pribadi nomor pesan berurutan. Telegram melewati yang tidak ada atau sudah terlalu lama.
+  for (let atas = q.message.message_id; atas > 0 && atas > q.message.message_id - 1000; atas -= 100) {
+    const message_ids = Array.from({ length: Math.min(100, atas) }, (_, i) => atas - i);
+    await telegram(env, 'deleteMessages', { chat_id, message_ids }).catch(() => {});
+  }
+  await telegram(env, 'sendMessage', { chat_id, text: `Bersih. ${results.length} calon dihapus dari daftar.` });
+}
+
 export async function ubahStatus(db, tombol, id) {
   const pilihan = TOMBOL_STATUS[tombol];
   const p = await db.prepare('SELECT * FROM leads WHERE id = ?').bind(Number(id) || 0).first();
@@ -297,6 +393,8 @@ export async function prosesUpdate(u, env) {
   if (!pemilik(env).includes(dari)) return;
   if (u.callback_query) {
     const [jenis, tombol, id] = String(u.callback_query.data).split(':');
+    if (jenis === 'c') return bersihkan(env, u.callback_query, tombol);
+    if (jenis === 'd') return pilihDesain(env, u.callback_query, tombol, id);
     const teks = jenis === 's' ? await ubahStatus(env.DB, tombol, id) : 'Tombol lama. Buka lagi dengan /lihat.';
     await telegram(env, 'answerCallbackQuery', { callback_query_id: u.callback_query.id, text: teks });
     return;
