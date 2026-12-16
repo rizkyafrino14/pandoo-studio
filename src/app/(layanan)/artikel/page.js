@@ -1,6 +1,8 @@
+import { Fragment } from 'react';
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import JsonLd from '@/components/JsonLd';
+import PromoPandoo from '@/components/PromoPandoo';
 import { pageMetadata } from '@/lib/seo';
 import { articleLinks, site } from '@/lib/site';
 
@@ -40,10 +42,11 @@ export default function Page() {
         </div>
       </header>
       <div className="section">
-        <div className="container-page">
+        <div className="container-page lg:grid lg:grid-cols-[minmax(0,1fr)_18rem] lg:gap-10 xl:grid-cols-[minmax(0,48rem)_20rem] xl:justify-between">
           <ul className="max-w-3xl border-t border-line">
-            {articleLinks.map((a) => (
-              <li key={a.href} className="border-b border-line">
+            {articleLinks.map((a, i) => (
+              <Fragment key={a.href}>
+              <li className="border-b border-line">
                 <Link href={a.href} className="group grid gap-6 py-8 sm:grid-cols-[16rem_1fr]">
                   {a.image && (
                     <img
@@ -65,8 +68,17 @@ export default function Page() {
                   </div>
                 </Link>
               </li>
+              {i === 4 && (
+                <li className="border-b border-line py-8 lg:hidden">
+                  <PromoPandoo className="mx-auto max-w-sm" />
+                </li>
+              )}
+              </Fragment>
             ))}
           </ul>
+          <div className="hidden lg:block">
+            <PromoPandoo className="sticky top-24" />
+          </div>
         </div>
       </div>
     </>
