@@ -6,7 +6,11 @@ import Pricing from '@/components/Pricing';
 import LeadForm from '@/components/LeadForm';
 import { faqs, packages, services, steps, values } from '@/lib/content';
 import { pageMetadata } from '@/lib/seo';
-import { defaultWaMessage, site, waLink } from '@/lib/site';
+import { articleLinks, defaultWaMessage, site, waLink } from '@/lib/site';
+
+const artikelTerbaru = [...articleLinks].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
+const tanggal = (iso) =>
+  new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 export const metadata = pageMetadata({
   title: 'Jasa Pembuatan Website Profesional | Pandoo Studio',
@@ -199,6 +203,40 @@ export default function HomePage() {
               ))}
             </ol>
           </div>
+        </div>
+      </section>
+
+      <section id="artikel" className="section bg-mist">
+        <div className="container-page">
+          <Heading title="Panduan untuk pemilik usaha">
+            Tulisan singkat soal jualan, keuangan, dan website. Gratis dibaca.
+          </Heading>
+          <ul className="mt-16 grid gap-6 md:grid-cols-3">
+            {artikelTerbaru.map((a, i) => (
+              <li key={a.href} data-reveal style={delay(i * 120)}>
+                <Link href={a.href} className="group flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-sm transition-shadow duration-500 hover:shadow-[0_30px_60px_-30px_rgb(7_11_22/0.35)]">
+                  {a.image && (
+                    <span className="block overflow-hidden">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={a.image.src} alt={a.image.alt} width="1600" height="900" loading="lazy" className="aspect-video w-full object-cover" />
+                    </span>
+                  )}
+                  <div className="flex flex-1 flex-col p-6">
+                    <time dateTime={a.date} className="text-sm text-muted">{tanggal(a.date)}</time>
+                    <h3 className="mt-2 flex-1 text-lg leading-snug font-bold tracking-[-0.02em] text-balance transition-colors group-hover:text-accent">
+                      {a.title || a.label}
+                    </h3>
+                    <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-accent">
+                      Baca artikel <ArrowRight className="size-4" aria-hidden="true" />
+                    </span>
+                  </div>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-10 text-center">
+            <Link href="/artikel" className="btn btn-outline">Lihat semua artikel</Link>
+          </p>
         </div>
       </section>
 
