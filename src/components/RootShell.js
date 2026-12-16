@@ -25,6 +25,7 @@ export default function RootShell({ children, headSchemas = [] }) {
         ))}
       </head>
       <body className="font-sans antialiased">
+        <div className="kemajuan" aria-hidden="true" />
         <Navbar />
         <main>{children}</main>
         <Reveal />

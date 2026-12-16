@@ -115,6 +115,68 @@ html:has(dialog[open]) {
   transform: translateY(28px);
 }
 
+/* Judul dan isi header gelap di halaman dalam masuk bergiliran. */
+main header.night .container-page > * {
+  animation: slide 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+main header.night .container-page > :nth-child(3) {
+  animation-delay: 100ms;
+}
+main header.night .container-page > :nth-child(n + 4) {
+  animation-delay: 200ms;
+}
+
+.btn:hover {
+  translate: 0 -2px;
+}
+.btn:active {
+  translate: 0 0;
+  scale: 0.98;
+}
+.btn {
+  transition-property: background-color, border-color, color, box-shadow, translate, scale;
+}
+
+main a.group img {
+  transition: scale 0.6s ease;
+}
+main a.group:hover img {
+  scale: 1.04;
+}
+
+details[open] > :not(summary) {
+  animation: menu-in 300ms ease-out;
+}
+
+.bintang {
+  animation: bintang 0.5s cubic-bezier(0.3, 1.6, 0.5, 1) backwards;
+}
+@keyframes bintang {
+  from {
+    opacity: 0;
+    scale: 0.2;
+  }
+}
+
+/* Garis tipis di atas layar yang terisi mengikuti gulir. */
+.kemajuan {
+  display: none;
+}
+@supports (animation-timeline: scroll()) {
+  .kemajuan {
+    display: block;
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 60;
+    height: 3px;
+    pointer-events: none;
+    background: var(--color-accent);
+    transform-origin: left;
+    animation: fill-x linear both;
+    animation-timeline: scroll(root);
+  }
+}
+
 .rise {
   animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) var(--delay, 0ms) backwards;
 }

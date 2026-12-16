@@ -9,6 +9,18 @@ export default function Reveal() {
 
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    // Halaman artikel, layanan, dan lainnya ikut dianimasikan tanpa harus menandai satu per satu.
+    const otomatis = [
+      'main article section',
+      'main article aside',
+      'main .section h2:not(.sr-only)',
+      'main .section ul.border-t > li',
+      'main nav[aria-label="Layanan lainnya"] li',
+      'main section.section .container-page.text-center > *',
+    ].join(',');
+    document.querySelectorAll(otomatis).forEach((el) => {
+      if (!el.closest('.rise, dialog, [data-reveal]') || el.matches('[data-reveal]')) el.setAttribute('data-reveal', '');
+    });
     // Hanya sembunyikan yang masih di bawah layar, agar tidak ada kedipan.
     const items = [...document.querySelectorAll('[data-reveal]')].filter(
       (el) => el.getBoundingClientRect().top > window.innerHeight * 0.9,
