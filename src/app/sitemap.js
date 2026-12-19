@@ -4,6 +4,9 @@ export const dynamic = 'force-static';
 
 export default function sitemap() {
   const lastModified = new Date();
+  const latestArticleDate = articleLinks.length
+    ? new Date(articleLinks.reduce((max, a) => (a.date > max ? a.date : max), articleLinks[0].date))
+    : lastModified;
   return [
     { url: site.url, lastModified, changeFrequency: 'monthly', priority: 1 },
     { url: `${site.url}/pesan`, lastModified, changeFrequency: 'monthly', priority: 0.9 },
@@ -14,7 +17,7 @@ export default function sitemap() {
       changeFrequency: 'monthly',
       priority: 0.8,
     })),
-    { url: `${site.url}/artikel`, lastModified: new Date('2026-12-14'), changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${site.url}/artikel`, lastModified: latestArticleDate, changeFrequency: 'monthly', priority: 0.6 },
     ...articleLinks.map((l) => ({
       url: `${site.url}${l.href}`,
       lastModified: new Date(l.date),

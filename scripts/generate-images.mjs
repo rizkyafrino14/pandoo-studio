@@ -21,3 +21,12 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
 
 await sharp(Buffer.from(svg)).png({ compressionLevel: 9 }).toFile('public/images/og-pandoo.png');
 console.log('public/images/og-pandoo.png dibuat');
+
+const logoSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="8" fill="#3D5AFE"/>
+  <path d="M9 27V13a8 8 0 1 1 8 8h-4" fill="none" stroke="#fff" stroke-width="3.4"/>
+  <circle cx="17" cy="13" r="2.4" fill="#fff"/>
+</svg>`;
+
+await sharp(Buffer.from(logoSvg)).png({ compressionLevel: 9 }).toFile('public/images/logo-pandoo.png');
+console.log('public/images/logo-pandoo.png dibuat');

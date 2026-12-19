@@ -3,6 +3,7 @@ import { ArrowRight, ArrowUpRight, Check, FileText, Landmark, Plus, QrCode, Wall
 import HeroPreview from '@/components/HeroPreview';
 import Portfolio from '@/components/Portfolio';
 import Pricing from '@/components/Pricing';
+import Testimoni from '@/components/Testimoni';
 import LeadForm from '@/components/LeadForm';
 import { faqs, packages, services, steps, values } from '@/lib/content';
 import { pageMetadata } from '@/lib/seo';
@@ -130,6 +131,8 @@ export default function HomePage() {
           </p>
         </div>
       </section>
+
+      <Testimoni />
 
       <section id="harga" className="section">
         <div className="container-page">

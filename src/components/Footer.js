@@ -57,7 +57,10 @@ export default function Footer() {
           </div>
           <LinkColumn title="Navigasi" links={navLinks} />
           <div className="space-y-10">
-            <LinkColumn title="Layanan" links={serviceLinks} />
+            <LinkColumn
+              title="Layanan"
+              links={[...serviceLinks, { href: '/pesan', label: 'Pesan Website' }]}
+            />
             <LinkColumn
               title="Artikel"
               links={[...articleLinks.slice(0, 3), { href: '/artikel', label: 'Lihat semua artikel' }]}

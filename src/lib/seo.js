@@ -26,6 +26,17 @@ export function pageMetadata({ title, description, path = '' }) {
   };
 }
 
+export const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${site.url}/#website`,
+  url: site.url,
+  name: site.name,
+  alternateName: [site.shortName, site.longName],
+  inLanguage: 'id-ID',
+  publisher: { '@id': `${site.url}/#business` },
+};
+
 export const businessSchema = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
@@ -37,6 +48,12 @@ export const businessSchema = {
   email: site.email,
   telephone: `+${site.whatsapp}`,
   sameAs: socialLinks.map((s) => s.href),
+  logo: {
+    '@type': 'ImageObject',
+    url: `${site.url}/images/logo-pandoo.png`,
+    width: 512,
+    height: 512,
+  },
   image: `${site.url}/images/og-pandoo.png`,
   areaServed: { '@type': 'Country', name: 'Indonesia' },
   priceRange: 'Rp 750.000 - Rp 5.000.000',
