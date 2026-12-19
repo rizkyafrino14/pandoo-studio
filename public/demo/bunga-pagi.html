@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contoh website untuk usaha Anda | Pandoo Studio">
+<meta property="og:description" content="Ketuk untuk melihat tampilan lengkapnya. Isi dan harga masih contoh.">
+<meta property="og:image" content="https://pandoo.web.id/demo/img/anyam-bunga.webp">
+<title>Demo Desain: Bunga Pagi Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/demo/demo.css">
+<script src="/demo/demo.js"></script>
+<style>
+:root { --paper: #f8f6ef; --ink: #24372d; --muted: #758077; --green: #345640; --pink: #c97779; --line: #e5e4db; --pale: #e8ece3; }
+html { scroll-behavior: smooth; }
+body { color: var(--ink); background: var(--paper); font: 400 15px/1.7 'DM Sans', system-ui, sans-serif; }
+h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; line-height: 1.1; letter-spacing: -.035em; text-wrap: balance; }
+h1 { font-size: clamp(48px, 6.2vw, 78px); }
+h2 { font-size: clamp(34px, 4.5vw, 54px); }
+.announcement { padding: 9px 16px; color: #f9f6ed; background: var(--green); text-align: center; font-size: 11px; letter-spacing: .11em; text-transform: uppercase; }
+.top { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--green); font: 600 21px 'Playfair Display', Georgia, serif; }
+.mark { display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid #b9c8b6; border-radius: 50%; font: 18px Georgia, serif; }
+.top ul { display: flex; gap: 28px; color: #57665b; font-size: 13px; font-weight: 600; }
+.top .btn, .btn { display: inline-flex; min-height: 46px; align-items: center; justify-content: center; gap: 9px; padding: 0 20px; border: 1px solid var(--green); border-radius: 3px; color: #fff; background: var(--green); font-size: 13px; font-weight: 600; transition: background .2s, color .2s; }
+.btn:hover { color: var(--green); background: transparent; }
+.btn.light { color: var(--green); background: transparent; }
+.wrap { max-width: 1160px; }
+.hero { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 66px; padding-top: 62px; padding-bottom: 84px; }
+.eyebrow { display: flex; align-items: center; gap: 10px; color: var(--pink); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.eyebrow::before { width: 27px; height: 1px; background: currentColor; content: ''; }
+.hero h1 { max-width: 520px; margin-top: 20px; }
+.hero h1 em { color: var(--green); font-weight: 500; }
+.hero-copy { max-width: 410px; margin-top: 20px; color: var(--muted); font-size: 15px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.trust { display: flex; align-items: center; gap: 12px; margin-top: 36px; color: var(--muted); font-size: 12px; }
+.dots { display: flex; padding-left: 3px; }
+.dots i { width: 24px; height: 24px; margin-left: -3px; border: 2px solid var(--paper); border-radius: 50%; background: #d6a19b; }
+.dots i:nth-child(2) { background: #82987c; }.dots i:nth-child(3) { background: #e2c27c; }
+.hero-art { position: relative; min-height: 480px; }
+.hero-photo { position: absolute; top: 0; right: 7%; width: 74%; height: 440px; overflow: hidden; border-radius: 48% 48% 4px 4px; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 43% center; }
+.photo-note { position: absolute; right: 0; bottom: 32px; width: 190px; padding: 16px 18px; border: 1px solid var(--line); background: var(--paper); }
+.photo-note small, .photo-note b { display: block; }.photo-note small { color: var(--muted); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }.photo-note b { margin-top: 4px; color: var(--green); font: 500 18px 'Playfair Display', Georgia, serif; }
+.round-note { position: absolute; left: 0; bottom: 23px; display: grid; width: 95px; height: 95px; place-items: center; border-radius: 50%; color: #fff; background: var(--pink); text-align: center; font-size: 11px; line-height: 1.3; transform: rotate(-9deg); }
+section { padding: 84px 0; }
+.section-head { display: flex; align-items: end; justify-content: space-between; gap: 28px; margin-bottom: 34px; }
+.section-head h2 { max-width: 560px; margin-top: 12px; }
+.section-head > p { max-width: 330px; color: var(--muted); font-size: 13px; }
+.collection { background: #fff; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 22px; }
+.card { border: 1px solid var(--line); background: var(--paper); }
+.art { position: relative; display: grid; min-height: 250px; overflow: hidden; place-items: center; }
+.art::before, .art::after { position: absolute; width: 220px; height: 220px; border-radius: 50%; background: rgb(255 255 255 / .38); content: ''; }
+.art::before { top: -90px; right: -50px; }.art::after { bottom: -145px; left: -40px; }
+.art.one { background: #ead8d1; }.art.two { background: #e3e8d8; }.art.three { background: #eee4c9; }
+.bouquet { position: relative; z-index: 1; display: grid; width: 154px; height: 166px; place-items: center; }
+.bouquet svg { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 10px 7px rgb(50 52 34 / .11)); }
+.card-copy { padding: 20px 21px 18px; }
+.card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.card h3 { font-size: 22px; }.card-top span { color: var(--green); font-size: 12px; font-weight: 700; white-space: nowrap; }
+.card-copy p { min-height: 44px; margin-top: 7px; color: var(--muted); font-size: 12px; }
+.card-link { display: flex; justify-content: space-between; margin-top: 15px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--green); font-size: 12px; font-weight: 700; }
+.custom { background: var(--pale); }
+.custom-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 70px; }
+.custom-copy > p { max-width: 465px; margin-top: 18px; color: #68766c; }
+.custom-copy .btn { margin-top: 25px; }
+.steps { display: grid; gap: 0; border-top: 1px solid #cdd6c9; }
+.steps li { display: grid; grid-template-columns: 44px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid #cdd6c9; }
+.step-num { color: var(--pink); font: 500 20px 'Playfair Display', Georgia, serif; }
+.steps b { display: block; font-size: 13px; }.steps p { margin-top: 3px; color: #718075; font-size: 12px; }
+.promise { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.promise article { padding-top: 17px; border-top: 1px solid var(--line); }
+.promise small { color: var(--pink); font-size: 10px; font-weight: 700; letter-spacing: .13em; }
+.promise h3 { margin-top: 11px; font-size: 21px; }.promise p { margin-top: 8px; color: var(--muted); font-size: 12px; }
+.contact { padding: 65px 0; color: #fff; background: var(--green); }
+.contact-in { display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+.contact h2 { max-width: 620px; font-size: clamp(32px, 4vw, 48px); }.contact p { margin-top: 10px; color: #d5dfd3; font-size: 13px; }.contact .btn { flex: none; color: var(--green); border-color: #f1ddd3; background: #f1ddd3; }
+footer { padding: 28px 0; color: var(--muted); font-size: 11px; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 18px; border-top: 1px solid var(--line); }
+.foot b { color: var(--green); font: 600 17px 'Playfair Display', Georgia, serif; }
+@media (max-width: 850px) { .hero { grid-template-columns: 1fr; gap: 34px; }.hero-copy { max-width: 560px; }.hero-art { min-height: 440px; max-width: 620px; width: 100%; margin: auto; }.hero-photo { height: 400px; }.custom-grid { gap: 38px; }.top ul { gap: 16px; } }
+@media (max-width: 650px) { .top { min-height: 72px; }.top ul { display: none; }.top > .btn { min-height: 40px; padding: 0 13px; font-size: 12px; }.brand { font-size: 18px; }section { padding: 62px 0; }.hero { padding-top: 45px; padding-bottom: 60px; }.hero-art { min-height: 350px; }.hero-photo { width: 82%; height: 320px; }.round-note { width: 78px; height: 78px; font-size: 10px; }.photo-note { right: 0; bottom: 18px; width: 160px; padding: 12px 14px; }.section-head { display: block; }.section-head > p { margin-top: 13px; }.cards { grid-template-columns: 1fr; }.art { min-height: 230px; }.custom-grid { grid-template-columns: 1fr; gap: 32px; }.promise { grid-template-columns: 1fr; gap: 22px; }.contact-in { align-items: flex-start; flex-direction: column; }.contact .btn { width: 100%; } }
+</style>
+</head>
+<body>
+<div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/portofolio">Kembali</a><a class="go" href="/pesan?desain=bunga-pagi">Pesan desain ini</a></nav></div>
+<div class="announcement">Pesan rangkaian untuk hari istimewa · Semarang</div>
+<header class="wrap top"><a class="brand" href="#"><span class="mark">✿</span>Bunga Pagi</a><ul><li><a href="#koleksi">Koleksi</a></li><li><a href="#pesanan">Pesanan khusus</a></li><li><a href="#cerita">Cerita kami</a></li></ul><a class="btn" href="#kontak">Hubungi studio</a></header>
+<main>
+<section class="wrap hero">
+  <div><span class="eyebrow">Bunga segar, dirangkai dengan tenang</span><h1>Hal kecil yang bilang, <em>aku ingat.</em></h1><p class="hero-copy">Rangkaian bunga untuk ulang tahun, ucapan terima kasih, atau hari biasa yang ingin dibuat lebih istimewa.</p><div class="hero-actions"><a class="btn" href="#koleksi">Lihat koleksi <span aria-hidden="true">↗</span></a><a class="btn light" href="#pesanan">Rancang buket</a></div><div class="trust"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Dirangkai setelah pesanan dikonfirmasi</span></div></div>
+  <div class="hero-art"><figure class="hero-photo"><img src="/demo/img/anyam-bunga.webp" fetchpriority="high" alt="Bunga-bunga kecil segar dalam keranjang anyaman"></figure><div class="round-note">bunga<br>pilihan<br>musim ini</div><aside class="photo-note"><small>Rangkaian pilihan</small><b>Taman Pagi</b><small>Mulai Rp 185.000</small></aside></div>
+</section>
+<section class="collection" id="koleksi"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Koleksi pilihan</span><h2>Temukan rangkaian yang terasa pas.</h2></div><p>Setiap buket dibuat segar. Warna dan jenis bunga mengikuti ketersediaan hari itu.</p></div>
+  <div class="cards">
+    <article class="card"><div class="art one"><div class="bouquet"><svg viewBox="0 0 160 170" role="img" aria-label="Ilustrasi buket bunga merah muda"><path d="M47 72 80 157 113 72Z" fill="#b98266"/><path d="m48 74 32 83 11-83" fill="#d0a087"/><path d="M80 83 58 48M80 83l24-38M80 83 80 33M80 83l-39-2M80 83l41-4" fill="none" stroke="#59765a" stroke-width="4" stroke-linecap="round"/><g fill="#c97779"><circle cx="57" cy="43" r="13"/><circle cx="105" cy="40" r="13"/><circle cx="80" cy="31" r="14"/><circle cx="40" cy="78" r="12"/><circle cx="121" cy="75" r="12"/></g><g fill="#f4d8c7"><circle cx="57" cy="43" r="4"/><circle cx="105" cy="40" r="4"/><circle cx="80" cy="31" r="4"/><circle cx="40" cy="78" r="4"/><circle cx="121" cy="75" r="4"/></g></svg></div></div><div class="card-copy"><div class="card-top"><h3>Taman Pagi</h3><span>Rp 185.000</span></div><p>Warna lembut dengan bunga musiman pilihan.</p><a class="card-link" href="#kontak"><span>Lihat detail</span><span>↗</span></a></div></article>
+    <article class="card"><div class="art two"><div class="bouquet"><svg viewBox="0 0 160 170" role="img" aria-label="Ilustrasi buket bunga warna kuning"><path d="m48 75 32 82 32-82Z" fill="#d6c1a2"/><path d="M80 86 55 46M80 86l30-42M80 86 79 30M80 86l-39-6M80 86l41-7" fill="none" stroke="#567354" stroke-width="4" stroke-linecap="round"/><g fill="#e1bd67"><circle cx="54" cy="42" r="13"/><circle cx="111" cy="39" r="13"/><circle cx="79" cy="28" r="14"/><circle cx="39" cy="77" r="12"/><circle cx="122" cy="76" r="12"/></g><g fill="#f6edce"><circle cx="54" cy="42" r="4"/><circle cx="111" cy="39" r="4"/><circle cx="79" cy="28" r="4"/><circle cx="39" cy="77" r="4"/><circle cx="122" cy="76" r="4"/></g></svg></div></div><div class="card-copy"><div class="card-top"><h3>Peluk Hangat</h3><span>Rp 240.000</span></div><p>Buket cerah dengan kartu ucapan tulisan tangan.</p><a class="card-link" href="#kontak"><span>Lihat detail</span><span>↗</span></a></div></article>
+    <article class="card"><div class="art three"><div class="bouquet"><svg viewBox="0 0 160 170" role="img" aria-label="Ilustrasi rangkaian bunga putih"><path d="m49 82 31 75 31-75Z" fill="#9b7558"/><path d="M80 87 53 52M80 87l31-41M80 87 80 32M80 87l-41-5M80 87l42-7" fill="none" stroke="#5a785c" stroke-width="4" stroke-linecap="round"/><g fill="#fffdf6"><circle cx="53" cy="47" r="13"/><circle cx="111" cy="42" r="13"/><circle cx="80" cy="31" r="14"/><circle cx="38" cy="78" r="12"/><circle cx="123" cy="77" r="12"/></g><g fill="#e2b95f"><circle cx="53" cy="47" r="4"/><circle cx="111" cy="42" r="4"/><circle cx="80" cy="31" r="4"/><circle cx="38" cy="78" r="4"/><circle cx="123" cy="77" r="4"/></g></svg></div></div><div class="card-copy"><div class="card-top"><h3>Ruang Teduh</h3><span>Rp 125.000</span></div><p>Rangkaian meja mungil untuk rumah atau ruang kerja.</p><a class="card-link" href="#kontak"><span>Lihat detail</span><span>↗</span></a></div></article>
+  </div>
+</div></section>
+<section class="custom" id="pesanan"><div class="wrap custom-grid"><div class="custom-copy"><span class="eyebrow">Dibuat khusus untukmu</span><h2>Ada warna atau cerita yang ingin disampaikan?</h2><p>Kirim tanggal, kisaran anggaran, dan suasana yang kamu bayangkan. Kami akan cek bunga yang tersedia lalu menyarankan rangkaian yang sesuai.</p><a class="btn" href="#kontak">Ceritakan idemu <span aria-hidden="true">↗</span></a></div><ol class="steps"><li><span class="step-num">01</span><div><b>Ceritakan kebutuhanmu</b><p>Momen, warna, ukuran, dan tanggal yang diinginkan.</p></div></li><li><span class="step-num">02</span><div><b>Pilih bunga dan kisaran harga</b><p>Kami konfirmasi ketersediaan sebelum merangkai.</p></div></li><li><span class="step-num">03</span><div><b>Ambil atau kirimkan</b><p>Tentukan waktu pengambilan atau alamat tujuan.</p></div></li></ol></div></section>
+<section id="cerita"><div class="wrap"><div class="section-head"><div><span class="eyebrow">Dari studio kami</span><h2>Dirangkai segar, tanpa terburu-buru.</h2></div><p>Supaya hadiah terasa personal dan kamu tahu apa yang akan diterima.</p></div><div class="promise"><article><small>01 — BUNGA</small><h3>Pilihan sesuai musim</h3><p>Jenis bunga dikonfirmasi lebih dulu agar tetap segar dan sesuai anggaran.</p></article><article><small>02 — HARGA</small><h3>Jelas sebelum dibuat</h3><p>Ukuran rangkaian, kartu ucapan, dan ongkos kirim dibahas di awal.</p></article><article><small>03 — PESANAN</small><h3>Untuk momenmu</h3><p>Tambahkan catatan kecil supaya hadiah terasa lebih dekat.</p></article></div></div></section>
+<section class="contact" id="kontak"><div class="wrap contact-in"><div><h2>Kirim sedikit warna ke hari seseorang.</h2><p>Tanya ketersediaan bunga dan jadwal pengantaran melalui WhatsApp.</p></div><a class="btn" href="#">Konsultasi WhatsApp <span aria-hidden="true">↗</span></a></div></section>
+</main>
+<footer><div class="wrap foot"><b>Bunga Pagi Studio</b><span>Semarang · Senin–Sabtu, 08.00–17.00</span><span>Contoh desain fiktif · harga dan kontak hanya contoh</span></div></footer>
+</body>
+</html>

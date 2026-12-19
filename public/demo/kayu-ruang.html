@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contoh website untuk usaha Anda | Pandoo Studio">
+<meta property="og:description" content="Ketuk untuk melihat tampilan lengkapnya. Isi dan harga masih contoh.">
+<meta property="og:image" content="https://pandoo.web.id/demo/og/kayu-ruang.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<title>Demo Desain: Ruang Kayu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/demo/demo.css">
+<script src="/demo/demo.js"></script>
+<style>
+:root {
+  --krem: #f6f2eb;
+  --putih: #fdfbf8;
+  --walnut: #221b15;
+  --teak: #9d5c32;
+  --teak-tua: #7d4623;
+  --abu: #6b6156;
+  --garis: #ded6c9;
+  --pucat: #ece5d8;
+}
+html { scroll-behavior: smooth; }
+body {
+  font: 400 15px/1.7 'Plus Jakarta Sans', system-ui, sans-serif;
+  color: var(--walnut);
+  background: var(--krem);
+  overflow-x: hidden;
+}
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+h1, h2, h3, .brand {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 500;
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h2 { font-size: clamp(34px, 4.4vw, 56px); }
+.wrap { max-width: 1180px; }
+
+.bar {
+  background: var(--walnut);
+  color: #efe8dc;
+  text-align: center;
+  padding: 9px 16px;
+  font-size: 12px;
+  letter-spacing: .06em;
+}
+.top {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid var(--garis);
+}
+.brand {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--walnut);
+  white-space: nowrap;
+}
+.brand span { color: var(--teak); }
+.top ul {
+  display: flex;
+  gap: 28px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #4f463d;
+}
+.top ul a:hover { color: var(--teak); }
+.top-aksi { display: flex; align-items: center; gap: 10px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 22px;
+  border: 1px solid var(--walnut);
+  background: var(--walnut);
+  color: var(--putih);
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 2px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn:hover { background: var(--teak); border-color: var(--teak); }
+.btn.garis { background: transparent; color: var(--walnut); border-color: #bcae9b; }
+.btn.garis:hover { border-color: var(--walnut); color: var(--walnut); background: rgb(34 27 21 / .04); }
+.btn.teak { background: var(--teak); border-color: var(--teak); color: #fff; }
+.btn.teak:hover { background: var(--teak-tua); border-color: var(--teak-tua); }
+.keranjang-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 14px;
+  border: 1px solid var(--garis);
+  background: var(--putih);
+  color: var(--walnut);
+  font: 600 13px 'Plus Jakarta Sans', sans-serif;
+  border-radius: 2px;
+  cursor: pointer;
+}
+.keranjang-btn b {
+  display: inline-grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 99px;
+  background: var(--teak);
+  color: #fff;
+  font-size: 11px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  align-items: center;
+  gap: 56px;
+  padding-top: 56px;
+  padding-bottom: 72px;
+}
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--teak);
+}
+.label::before { content: ""; width: 26px; height: 1px; background: currentColor; }
+.hero h1 {
+  margin-top: 18px;
+  font-size: clamp(46px, 6vw, 78px);
+}
+.hero h1 em { font-style: italic; color: var(--teak); }
+.hero-teks {
+  margin-top: 20px;
+  max-width: 440px;
+  color: var(--abu);
+  font-size: 15px;
+}
+.hero-aksi {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.hero-meta {
+  margin-top: 38px;
+  padding-top: 22px;
+  border-top: 1px solid var(--garis);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.hero-meta strong { display: block; font-size: 14px; font-weight: 700; }
+.hero-meta span { font-size: 12px; color: var(--abu); }
+.hero-visual {
+  position: relative;
+}
+.hero-foto {
+  aspect-ratio: 16/11;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--pucat);
+  box-shadow: 0 36px 70px -42px rgb(34 27 21 / .45);
+}
+.hero-kartu {
+  position: absolute;
+  left: -28px;
+  bottom: 24px;
+  max-width: 240px;
+  padding: 16px 20px;
+  background: var(--putih);
+  border: 1px solid var(--garis);
+  box-shadow: 0 20px 45px -24px rgb(34 27 21 / .3);
+}
+.hero-kartu small {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--teak);
+}
+.hero-kartu b {
+  display: block;
+  margin-top: 4px;
+  font: 600 22px/1.15 'Cormorant Garamond', Georgia, serif;
+}
+.hero-kartu span { font-size: 12px; color: var(--abu); }
+
+.jaminan {
+  border-block: 1px solid var(--garis);
+  background: var(--putih);
+}
+.jaminan-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.jaminan-item {
+  padding: 24px 20px;
+  border-right: 1px solid var(--garis);
+}
+.jaminan-item:last-child { border-right: 0; }
+.jaminan-item b { display: block; font-size: 13px; font-weight: 700; }
+.jaminan-item span { display: block; margin-top: 4px; font-size: 12px; color: var(--abu); }
+
+section { padding: 88px 0; }
+.kepala {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px 40px;
+  margin-bottom: 34px;
+}
+.kepala h2 { margin-top: 10px; }
+.kepala > p { max-width: 360px; color: var(--abu); font-size: 14px; }
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+.tab {
+  padding: 9px 18px;
+  border: 1px solid var(--garis);
+  background: transparent;
+  color: var(--abu);
+  font: 600 13px 'Plus Jakarta Sans', sans-serif;
+  border-radius: 99px;
+  cursor: pointer;
+  transition: background .2s, color .2s, border-color .2s;
+}
+.tab:hover { border-color: var(--walnut); color: var(--walnut); }
+.tab.aktif { background: var(--walnut); border-color: var(--walnut); color: var(--putih); }
+
+.katalog {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.produk {
+  background: var(--putih);
+  border: 1px solid var(--garis);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow .25s, transform .25s;
+}
+.produk:hover { transform: translateY(-3px); box-shadow: 0 24px 48px -32px rgb(34 27 21 / .35); }
+.produk.sembunyi { display: none; }
+.produk-foto {
+  position: relative;
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  background: var(--pucat);
+}
+.produk-foto .tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 5px 10px;
+  background: rgb(253 251 248 / .92);
+  color: var(--walnut);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.produk-isi {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.produk-baris {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+.produk h3 { font-size: 26px; font-weight: 600; }
+.produk-harga { font-size: 14px; font-weight: 700; color: var(--teak); white-space: nowrap; }
+.produk-desc { margin-top: 8px; font-size: 13px; color: var(--abu); flex: 1; }
+.produk-spek {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--garis);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--abu);
+}
+.warna-dot { display: inline-flex; gap: 6px; align-items: center; }
+.warna-dot i { width: 12px; height: 12px; border-radius: 50%; border: 1px solid rgb(0 0 0 / .15); }
+.produk-btn {
+  margin-top: 16px;
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid var(--walnut);
+  background: transparent;
+  color: var(--walnut);
+  font: 600 12px 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+.produk-btn:hover { background: var(--walnut); color: var(--putih); }
+.produk-btn.sudah { background: var(--teak); border-color: var(--teak); color: #fff; }
+
+.cerita {
+  background: var(--pucat);
+}
+.cerita-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 64px;
+  align-items: center;
+}
+.cerita-foto {
+  aspect-ratio: 4/3;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #dfd5c5;
+}
+.cerita-isi p { margin-top: 16px; color: #544a40; }
+.material-list {
+  margin-top: 26px;
+  border-top: 1px solid #cfc4b3;
+}
+.material-list li {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #cfc4b3;
+  font-size: 13px;
+}
+.material-list b { color: var(--walnut); }
+.material-list span { color: var(--abu); }
+
+.custom-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 64px;
+  align-items: center;
+}
+.custom-foto {
+  aspect-ratio: 4/3;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.langkah {
+  margin-top: 24px;
+  border-top: 1px solid var(--garis);
+  list-style: none;
+}
+.langkah li {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 14px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--garis);
+}
+.langkah .no {
+  font: 600 24px/1 'Cormorant Garamond', Georgia, serif;
+  color: var(--teak);
+}
+.langkah b { display: block; font-size: 14px; }
+.langkah p { margin-top: 3px; font-size: 13px; color: var(--abu); }
+
+.tanya-bg { background: var(--putih); border-top: 1px solid var(--garis); }
+.tanya-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 56px;
+  align-items: start;
+}
+details { border-bottom: 1px solid var(--garis); }
+summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  list-style: none;
+  cursor: pointer;
+  padding: 20px 0;
+  font-weight: 600;
+  font-size: 15px;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-size: 20px; color: var(--teak); }
+details[open] summary::after { content: "\2212"; }
+details p { padding-bottom: 18px; font-size: 14px; color: var(--abu); max-width: 560px; }
+
+.ajakan {
+  background: var(--walnut);
+  color: #f4eee4;
+  padding: 72px 0;
+}
+.ajakan-in {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+.ajakan p { margin-top: 10px; color: #c7bdb0; max-width: 520px; font-size: 14px; }
+.ajakan .btn { background: #f4eee4; color: var(--walnut); border-color: #f4eee4; }
+.ajakan .btn:hover { background: var(--teak); border-color: var(--teak); color: #fff; }
+
+footer {
+  background: #17120e;
+  color: #d7cec1;
+  padding: 56px 0 28px;
+  font-size: 13px;
+}
+.foot-grid {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1fr 1fr;
+  gap: 32px;
+}
+.foot-grid b {
+  display: block;
+  font: 600 26px 'Cormorant Garamond', Georgia, serif;
+  color: #fff;
+  margin-bottom: 8px;
+}
+.foot-grid h3 {
+  font: 700 11px 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: #9e9384;
+  margin-bottom: 12px;
+}
+.foot-grid a { display: block; padding: 3px 0; color: #d7cec1; }
+.foot-grid a:hover { color: #fff; }
+.hak {
+  margin-top: 38px;
+  padding-top: 18px;
+  border-top: 1px solid rgb(255 255 255 / .12);
+  font-size: 12px;
+  color: #9e9384;
+}
+
+dialog.modal-daftar {
+  margin: auto;
+  width: min(460px, calc(100% - 32px));
+  border: 1px solid var(--garis);
+  background: var(--putih);
+  color: var(--walnut);
+  padding: 28px;
+  box-shadow: 0 32px 70px -24px rgb(0 0 0 / .4);
+}
+dialog.modal-daftar::backdrop { background: rgb(23 18 14 / .6); }
+.modal-head { display: flex; justify-content: space-between; align-items: start; gap: 16px; }
+.modal-head h3 { font-size: 28px; }
+.modal-tutup {
+  width: 36px; height: 36px; border: 1px solid var(--garis); background: transparent;
+  cursor: pointer; font-size: 18px; color: var(--walnut);
+}
+.modal-list { margin: 18px 0; border-top: 1px solid var(--garis); }
+.modal-list li {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 12px 0; border-bottom: 1px solid var(--garis); font-size: 13px;
+}
+.modal-hapus { border: 0; background: none; color: var(--teak); cursor: pointer; font-size: 12px; font-weight: 600; }
+.modal-total { display: flex; justify-content: space-between; font-weight: 700; font-size: 15px; margin-bottom: 18px; }
+.modal-catatan { margin-top: 12px; font-size: 12px; color: var(--abu); }
+
+@media (max-width: 960px) {
+  .hero, .cerita-grid, .custom-grid, .tanya-grid { grid-template-columns: 1fr; gap: 36px; }
+  .hero-kartu { left: 16px; bottom: 16px; }
+  .katalog { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .jaminan-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .jaminan-item:nth-child(2) { border-right: 0; }
+  .jaminan-item:nth-child(1), .jaminan-item:nth-child(2) { border-bottom: 1px solid var(--garis); }
+  .foot-grid { grid-template-columns: 1fr 1fr; }
+  .foot-grid > div:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 800px) { .top ul { display: none; } }
+@media (max-width: 640px) {
+  section { padding: 60px 0; }
+  .top-aksi .btn { display: none; }
+  .katalog { grid-template-columns: 1fr; }
+  .jaminan-grid { grid-template-columns: 1fr; }
+  .jaminan-item { border-right: 0; border-bottom: 1px solid var(--garis); }
+  .jaminan-item:last-child { border-bottom: 0; }
+  .hero-meta { grid-template-columns: 1fr; gap: 12px; }
+  .ajakan-in { flex-direction: column; align-items: flex-start; }
+  .ajakan .btn { width: 100%; }
+  .foot-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/portofolio">Kembali</a><a class="go" href="/pesan?desain=kayu-ruang">Pesan desain ini</a></nav></div>
+<div class="bar">Pengiriman aman seluruh Jawa &amp; Bali · Terima pesanan ukuran khusus</div>
+<header class="wrap top">
+  <a class="brand" href="#">Ruang Kayu<span>.</span></a>
+  <ul>
+    <li><a href="#koleksi">Koleksi</a></li>
+    <li><a href="#material">Material</a></li>
+    <li><a href="#custom">Pesan khusus</a></li>
+    <li><a href="#tanya">Tanya jawab</a></li>
+  </ul>
+  <div class="top-aksi">
+    <button type="button" class="keranjang-btn" id="bukaDaftar" aria-label="Lihat daftar pilihan">
+      Pilihan <b id="jumlahPilih">0</b>
+    </button>
+    <a class="btn" href="#kontak">Konsultasi</a>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <span class="label">Workshop Jepara · Kayu jati solid</span>
+      <h1>Furnitur tenang untuk rumah yang <em>ditempati.</em></h1>
+      <p class="hero-teks">Dirancang proporsional untuk ruangan masa kini, dikerjakan perajin lokal dari kayu jati kering oven dengan finishing matte natural.</p>
+      <div class="hero-aksi">
+        <a class="btn" href="#koleksi">Lihat katalog</a>
+        <a class="btn garis" href="#custom">Tanya ukuran khusus</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong>Jati Grade A</strong><span>Kadar air terkontrol 12%</span></div>
+        <div><strong>Garansi 2 Tahun</strong><span>Konstruksi &amp; sambungan</span></div>
+        <div><strong>Packing Kayu</strong><span>Kirim ke luar kota</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <figure class="hero-foto">
+        <img src="/demo/img/kayu-hero.webp" fetchpriority="high" alt="Ruang tamu bernuansa hangat dengan meja kopi kayu jati solid">
+      </figure>
+      <aside class="hero-kartu">
+        <small>Seri Unggulan</small>
+        <b>Meja Kopi Tala</b>
+        <span>Jati solid · Mulai Rp 2.450.000</span>
+      </aside>
+    </div>
+  </section>
+
+  <div class="jaminan">
+    <div class="wrap jaminan-grid">
+      <div class="jaminan-item"><b>Ukuran bisa disesuaikan</b><span>Ikut lebar ruang makan atau apartemen Anda.</span></div>
+      <div class="jaminan-item"><b>Foto progres berkala</b><span>Kabar dari bengkel saat rangka &amp; finishing selesai.</span></div>
+      <div class="jaminan-item"><b>Finishing aman rumah</b><span>Pilihan water-based matte tanpa bau menyengat.</span></div>
+      <div class="jaminan-item"><b>Alur DP transparan</b><span>DP 40% saat produksi, pelunasan sebelum kirim.</span></div>
+    </div>
+  </div>
+
+  <section id="koleksi">
+    <div class="wrap">
+      <div class="kepala">
+        <div>
+          <span class="label">Katalog pilihan</span>
+          <h2>Dirancang agar tahan puluhan tahun</h2>
+        </div>
+        <p>Harga sudah termasuk finishing natural matte. Ongkos kirim dihitung sesuai kota tujuan dan ukuran packing.</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter kategori furnitur">
+        <button type="button" class="tab aktif" data-filter="semua">Semua</button>
+        <button type="button" class="tab" data-filter="tamu">Ruang Tamu</button>
+        <button type="button" class="tab" data-filter="makan">Ruang Makan</button>
+        <button type="button" class="tab" data-filter="simpan">Penyimpanan</button>
+      </div>
+
+      <div class="katalog" id="katalogGrid">
+        <article class="produk" data-kat="tamu">
+          <div class="produk-foto">
+            <img src="/demo/img/kayu-hero.webp" loading="lazy" alt="Meja Kopi Tala kayu jati">
+            <span class="tag">Pre-order 14 hari</span>
+          </div>
+          <div class="produk-isi">
+            <div class="produk-baris"><h3>Meja Kopi Tala</h3><span class="produk-harga">Rp 2.450.000</span></div>
+            <p class="produk-desc">Top meja kayu utuh bertepi lembut dengan kaki silinder proporsional.</p>
+            <div class="produk-spek"><span>110 × 60 × 40 cm</span><span class="warna-dot" aria-label="Pilihan warna"><i style="background:#b98b5b"></i><i style="background:#6f4a2d"></i></span></div>
+            <button type="button" class="produk-btn" data-nama="Meja Kopi Tala" data-harga="2450000">Tambah ke daftar</button>
+          </div>
+        </article>
+
+        <article class="produk" data-kat="makan">
+          <div class="produk-foto">
+            <img src="/demo/img/kayu-kursi.webp" loading="lazy" alt="Kursi Makan Sena kombinasi rotan">
+            <span class="tag">Siap kirim</span>
+          </div>
+          <div class="produk-isi">
+            <div class="produk-baris"><h3>Kursi Makan Sena</h3><span class="produk-harga">Rp 1.150.000</span></div>
+            <p class="produk-desc">Rangka jati solid dengan dudukan anyam rotan asli yang sejuk diduduki.</p>
+            <div class="produk-spek"><span>48 × 52 × 79 cm</span><span class="warna-dot" aria-label="Pilihan warna"><i style="background:#c9a06b"></i><i style="background:#4b3523"></i></span></div>
+            <button type="button" class="produk-btn" data-nama="Kursi Makan Sena" data-harga="1150000">Tambah ke daftar</button>
+          </div>
+        </article>
+
+        <article class="produk" data-kat="simpan">
+          <div class="produk-foto">
+            <img src="/demo/img/kayu-meja.webp" loading="lazy" alt="Credenza Arka 150 cm kayu jati">
+            <span class="tag">Favorit</span>
+          </div>
+          <div class="produk-isi">
+            <div class="produk-baris"><h3>Credenza Arka 150</h3><span class="produk-harga">Rp 4.850.000</span></div>
+            <p class="produk-desc">Kabinet TV dan penyimpanan dua pintu geser dengan lubang kabel tersembunyi.</p>
+            <div class="produk-spek"><span>150 × 42 × 65 cm</span><span class="warna-dot" aria-label="Pilihan warna"><i style="background:#9d6b3e"></i><i style="background:#3e2b1d"></i></span></div>
+            <button type="button" class="produk-btn" data-nama="Credenza Arka 150" data-harga="4850000">Tambah ke daftar</button>
+          </div>
+        </article>
+
+        <article class="produk" data-kat="makan">
+          <div class="produk-foto">
+            <img src="/demo/img/kayu-hero.webp" loading="lazy" alt="Meja Makan Nara 4 kursi">
+            <span class="tag">Custom ukuran</span>
+          </div>
+          <div class="produk-isi">
+            <div class="produk-baris"><h3>Meja Makan Nara</h3><span class="produk-harga">Rp 4.200.000</span></div>
+            <p class="produk-desc">Meja empat hingga enam kursi dengan sambungan purus yang kokoh dan rapi.</p>
+            <div class="produk-spek"><span>160 × 85 × 75 cm</span><span class="warna-dot" aria-label="Pilihan warna"><i style="background:#b98b5b"></i><i style="background:#5a3b24"></i></span></div>
+            <button type="button" class="produk-btn" data-nama="Meja Makan Nara" data-harga="4200000">Tambah ke daftar</button>
+          </div>
+        </article>
+
+        <article class="produk" data-kat="simpan">
+          <div class="produk-foto">
+            <img src="/demo/img/kayu-meja.webp" loading="lazy" alt="Rak Konsol Pintu Lengkung">
+            <span class="tag">Pre-order 21 hari</span>
+          </div>
+          <div class="produk-isi">
+            <div class="produk-baris"><h3>Konsol Sela</h3><span class="produk-harga">Rp 2.750.000</span></div>
+            <p class="produk-desc">Meja konsol ramping untuk koridor masuk atau belakang sofa.</p>
+            <div class="produk-spek"><span>120 × 35 × 80 cm</span><span class="warna-dot" aria-label="Pilihan warna"><i style="background:#c59b6d"></i><i style="background:#6f4a2d"></i></span></div>
+            <button type="button" class="produk-btn" data-nama="Konsol Sela" data-harga="2750000">Tambah ke daftar</button>
+          </div>
+        </article>
+
+        <article class="produk" data-kat="tamu">
+          <div class="produk-foto">
+            <img src="/demo/img/kayu-kursi.webp" loading="lazy" alt="Kursi Santai Lingkar">
+            <span class="tag">Pre-order 14 hari</span>
+          </div>
+          <div class="produk-isi">
+            <div class="produk-baris"><h3>Kursi Santai Karsa</h3><span class="produk-harga">Rp 1.850.000</span></div>
+            <p class="produk-desc">Sudut sandaran nyaman untuk membaca sore, ringan namun stabil.</p>
+            <div class="produk-spek"><span>62 × 66 × 74 cm</span><span class="warna-dot" aria-label="Pilihan warna"><i style="background:#a97a4f"></i><i style="background:#3e2b1d"></i></span></div>
+            <button type="button" class="produk-btn" data-nama="Kursi Santai Karsa" data-harga="1850000">Tambah ke daftar</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cerita" id="material">
+    <div class="wrap cerita-grid">
+      <figure class="cerita-foto">
+        <img src="/demo/img/kayu-meja.webp" loading="lazy" alt="Detail serat kayu jati pada kabinet Ruang Kayu">
+      </figure>
+      <div class="cerita-isi">
+        <span class="label">Material &amp; pengerjaan</span>
+        <h2>Kualitas yang terasa saat tangan menyentuh permukaannya</h2>
+        <p>Setiap papan dipilih seratnya sebelum dipotong, lalu dirakit dengan sambungan kayu tradisional agar tidak mudah goyah meski dipakai bertahun-tahun.</p>
+        <ul class="material-list">
+          <li><b>Kayu Utama</b><span>Jati solid pilihan kering oven, bebas kayu gubal rapuh.</span></li>
+          <li><b>Finishing</b><span>Natural oil / matte water-based, menonjolkan urat kayu asli.</span></li>
+          <li><b>Perangkat</b><span>Engsel soft-close dan rel laci berkualitas untuk unit penyimpanan.</span></li>
+          <li><b>Perawatan</b><span>Cukup dilap kain lembap lembut, hindari cairan kimia keras.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="custom">
+    <div class="wrap custom-grid">
+      <div>
+        <span class="label">Pesanan khusus</span>
+        <h2>Butuh ukuran yang pas dengan denah ruangan?</h2>
+        <ol class="langkah">
+          <li><span class="no">01</span><div><b>Kirim ukuran &amp; foto ruang</b><p>Cukup sketsa tangan beserta lebar dinding dan warna kayu yang diinginkan.</p></div></li>
+          <li><span class="no">02</span><div><b>Gambar kerja &amp; estimasi biaya</b><p>Kami kirim rincian dimensi, jenis finishing, jadwal produksi, dan biaya kirim.</p></div></li>
+          <li><span class="no">03</span><div><b>Produksi &amp; pengiriman aman</b><p>Anda menerima foto progres sebelum finishing dan sebelum packing kayu.</p></div></li>
+        </ol>
+      </div>
+      <figure class="custom-foto">
+        <img src="/demo/img/kayu-kursi.webp" loading="lazy" alt="Kursi makan kayu jati di ruang terang">
+      </figure>
+    </div>
+  </section>
+
+  <section class="tanya-bg" id="tanya">
+    <div class="wrap tanya-grid">
+      <div>
+        <span class="label">Tanya jawab</span>
+        <h2>Hal yang sering ditanyakan sebelum memesan</h2>
+      </div>
+      <div>
+        <details open><summary>Berapa lama waktu pengerjaan?</summary><p>Produk siap kirim diproses 2–3 hari kerja. Pesanan pre-order atau ukuran khusus membutuhkan 14–21 hari kerja tergantung antrean workshop.</p></details>
+        <details><summary>Bagaimana pengiriman ke luar kota?</summary><p>Kami menggunakan ekspedisi khusus furnitur dengan tambahan packing kardus tebal dan rangka kayu untuk rute antarkota atau luar pulau.</p></details>
+        <details><summary>Apakah warna kayu bisa berbeda sedikit dari foto?</summary><p>Ya, karena setiap papan kayu jati memiliki serat dan rona alami yang unik. Kami kirimkan foto unit asli sebelum pengiriman.</p></details>
+        <details><summary>Bagaimana sistem pembayarannya?</summary><p>DP 40% saat pesanan dikonfirmasi, dan pelunasan 60% beserta ongkos kirim setelah barang selesai dan siap dikirim.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="ajakan" id="kontak">
+    <div class="wrap ajakan-in">
+      <div>
+        <h2>Siap melengkapi ruangan Anda?</h2>
+        <p>Kirim daftar produk pilihan atau ukuran ruang Anda lewat WhatsApp. Tim kami bantu hitung ongkos kirim dan estimasi waktu selesai.</p>
+      </div>
+      <a class="btn" href="#">Chat via WhatsApp →</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><b>Ruang Kayu.</b><p>Workshop furnitur kayu jati solid untuk hunian, kafe, dan kantor kecil.</p></div>
+      <div><h3>Koleksi</h3><a href="#koleksi">Ruang Tamu</a><a href="#koleksi">Ruang Makan</a><a href="#koleksi">Penyimpanan</a></div>
+      <div><h3>Bantuan</h3><a href="#material">Material</a><a href="#custom">Pesan khusus</a><a href="#tanya">Tanya jawab</a></div>
+      <div><h3>Workshop</h3><p>Jl. Contoh Raya No. 18, Jepara<br>Senin–Sabtu, 08.30–17.00<br>halo@ruangkayu.contoh</p></div>
+    </div>
+    <p class="hak">© Ruang Kayu · Contoh desain website oleh Pandoo Studio · Nama usaha, harga, dan kontak fiktif</p>
+  </div>
+</footer>
+
+<dialog class="modal-daftar" id="modalDaftar" aria-labelledby="judulDaftar">
+  <div class="modal-head">
+    <h3 id="judulDaftar">Daftar Pilihan Anda</h3>
+    <button type="button" class="modal-tutup" id="tutupDaftar" aria-label="Tutup">×</button>
+  </div>
+  <ul class="modal-list" id="isiDaftar"></ul>
+  <div class="modal-total"><span>Estimasi subtotal</span><span id="totalDaftar">Rp 0</span></div>
+  <a class="btn teak" style="width:100%" href="#">Tanyakan stok &amp; ongkir via WhatsApp</a>
+  <p class="modal-catatan">Ini adalah pratinjau interaksi toko online. Di website asli, tombol akan mengisi pesan WhatsApp otomatis atau mengarah ke halaman pembayaran.</p>
+</dialog>
+
+<script>
+const rp = (n) => 'Rp ' + n.toLocaleString('id-ID');
+const pilihan = [];
+
+document.querySelectorAll('.tab').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach((t) => t.classList.remove('aktif'));
+    btn.classList.add('aktif');
+    const f = btn.dataset.filter;
+    document.querySelectorAll('.produk').forEach((card) => {
+      card.classList.toggle('sembunyi', f !== 'semua' && card.dataset.kat !== f);
+    });
+  });
+});
+
+function renderDaftar() {
+  document.getElementById('jumlahPilih').textContent = pilihan.length;
+  const ul = document.getElementById('isiDaftar');
+  if (!pilihan.length) {
+    ul.innerHTML = '<li><span style="color:#6b6156">Belum ada produk dipilih. Klik "Tambah ke daftar" pada katalog.</span></li>';
+    document.getElementById('totalDaftar').textContent = 'Rp 0';
+    return;
+  }
+  ul.innerHTML = pilihan.map((item, i) => `
+    <li>
+      <div><strong>${item.nama}</strong><br><span style="color:#6b6156">${rp(item.harga)}</span></div>
+      <button type="button" class="modal-hapus" data-idx="${i}">Hapus</button>
+    </li>
+  `).join('');
+  const total = pilihan.reduce((s, x) => s + x.harga, 0);
+  document.getElementById('totalDaftar').textContent = rp(total);
+  ul.querySelectorAll('.modal-hapus').forEach((b) => {
+    b.addEventListener('click', () => {
+      const removed = pilihan.splice(Number(b.dataset.idx), 1)[0];
+      document.querySelectorAll('.produk-btn').forEach((pb) => {
+        if (pb.dataset.nama === removed.nama && !pilihan.some((p) => p.nama === removed.nama)) {
+          pb.classList.remove('sudah');
+          pb.textContent = 'Tambah ke daftar';
+        }
+      });
+      renderDaftar();
+    });
+  });
+}
+
+document.querySelectorAll('.produk-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const nama = btn.dataset.nama;
+    const harga = Number(btn.dataset.harga);
+    if (!pilihan.some((p) => p.nama === nama)) {
+      pilihan.push({ nama, harga });
+      btn.classList.add('sudah');
+      btn.textContent = '✓ Di daftar';
+    } else {
+      const idx = pilihan.findIndex((p) => p.nama === nama);
+      pilihan.splice(idx, 1);
+      btn.classList.remove('sudah');
+      btn.textContent = 'Tambah ke daftar';
+    }
+    renderDaftar();
+  });
+});
+
+const modal = document.getElementById('modalDaftar');
+document.getElementById('bukaDaftar').addEventListener('click', () => { renderDaftar(); modal.showModal(); });
+document.getElementById('tutupDaftar').addEventListener('click', () => modal.close());
+modal.addEventListener('click', (e) => { if (e.target === modal) modal.close(); });
+</script>
+</body>
+</html>

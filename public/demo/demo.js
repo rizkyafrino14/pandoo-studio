@@ -44,6 +44,11 @@ const NAMA_CONTOH = {
   'acara-temu': ['Temu Usaha 2027'],
   'kreator-dimas': ['Dimas Arya'],
   'sekolah-cendana': ['SMP Tunas Cendana'],
+  'bunga-pagi': ['Bunga Pagi Studio', 'Bunga Pagi'],
+  'kayu-ruang': ['Ruang Kayu'],
+  'sora-linen': ['Sora Linen'],
+  'lintas-kargo': ['Lintas Kargo Nusantara', 'Lintas Kargo'],
+  'sela-interior': ['Sela Interior Studio', 'Sela Interior'],
 };
 
 document.addEventListener('DOMContentLoaded', () => {

@@ -25,6 +25,11 @@ const JENIS = {
   kue: ['Kue', ['shop=bakery', 'shop=pastry'], 'kue-melati'],
   studio: ['Studio', ['shop=photo', 'craft=photographer'], 'studio-cahaya'],
   skincare: ['Skincare', ['shop=cosmetics'], 'skincare-embun'],
+  bungatoko: ['Toko bunga', ['shop=florist'], 'bunga-pagi'],
+  furnitur: ['Furnitur', ['shop=furniture'], 'kayu-ruang'],
+  fashion: ['Fashion', ['shop=clothes', 'shop=boutique'], 'sora-linen'],
+  logistik: ['Logistik', ['office=logistics', 'office=courier'], 'lintas-kargo'],
+  interior: ['Interior', ['office=architect', 'craft=interior_decorator'], 'sela-interior'],
   konsultan: ['Konsultan', ['office=consulting', 'office=accountant'], 'konsultan-arah'],
 };
 const jenisDari = (kata) => JENIS[String(kata || '').toLowerCase()];
@@ -37,15 +42,18 @@ const DESAIN = {
   'travel-safar': 'Travel umrah', 'konsultan-arah': 'Konsultan', 'bimbel-cerdas': 'Bimbel', 'sekolah-cendana': 'Sekolah',
   'studio-cahaya': 'Studio foto', 'kreator-dimas': 'Freelancer', 'acara-temu': 'Acara', 'anyam-rumah': 'Toko kerajinan',
   'batik-lestari': 'Toko batik',
+  'bunga-pagi': 'Toko bunga', 'kayu-ruang': 'Furnitur', 'sora-linen': 'Fashion', 'lintas-kargo': 'Logistik', 'sela-interior': 'Desain interior',
 };
 // Desain lain yang juga masuk akal untuk kategori itu, ditawarkan setelah desain utamanya.
 const MIRIP = {
   klinik: ['spa-ayu', 'konsultan-arah'], kafe: ['kue-melati', 'restoran-sagara'], restoran: ['katering-bu-sari', 'kopi-senja'],
-  salon: ['skincare-embun', 'barbershop-rapi'], properti: ['karya-mandiri', 'konsultan-arah'], travel: ['acara-temu', 'properti-griya'],
+  salon: ['skincare-embun', 'barbershop-rapi'], properti: ['sela-interior', 'karya-mandiri'], travel: ['acara-temu', 'properti-griya'],
   katering: ['kue-melati', 'restoran-sagara'], barbershop: ['spa-ayu', 'studio-cahaya'], bimbel: ['sekolah-cendana', 'acara-temu'],
-  kontraktor: ['properti-griya', 'bengkel-maju'], bengkel: ['karya-mandiri', 'laundry-wangi'], toko: ['anyam-rumah', 'skincare-embun'],
+  kontraktor: ['sela-interior', 'properti-griya'], bengkel: ['karya-mandiri', 'laundry-wangi'], toko: ['kayu-ruang', 'sora-linen'],
   laundry: ['bengkel-maju', 'katering-bu-sari'], kue: ['katering-bu-sari', 'kopi-senja'], studio: ['kreator-dimas', 'acara-temu'],
-  skincare: ['spa-ayu', 'anyam-rumah'], konsultan: ['karya-mandiri', 'kreator-dimas'],
+  skincare: ['spa-ayu', 'sora-linen'], konsultan: ['lintas-kargo', 'karya-mandiri'], bungatoko: ['kue-melati', 'anyam-rumah'],
+  furnitur: ['anyam-rumah', 'sela-interior'], fashion: ['batik-lestari', 'skincare-embun'], logistik: ['karya-mandiri', 'konsultan-arah'],
+  interior: ['properti-griya', 'kayu-ruang'],
 };
 
 // Instansi pemerintah dan lembaga besar bukan sasaran jasa ini.

@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contoh website untuk usaha Anda | Pandoo Studio">
+<meta property="og:description" content="Ketuk untuk melihat tampilan lengkapnya. Isi dan harga masih contoh.">
+<meta property="og:image" content="https://pandoo.web.id/demo/og/sela-interior.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<title>Demo Desain: Sela Interior Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/demo/demo.css">
+<script src="/demo/demo.js"></script>
+<style>
+:root {
+  --kertas: #f4f3ef;
+  --putih: #fbfbfa;
+  --hitam: #181a18;
+  --zaitun: #4d5646;
+  --abu: #686b65;
+  --garis: #dad8d0;
+}
+html { scroll-behavior: smooth; }
+body {
+  font: 400 15px/1.68 'Instrument Sans', system-ui, sans-serif;
+  color: var(--hitam);
+  background: var(--kertas);
+  overflow-x: hidden;
+}
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+h1, h2, h3 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-weight: 400;
+  line-height: 1.07;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+h2 { font-size: clamp(34px, 4.4vw, 56px); }
+.wrap { max-width: 1180px; }
+
+.top {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid var(--garis);
+}
+.brand {
+  font: 600 16px 'Instrument Sans', sans-serif;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.brand span { color: var(--zaitun); font-weight: 400; }
+.top ul {
+  display: flex;
+  gap: 28px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #4f524c;
+}
+.top ul a:hover { color: var(--hitam); }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 24px;
+  border: 1px solid var(--hitam);
+  background: var(--hitam);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn:hover { background: var(--zaitun); border-color: var(--zaitun); }
+.btn.garis { background: transparent; color: var(--hitam); border-color: #b7b5ac; }
+.btn.garis:hover { border-color: var(--hitam); }
+
+.hero {
+  padding-top: 56px;
+  padding-bottom: 72px;
+}
+.hero-atas {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 48px;
+  align-items: end;
+  margin-bottom: 36px;
+}
+.eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--zaitun);
+}
+.hero h1 {
+  margin-top: 14px;
+  font-size: clamp(44px, 6.2vw, 82px);
+}
+.hero h1 em { font-style: italic; color: var(--zaitun); }
+.hero-kanan p {
+  font-size: 15px;
+  color: var(--abu);
+}
+.hero-aksi {
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.hero-foto {
+  aspect-ratio: 16/9;
+  max-height: 540px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #e3e2dc;
+}
+.hero-caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--abu);
+}
+
+section { padding: 84px 0; }
+.kepala {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px 40px;
+  margin-bottom: 36px;
+}
+.kepala h2 { margin-top: 10px; }
+.kepala > p { max-width: 360px; font-size: 14px; color: var(--abu); }
+
+.proyek-bg { background: var(--putih); border-block: 1px solid var(--garis); }
+.proyek-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.proyek-card figure {
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  background: #e4e3dd;
+}
+.proyek-card figure img { transition: transform .5s ease; }
+.proyek-card:hover figure img { transform: scale(1.04); }
+.proyek-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 14px;
+  font-size: 12px;
+  color: var(--zaitun);
+  font-weight: 600;
+}
+.proyek-card h3 { margin-top: 6px; font-size: 26px; }
+.proyek-card p { margin-top: 6px; font-size: 13px; color: var(--abu); }
+
+.paket-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.paket {
+  border: 1px solid var(--garis);
+  background: var(--putih);
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+.paket.sorot {
+  background: var(--hitam);
+  color: #fff;
+  border-color: var(--hitam);
+}
+.paket small {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--zaitun);
+}
+.paket.sorot small { color: #b7c2ae; }
+.paket h3 { margin-top: 10px; font-size: 30px; }
+.paket .harga {
+  margin-top: 12px;
+  font-size: 18px;
+  font-weight: 700;
+}
+.paket ul {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--garis);
+  font-size: 13px;
+  flex: 1;
+}
+.paket.sorot ul { border-color: rgb(255 255 255 / .18); color: #d8dcd5; }
+.paket li { padding: 5px 0; }
+.paket li::before { content: "— "; opacity: .6; }
+.paket .btn { margin-top: 22px; width: 100%; }
+.paket.sorot .btn { background: #fff; color: var(--hitam); border-color: #fff; }
+
+.proses-bg { background: #e8e7e0; }
+.proses-list {
+  margin-top: 28px;
+  border-top: 1px solid #c9c7be;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+.proses-list li {
+  list-style: none;
+  padding-top: 22px;
+}
+.proses-list .no {
+  font: italic 400 28px 'Newsreader', Georgia, serif;
+  color: var(--zaitun);
+}
+.proses-list b { display: block; margin-top: 10px; font-size: 15px; }
+.proses-list p { margin-top: 6px; font-size: 13px; color: #555851; }
+
+.tanya-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 48px;
+  align-items: start;
+}
+details { border-bottom: 1px solid var(--garis); }
+summary {
+  display: flex; justify-content: space-between; gap: 16px; list-style: none;
+  cursor: pointer; padding: 18px 0; font-weight: 600; font-size: 15px;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-size: 20px; color: var(--zaitun); }
+details[open] summary::after { content: "\2212"; }
+details p { padding-bottom: 18px; font-size: 14px; color: var(--abu); }
+
+.ajakan {
+  background: var(--zaitun);
+  color: #f4f5f1;
+  padding: 72px 0;
+}
+.ajakan-in {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+.ajakan p { margin-top: 10px; color: #d8dfd2; max-width: 520px; font-size: 14px; }
+.ajakan .btn { background: #f4f5f1; color: var(--hitam); border-color: #f4f5f1; }
+
+footer {
+  background: var(--hitam);
+  color: #c8cbc4;
+  padding: 56px 0 28px;
+  font-size: 13px;
+}
+.foot-grid {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1fr 1fr;
+  gap: 32px;
+}
+.foot-grid b { display: block; color: #fff; font-size: 16px; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 10px; }
+.foot-grid h3 { font: 600 11px 'Instrument Sans', sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #8c9088; margin-bottom: 12px; }
+.foot-grid a { display: block; padding: 3px 0; }
+.foot-grid a:hover { color: #fff; }
+.hak { margin-top: 38px; padding-top: 18px; border-top: 1px solid rgb(255 255 255 / .12); font-size: 12px; color: #8c9088; }
+
+@media (max-width: 960px) {
+  .hero-atas, .tanya-grid { grid-template-columns: 1fr; gap: 24px; }
+  .proyek-grid, .paket-grid { grid-template-columns: 1fr 1fr; }
+  .proses-list { grid-template-columns: 1fr 1fr; }
+  .foot-grid { grid-template-columns: 1fr 1fr; }
+  .foot-grid > div:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 800px) { .top ul { display: none; } }
+@media (max-width: 620px) {
+  section { padding: 58px 0; }
+  .proyek-grid, .paket-grid, .proses-list, .foot-grid { grid-template-columns: 1fr; }
+  .ajakan .btn { width: 100%; }
+}
+</style>
+</head>
+<body>
+<div class="pd"><div>Contoh desain oleh Pandoo Studio <span>· bisnis ini fiktif</span></div><nav><a href="/portofolio">Kembali</a><a class="go" href="/pesan?desain=sela-interior">Pesan desain ini</a></nav></div>
+<header class="wrap top">
+  <a class="brand" href="#">Sela <span>Interior</span></a>
+  <ul>
+    <li><a href="#proyek">Karya</a></li>
+    <li><a href="#layanan">Layanan</a></li>
+    <li><a href="#proses">Proses</a></li>
+    <li><a href="#tanya">Tanya jawab</a></li>
+  </ul>
+  <a class="btn" href="#kontak">Jadwal Survei</a>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div class="hero-atas">
+      <div>
+        <span class="eyebrow">Desain Interior &amp; Build · Hunian &amp; Komersial</span>
+        <h1>Ruang yang lega, fungsional, dan <em>tenang ditinggali.</em></h1>
+      </div>
+      <div class="hero-kanan">
+        <p>Kami merancang dan membangun ulang interior rumah tinggal, apartemen, hingga ruang usaha dengan perhitungan anggaran yang jelas sejak gambar pertama.</p>
+        <div class="hero-aksi">
+          <a class="btn" href="#kontak">Konsultasi Ruang</a>
+          <a class="btn garis" href="#proyek">Lihat Karya</a>
+        </div>
+      </div>
+    </div>
+    <figure class="hero-foto">
+      <img src="/demo/img/dalam-keluarga.webp" fetchpriority="high" alt="Ruang keluarga terang dengan jendela kaca besar dan sofa krem">
+    </figure>
+    <div class="hero-caption">
+      <span>Rumah Bukit Candi — Konsep Hangat Minimalis (180 m²)</span>
+      <span>Survei lokasi gratis area kota · Gambar kerja &amp; RAB rinci</span>
+    </div>
+  </section>
+
+  <section class="proyek-bg" id="proyek">
+    <div class="wrap">
+      <div class="kepala">
+        <div>
+          <span class="eyebrow">Karya Pilihan</span>
+          <h2>Beberapa ruang yang kami rancang</h2>
+        </div>
+        <p>Setiap proyek dimulai dari kebiasaan sehari-hari penghuni agar tiap sudut benar-benar terpakai.</p>
+      </div>
+      <div class="proyek-grid">
+        <article class="proyek-card">
+          <figure><img src="/demo/img/dalam-keluarga.webp" loading="lazy" alt="Interior ruang keluarga modern"></figure>
+          <div class="proyek-meta"><span>Hunian · 180 m²</span><span>Semarang</span></div>
+          <h3>Rumah Bukit Candi</h3>
+          <p>Penataan bukaan cahaya alami, plafon beton ekspos rapi, dan area kumpul keluarga.</p>
+        </article>
+        <article class="proyek-card">
+          <figure><img src="/demo/img/dalam-dapur.webp" loading="lazy" alt="Dapur bersih warna putih dengan lampu gantung kuningan"></figure>
+          <div class="proyek-meta"><span>Dapur &amp; Ruang Makan · 42 m²</span><span>Yogyakarta</span></div>
+          <h3>Dapur Putih Taman Sari</h3>
+          <p>Renovasi total area masak dengan island multifungsi dan penyimpanan vertikal.</p>
+        </article>
+        <article class="proyek-card">
+          <figure><img src="/demo/img/dalam-makan.webp" loading="lazy" alt="Ruang makan bernuansa krem dan kayu"></figure>
+          <div class="proyek-meta"><span>Renovasi Interior · 140 m²</span><span>Salatiga</span></div>
+          <h3>Rumah Tangga Kayu</h3>
+          <p>Perpaduan tangga kayu hangat, dinding netral, dan ruang makan terbuka.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="layanan">
+    <div class="wrap">
+      <div class="kepala">
+        <div>
+          <span class="eyebrow">Lingkup Layanan</span>
+          <h2>Pilih sesuai tahap kebutuhan Anda</h2>
+        </div>
+        <p>Biaya desain transparan per meter persegi. Pekerjaan konstruksi dilengkapi RAB item per item.</p>
+      </div>
+      <div class="paket-grid">
+        <article class="paket">
+          <small>01 — Konsep</small>
+          <h3>Desain 3D &amp; Layout</h3>
+          <div class="harga">Mulai Rp 120.000 / m²</div>
+          <ul>
+            <li>Denah tata letak furnitur</li>
+            <li>Moodboard warna &amp; material</li>
+            <li>Visual 3D ruang utama</li>
+            <li>2 kali revisi desain</li>
+          </ul>
+          <a class="btn garis" href="#kontak">Tanya paket ini</a>
+        </article>
+        <article class="paket sorot">
+          <small>02 — Lengkap</small>
+          <h3>Desain &amp; Bangun (Build)</h3>
+          <div class="harga">Sesuai RAB Transparan</div>
+          <ul>
+            <li>Semua isi paket Desain 3D</li>
+            <li>Gambar kerja &amp; rincian RAB</li>
+            <li>Produksi furnitur built-in</li>
+            <li>Pengawasan rutin &amp; laporan mingguan</li>
+          </ul>
+          <a class="btn" href="#kontak">Jadwalkan survei</a>
+        </article>
+        <article class="paket">
+          <small>03 — Cepat</small>
+          <h3>Konsultasi Makeover</h3>
+          <div class="harga">Rp 750.000 / sesi</div>
+          <ul>
+            <li>Kunjungan atau panggilan video 90 menit</li>
+            <li>Saran cat, lampu, dan tata letak</li>
+            <li>Daftar rekomendasi belanja furnitur</li>
+            <li>Ringkasan tertulis siap dijalankan</li>
+          </ul>
+          <a class="btn garis" href="#kontak">Pesan sesi</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="proses-bg" id="proses">
+    <div class="wrap">
+      <span class="eyebrow">Cara Kerja</span>
+      <h2 style="margin-top:10px">Tahapan jelas, anggaran terkendali</h2>
+      <ol class="proses-list">
+        <li><span class="no">01</span><b>Survei &amp; diskusi awal</b><p>Pengukuran lokasi dan mencatat gaya ruang, kebutuhan penyimpanan, serta target biaya.</p></li>
+        <li><span class="no">02</span><b>Konsep &amp; visual 3D</b><p>Anda melihat gambaran warna, pencahayaan, dan proporsi ruang sebelum satu paku pun dipasang.</p></li>
+        <li><span class="no">03</span><b>Gambar kerja &amp; RAB</b><p>Spesifikasi material dan harga tiap pekerjaan disepakati tertulis tanpa biaya tersembunyi.</p></li>
+        <li><span class="no">04</span><b>Eksekusi &amp; serah terima</b><p>Progres dilaporkan rutin setiap minggu hingga ruangan bersih dan siap ditempati.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="tanya">
+    <div class="wrap tanya-grid">
+      <div>
+        <span class="eyebrow">Tanya Jawab</span>
+        <h2 style="margin-top:10px">Sebelum kita mulai merancang</h2>
+      </div>
+      <div>
+        <details open><summary>Apakah bisa hanya memakai jasa desain tanpa bangun?</summary><p>Bisa. Anda akan menerima dokumen gambar kerja dan panduan material sehingga dapat dikerjakan oleh tukang kepercayaan Anda sendiri.</p></details>
+        <details><summary>Berapa lama pengerjaan desain hingga visual 3D?</summary><p>Rata-rata 2 hingga 3 minggu kerja tergantung luas ruangan dan kecepatan proses persetujuan tiap tahap.</p></details>
+        <details><summary>Apakah melayani proyek di luar kota?</summary><p>Untuk layanan desain murni bisa dilakukan jarak jauh. Untuk paket bangun (build), kami melayani area Jawa Tengah dan DIY.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="ajakan" id="kontak">
+    <div class="wrap ajakan-in">
+      <div>
+        <h2>Punya denah atau foto ruang yang ingin ditata ulang?</h2>
+        <p>Kirim lewat WhatsApp bersama kisaran anggaran dan jadwal target pindah. Kami siapkan sesi survei atau diskusi awal.</p>
+      </div>
+      <a class="btn" href="#">Jadwalkan Konsultasi →</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><b>Sela Interior</b><p>Studio desain interior dan renovasi hunian yang mengutamakan fungsi dan ketenangan visual.</p></div>
+      <div><h3>Menu</h3><a href="#proyek">Karya Pilihan</a><a href="#layanan">Layanan</a><a href="#proses">Cara Kerja</a></div>
+      <div><h3>Bantuan</h3><a href="#tanya">Tanya Jawab</a><a href="#kontak">Jadwal Survei</a></div>
+      <div><h3>Studio</h3><p>Jl. Contoh Barat No. 9, Semarang<br>Senin–Jumat, 09.00–17.00<br>halo@selainterior.contoh</p></div>
+    </div>
+    <p class="hak">© Sela Interior Studio · Contoh desain website oleh Pandoo Studio · Nama usaha, proyek, dan kontak fiktif</p>
+  </div>
+</footer>
+</body>
+</html>
