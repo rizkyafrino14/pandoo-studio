@@ -72,7 +72,7 @@ export default function Page() {
       published="2026-12-19"
       intro={"PO bisa jadi cara paling aman menjaga arus kas, asalkan tanggal tutup, kuota, dan jadwal kirimnya tidak dihitung dengan asal optimis."}
       cover={{ src: '/images/artikel/sistem-po.webp', alt: "Deretan kardus kemasan rapi di atas meja kerja bersama kalender meja dan lakban" }}
-      credit="Ilustrasi sampul oleh Pandoo Studio."
+      credit="Foto oleh Fresh Materials (CC BY) melalui Openverse."
     >
       <ArticleSections sections={sections} />
     </ArticleLayout>

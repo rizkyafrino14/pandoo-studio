@@ -76,7 +76,7 @@ export default function Page() {
       published="2026-12-19"
       intro={"Iklan berbayar memang bisa mendatangkan pembeli baru, tetapi hanya bekerja baik kalau halaman tujuan dan balas chat-nya sudah siap."}
       cover={{ src: '/images/artikel/iklan-berbayar.webp', alt: "Pemilik usaha melihat laptop dan ponsel di meja kafe" }}
-      credit="Ilustrasi sampul oleh Pandoo Studio."
+      credit="Foto oleh Wonderlane (CC BY) melalui Openverse."
     >
       <ArticleSections sections={sections} />
     </ArticleLayout>

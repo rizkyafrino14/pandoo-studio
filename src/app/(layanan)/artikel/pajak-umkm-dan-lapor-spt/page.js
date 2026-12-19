@@ -75,7 +75,7 @@ export default function Page() {
       published="2026-12-19"
       intro={"Pajak sering terdengar menakutkan, padahal bagi banyak usaha kecil persoalannya cuma satu: catatan omzet belum rapi."}
       cover={{ src: '/images/artikel/pajak-umkm.webp', alt: "Meja kayu dengan kalkulator, nota, buku catatan, dan pulpen" }}
-      credit="Ilustrasi sampul oleh Pandoo Studio."
+      credit="Foto oleh Bharath Kishore (CC BY-SA) melalui Openverse."
     >
       <ArticleSections sections={sections} />
     </ArticleLayout>

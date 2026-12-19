@@ -77,7 +77,7 @@ export default function Page() {
       published="2026-12-19"
       intro={"Menahan harga jual memang terasa ramah, tetapi kalau modal terus naik tanpa penyesuaian, usaha justru ikut tergerus pelan-pelan."}
       cover={{ src: '/images/artikel/bahan-baku-naik.webp', alt: "Bahan masakan harian seperti telur, minyak, tepung, dan cabai di atas meja kayu bersama timbangan dapur" }}
-      credit="Ilustrasi sampul oleh Pandoo Studio."
+      credit="Foto oleh EvinDC (CC BY) melalui Openverse."
     >
       <ArticleSections sections={sections} />
     </ArticleLayout>

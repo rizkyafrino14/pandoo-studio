@@ -76,7 +76,7 @@ export default function Page() {
       published="2026-12-19"
       intro={"Mengganti nama usaha di tengah jalan terasa berat. Lebih baik pastikan aman dulu sebelum stiker, kemasan, dan papan toko dicetak."}
       cover={{ src: '/images/artikel/merek-usaha.webp', alt: "Meja studio dengan label kertas polos, kotak kemasan, dan stempel kayu" }}
-      credit="Ilustrasi sampul oleh Pandoo Studio."
+      credit="Foto oleh kristinewade (CC BY) melalui Openverse."
     >
       <ArticleSections sections={sections} />
     </ArticleLayout>

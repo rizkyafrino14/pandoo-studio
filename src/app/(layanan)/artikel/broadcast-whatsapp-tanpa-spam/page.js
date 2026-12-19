@@ -72,7 +72,7 @@ export default function Page() {
       published="2026-12-19"
       intro={"Broadcast WhatsApp bisa menjadi cara promosi termurah yang efektif — selama pelanggan merasa dikabari, bukan diganggu."}
       cover={{ src: '/images/artikel/broadcast-wa.webp', alt: "Tangan memegang ponsel di atas meja kedai kayu dengan cangkir kopi di sampingnya" }}
-      credit="Ilustrasi sampul oleh Pandoo Studio."
+      credit="Foto oleh Shixart1985 (CC BY 2.0) melalui Wikimedia Commons."
     >
       <ArticleSections sections={sections} />
     </ArticleLayout>

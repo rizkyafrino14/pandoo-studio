@@ -72,7 +72,7 @@ export default function Page() {
       published="2026-12-19"
       intro={"Website baru yang sepi bukan berarti gagal. Biasanya hanya belum dikenalkan ke Google dan belum ditaruh di tempat yang dilihat pelanggan."}
       cover={{ src: '/images/artikel/website-sepi.webp', alt: "Laptop terbuka di atas meja kayu dekat jendela bersama buku catatan dan tanaman hijau" }}
-      credit="Ilustrasi sampul oleh Pandoo Studio."
+      credit="Foto oleh Radek Grzybowski di Unsplash (CC0 melalui Wikimedia Commons)."
     >
       <ArticleSections sections={sections} />
     </ArticleLayout>

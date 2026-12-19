@@ -76,7 +76,7 @@ export default function Page() {
       published="2026-12-19"
       intro={"Punya label halal membantu pembeli merasa tenang. Untuk usaha rumahan, jalur gratisnya memang ada selama bahan dan prosesnya rapi."}
       cover={{ src: '/images/artikel/sertifikat-halal.webp', alt: "Dapur usaha rumahan yang bersih dengan camilan kemasan rapi" }}
-      credit="Ilustrasi sampul oleh Pandoo Studio."
+      credit="Foto oleh OakleyOriginals (CC BY) melalui Openverse."
     >
       <ArticleSections sections={sections} />
     </ArticleLayout>

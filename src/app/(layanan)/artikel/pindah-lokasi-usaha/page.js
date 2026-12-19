@@ -72,7 +72,7 @@ export default function Page() {
       published="2026-12-19"
       intro={"Pindah ke tempat yang lebih cocok bisa membuat usaha naik kelas, asalkan pelanggan lama tahu ke mana harus mengikuti."}
       cover={{ src: '/images/artikel/pindah-lokasi.webp', alt: "Interior toko kecil terang dengan tumpukan kardus pindahan di lantai kayu" }}
-      credit="Ilustrasi sampul oleh Pandoo Studio."
+      credit="Foto oleh Skrewtape (CC BY-SA) melalui Openverse."
     >
       <ArticleSections sections={sections} />
     </ArticleLayout>

@@ -72,7 +72,7 @@ export default function Page() {
       published="2026-12-19"
       intro={"Reseller bisa membantu barang cepat habis, tetapi tanpa aturan main yang jelas justru merek Anda sendiri yang kena dampaknya."}
       cover={{ src: '/images/artikel/reseller-usaha.webp', alt: "Tangan sedang mengemas pakaian dan paket kardus rapi di meja gudang rumah" }}
-      credit="Ilustrasi sampul oleh Pandoo Studio."
+      credit="Foto oleh thisisbossi (CC BY-SA) melalui Openverse."
     >
       <ArticleSections sections={sections} />
     </ArticleLayout>
