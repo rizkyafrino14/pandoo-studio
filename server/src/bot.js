@@ -43,6 +43,7 @@ const DESAIN = {
   'studio-cahaya': 'Studio foto', 'kreator-dimas': 'Freelancer', 'acara-temu': 'Acara', 'anyam-rumah': 'Toko kerajinan',
   'batik-lestari': 'Toko batik',
   'bunga-pagi': 'Toko bunga', 'kayu-ruang': 'Furnitur', 'sora-linen': 'Fashion', 'lintas-kargo': 'Logistik', 'sela-interior': 'Desain interior',
+  'sahabat-baca': 'Lembaga nirlaba', 'kriya-nusantara': 'Kriya daerah',
 };
 // Desain lain yang juga masuk akal untuk kategori itu, ditawarkan setelah desain utamanya.
 const MIRIP = {

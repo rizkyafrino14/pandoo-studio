@@ -49,6 +49,8 @@ const NAMA_CONTOH = {
   'sora-linen': ['Sora Linen'],
   'lintas-kargo': ['Lintas Kargo Nusantara', 'Lintas Kargo'],
   'sela-interior': ['Sela Interior Studio', 'Sela Interior'],
+  'sahabat-baca': ['Yayasan Sahabat Baca', 'Sahabat Baca'],
+  'kriya-nusantara': ['Rupa Loka Kriya', 'Rupa Loka'],
 };
 
 document.addEventListener('DOMContentLoaded', () => {

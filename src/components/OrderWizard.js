@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Check, Search } from 'lucide-react';
 import DemoFrame from './DemoFrame';
-import { featuredProjects, launch, packages, portfolioCategories, projects } from '@/lib/content';
+import { launch, packages, portfolioCategories, projects } from '@/lib/content';
 import { site, waLink } from '@/lib/site';
 
 const stepNames = ['Desain', 'Paket', 'Data usaha', 'Kirim'];
@@ -163,8 +163,8 @@ export default function OrderWizard() {
 
   const chosenDesign = [...projects, custom].find((p) => p.id === design);
   const pkg = packages.find((p) => p.id === packageId);
-  // "Semua" hanya menampilkan enam terbaik; desain yang sudah dipilih tetap terlihat.
-  const shown = filter === 'Semua' ? featuredProjects : projects.filter((p) => p.categories.includes(filter));
+  // Halaman pesan menampilkan semua desain; filter kategori menyaring daftar yang sama.
+  const shown = filter === 'Semua' ? projects : projects.filter((p) => p.categories.includes(filter));
   const designs = chosenDesign && chosenDesign !== custom && !shown.includes(chosenDesign) ? [chosenDesign, ...shown] : shown;
   const cut = pkg ? discountOf(promo, basePrice(pkg)) : 0;
 

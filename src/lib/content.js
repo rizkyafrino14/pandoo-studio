@@ -36,7 +36,7 @@ export const services = [
   },
 ];
 
-export const portfolioCategories = ['Semua', 'UMKM', 'Company Profile', 'Landing Page', 'Toko Online'];
+export const portfolioCategories = ['Semua', 'UMKM', 'Company Profile', 'Landing Page', 'Toko Online', 'Organisasi Nirlaba', 'Kriya & Kerajinan'];
 
 // Studi kasus contoh/konsep. Ganti dengan proyek dan angka nyata begitu tersedia.
 export const projects = [
@@ -349,6 +349,28 @@ export const projects = [
     challenge: 'Calon klien sulit memahami tahapan kerja, cakupan jasa desain vs bangun, dan kisaran biaya per meter.',
     solution: 'Portofolio ruang editorial dengan tiga pilihan paket transparan, proses kerja empat tahap, dan ajakan jadwal survei.',
     results: ['Paket desain dan bangun dibedakan jelas', 'Portofolio proyek tampil menonjol', 'Satu tombol untuk jadwal survei lokasi'],
+  },
+  {
+    id: 'sahabat-baca',
+    tab: 'Nirlaba',
+    packageId: 'company',
+    name: 'Yayasan Sahabat Baca',
+    type: 'Profil Lembaga Nirlaba, Program & Laporan Dampak',
+    categories: ['Company Profile', 'Organisasi Nirlaba'],
+    challenge: 'Calon relawan dan donatur kesulitan memahami program, kebutuhan terbaru, serta laporan penggunaan dukungan.',
+    solution: 'Situs lembaga dengan misi, program aktif, cerita lapangan, laporan ringkas, dan jalur relawan maupun donasi.',
+    results: ['Program dan kebutuhan mudah ditemukan', 'Laporan dampak punya halaman khusus', 'Calon relawan tahu cara ikut membantu'],
+  },
+  {
+    id: 'kriya-nusantara',
+    tab: 'Kriya daerah',
+    packageId: 'toko',
+    name: 'Rupa Loka Kriya',
+    type: 'Galeri & Katalog Produk Kurasi Kerajinan Daerah',
+    categories: ['UMKM', 'Toko Online', 'Kriya & Kerajinan'],
+    challenge: 'Cerita pembuat, asal bahan, dan detail setiap karya sering hilang saat produk hanya dipajang di marketplace.',
+    solution: 'Katalog kurasi dengan pencarian dan filter, detail asal/bahan/ukuran/stok, daftar pilihan, dan total estimasi lokal tanpa checkout.',
+    results: ['Pencarian dan filter kategori langsung bekerja', 'Detail karya tampil dalam dialog', 'Tas pilihan menghitung estimasi tanpa mengirim pesanan'],
   },
 ];
 
