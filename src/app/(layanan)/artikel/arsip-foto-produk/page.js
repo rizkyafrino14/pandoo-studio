@@ -1,0 +1,6 @@
+import EditorialArticle from '@/components/EditorialArticle';
+import { articleBatch } from '@/lib/artikel-21-22';
+
+const article = articleBatch['arsip-foto-produk'];
+export const metadata = article.metadata;
+export default function Page() { return <EditorialArticle article={article} />; }
