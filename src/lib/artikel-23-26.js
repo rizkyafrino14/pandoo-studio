@@ -5,7 +5,7 @@ const entries = [
     title: 'Testimoni Pelanggan Terlihat Meyakinkan saat Ceritanya Spesifik dan Jujur',
     description: 'Cara meminta, memilih, dan menampilkan testimoni pelanggan tanpa mengubah makna atau membuat klaim berlebihan.',
     intro: 'Testimoni paling membantu ketika pembaca tahu pengalaman apa yang sedang diceritakan. Kalimat umum seperti “bagus sekali” terasa kurang memberi gambaran dibanding cerita singkat tentang kebutuhan dan hasil yang benar-benar dialami pelanggan.',
-    image: { src: '/images/artikel/website-sepi.webp', alt: 'Tampilan website usaha dengan bagian ulasan pelanggan' },
+    image: { src: '/images/artikel/minta-ulasan.webp', alt: 'Dua perajin mengerjakan kain batik' },
     sections: [
       { h: 'Minta cerita setelah pelanggan mencoba produk atau layanan', p: ['Hubungi pelanggan setelah pesanan diterima atau pekerjaan selesai. Tanyakan bagian yang paling membantu, kendala yang mereka hadapi, dan apakah mereka bersedia memberi komentar untuk ditampilkan.', 'Beri pilihan untuk tidak menjawab. Jangan mengirim pertanyaan yang seolah mengarahkan pelanggan agar memberi pujian tertentu.'] },
       { h: 'Pertahankan maksud asli komentarnya', p: ['Minta izin sebelum menampilkan nama, foto, jabatan, atau identitas usaha. Bila komentar perlu diringkas karena panjang, tunjukkan versi ringkas itu untuk disetujui.', 'Jangan mengarang angka hasil, menyatukan komentar beberapa orang, atau menghapus konteks yang mengubah arti. Tulis jika testimoni berasal dari pelanggan tertentu atau proyek tertentu.'] },
@@ -17,7 +17,7 @@ const entries = [
     title: 'Informasi di Website yang Membantu Calon Pelanggan Memeriksa Usaha Anda',
     description: 'Susun identitas, cara kerja, kontak, harga, dan bukti usaha agar pengunjung dapat menilai layanan dengan lebih jelas.',
     intro: 'Pengunjung belum mengenal usaha Anda. Mereka biasanya mencari jawaban praktis: siapa yang menjalankan usaha, apa yang ditawarkan, berapa kisaran biayanya, dan bagaimana menghubungi orang yang tepat.',
-    image: { src: '/images/artikel/info-wajib.webp', alt: 'Catatan informasi usaha untuk halaman website' },
+    image: { src: '/images/artikel/merek-usaha.webp', alt: 'Ilustrasi perlindungan merek dagang usaha kecil' },
     sections: [
       { h: 'Mulai dengan identitas dan cara menghubungi', p: ['Tulis nama usaha yang digunakan, wilayah layanan, jam operasional, serta kanal kontak yang benar-benar dipantau. Jika menerima pelanggan di tempat, jelaskan alamat dan cara berkunjung.', 'Pastikan nama, nomor, dan jam buka sama di website dan kanal lain. Perbedaan kecil dapat membuat pelanggan ragu atau datang pada waktu yang keliru.'] },
       { h: 'Jelaskan layanan sebelum membuat klaim', p: ['Uraikan pekerjaan yang termasuk, proses pemesanan, perkiraan waktu, dan hal yang perlu disiapkan pelanggan. Bila harga bergantung pada ukuran atau kondisi, jelaskan faktor penentunya.', 'Gunakan foto hasil kerja sendiri atau beri keterangan bila foto hanya ilustrasi. Hindari label seperti “terbaik” dan “pasti berhasil” yang tidak menjelaskan bukti maupun batas layanan.'] },
@@ -29,7 +29,7 @@ const entries = [
     title: 'Halaman Tentang Kami yang Menjelaskan Alasan Usaha Anda Ada',
     description: 'Tulis halaman Tentang Kami dengan cerita pendiri, kebutuhan pelanggan, proses kerja, dan informasi yang dapat dibuktikan.',
     intro: 'Halaman Tentang Kami bukan riwayat panjang yang wajib dibaca dari awal. Fungsinya mengenalkan siapa di balik usaha dan membantu pengunjung memahami alasan Anda menawarkan produk atau layanan tersebut.',
-    image: { src: '/images/artikel/rapat-singkat.webp', alt: 'Pemilik usaha menyusun cerita dan informasi bisnis' },
+    image: { src: '/images/artikel/usaha-bareng-teman.webp', alt: 'Visual pendukung untuk artikel Halaman Tentang Kami' },
     sections: [
       { h: 'Ceritakan titik awal dengan detail yang relevan', p: ['Pilih satu peristiwa atau kebutuhan yang mendorong usaha dimulai. Hubungkan dengan masalah pelanggan yang sekarang Anda bantu, lalu singkirkan detail pribadi yang tidak perlu untuk keputusan pembeli.', 'Gunakan sudut pandang yang wajar. Cerita usaha tidak harus dramatis; alasan sederhana dan nyata sering cukup menjelaskan arah bisnis.'] },
       { h: 'Kenalkan orang dan proses kerja', p: ['Sebutkan nama atau peran orang yang menjalankan usaha jika mereka setuju. Jelaskan bagaimana pesanan diterima, siapa yang mengerjakan, dan bagaimana pelanggan meminta bantuan.', 'Jika menggunakan kata “lokal”, “buatan tangan”, atau “berpengalaman”, beri keterangan yang mendukung. Hindari angka tahun atau jumlah pelanggan jika belum diperiksa.'] },
@@ -41,7 +41,7 @@ const entries = [
     title: 'Alamat dan Jam Operasional Perlu Mudah Ditemukan di Website',
     description: 'Tampilkan lokasi, petunjuk kunjungan, jam layanan, dan perubahan jadwal dengan konsisten.',
     intro: 'Informasi lokasi yang samar membuat pelanggan menebak apakah usaha menerima kunjungan, melayani area tertentu, atau hanya beroperasi lewat pengiriman. Tulis hal yang berlaku sekarang dengan cara yang mudah dipindai.',
-    image: { src: '/images/artikel/daftar-google.webp', alt: 'Informasi lokasi usaha pada peta digital' },
+    image: { src: '/images/artikel/daftar-google.webp', alt: 'Pintu masuk sebuah kedai' },
     sections: [
       { h: 'Bedakan alamat kunjungan dari wilayah layanan', p: ['Jika pelanggan boleh datang, tulis alamat dan apakah perlu membuat janji. Jika usaha hanya melayani pengantaran atau kunjungan ke pelanggan, jelaskan area yang dijangkau tanpa menampilkan alamat rumah pribadi.', 'Tambahkan patokan atau petunjuk masuk bila alamat sulit ditemukan. Tautan peta membantu, tetapi tetap tulis nama jalan dan detail penting dalam teks.'] },
       { h: 'Tulis jam yang dapat diandalkan', p: ['Gunakan hari dan rentang waktu yang jelas. Terangkan apakah jam tersebut untuk toko fisik, layanan chat, atau penerimaan pesanan.', 'Jika jadwal berganti, tentukan siapa yang memperbarui website dan kanal lain. Jangan menampilkan jam standar seolah berlaku saat ada hari libur atau tutup sementara.'] },
@@ -53,7 +53,7 @@ const entries = [
     title: 'Kebijakan Pengiriman yang Menjawab Pertanyaan Sebelum Pembeli Checkout',
     description: 'Jelaskan wilayah, ongkir, estimasi, proses pelacakan, dan penanganan kendala pengiriman secara transparan.',
     intro: 'Pembeli perlu tahu apa yang terjadi setelah membayar. Kebijakan pengiriman yang ringkas membantu mereka memperkirakan biaya dan waktu tanpa menjanjikan hal yang berada di luar kendali usaha.',
-    image: { src: '/images/artikel/ongkos-kirim.webp', alt: 'Paket barang siap dikirim kepada pelanggan' },
+    image: { src: '/images/artikel/ongkos-kirim.webp', alt: 'Visual pendukung untuk artikel Kebijakan Pengiriman' },
     sections: [
       { h: 'Terangkan cakupan dan perhitungan ongkir', p: ['Sebutkan daerah yang dilayani, pilihan kurir yang tersedia, dan cara ongkos dihitung. Bila biaya akhir bergantung pada alamat atau berat paket, jelaskan kapan pembeli memperoleh angka pastinya.', 'Jangan menampilkan satu ongkir seolah berlaku ke semua tujuan jika tarifnya berbeda. Jika ada pengambilan di tempat, tulis lokasi dan waktu yang dapat dipilih.'] },
       { h: 'Bedakan waktu proses dan waktu kurir', p: ['Waktu menyiapkan barang berbeda dari estimasi perjalanan kurir. Tulis keduanya secara terpisah dan jelaskan bahwa estimasi pengiriman dapat berubah karena kondisi layanan kurir.', 'Untuk barang made-to-order, berikan perkiraan waktu produksi sebelum barang diserahkan ke kurir. Beri tahu cara pelanggan menerima nomor pelacakan jika tersedia.'] },
@@ -65,7 +65,7 @@ const entries = [
     title: 'Isi Halaman Produk yang Menjawab Keraguan Pembeli dengan Jelas',
     description: 'Lengkapi halaman produk dengan detail, batas penggunaan, variasi, stok, pengiriman, dan cara bertanya.',
     intro: 'Foto yang bagus menarik perhatian, tetapi keputusan pembelian juga bergantung pada detail yang bisa diperiksa. Tuliskan jawaban untuk pertanyaan yang sering muncul sebelum pembeli harus membuka chat.',
-    image: { src: '/images/artikel/deskripsi-produk.webp', alt: 'Produk dengan catatan detail informasi di sampingnya' },
+    image: { src: '/images/artikel/menata-warung.webp', alt: 'Rak dan meja layanan di sebuah kedai' },
     sections: [
       { h: 'Berikan ukuran dan bahan secara terukur', p: ['Tuliskan dimensi, bahan, isi paket, dan pilihan yang tersedia. Untuk produk yang ukurannya dapat sedikit berbeda karena dibuat manual, jelaskan kisaran dan penyebab variasinya.', 'Gunakan foto pembanding seperti produk di tangan atau di ruangan, tetapi beri keterangan agar ukuran pada foto tidak dianggap ukuran sebenarnya.'] },
       { h: 'Jelaskan kecocokan dan batas produk', p: ['Terangkan siapa yang mungkin terbantu, bagaimana produk digunakan, dan kondisi yang perlu diperhatikan. Hindari klaim kesehatan, keamanan, atau daya tahan yang tidak didukung informasi yang dapat dipertanggungjawabkan.', 'Jika ada cara perawatan khusus, tulis dekat spesifikasi. Pembeli lebih mudah menilai bila manfaat, batas, dan kebutuhan perawatan tersedia bersama.'] },
@@ -77,7 +77,7 @@ const entries = [
     title: 'Foto Pemilik dan Tim Bisa Membuat Website Lebih Terasa Nyata',
     description: 'Pilih foto tim yang sesuai, minta persetujuan, dan sertakan keterangan yang akurat.',
     intro: 'Foto orang di balik usaha dapat membantu calon pelanggan membayangkan siapa yang akan mereka temui atau ajak bekerja. Gunakan foto yang menggambarkan kegiatan sebenarnya, bukan sekadar menambah hiasan.',
-    image: { src: '/images/artikel/rapat-singkat.webp', alt: 'Tim usaha berdiskusi mengenai pekerjaan' },
+    image: { src: '/images/artikel/karyawan-pertama.webp', alt: 'Dua perempuan berbincang di meja dengan laptop dan buku catatan' },
     sections: [
       { h: 'Pilih gambar yang mendukung cerita', p: ['Tampilkan pemilik di ruang kerja, perajin saat membuat produk, atau staf saat menyiapkan layanan jika mereka nyaman difoto. Pastikan kegiatan di gambar benar-benar dilakukan oleh tim Anda.', 'Jaga latar tetap rapi dan pencahayaan cukup. Foto ponsel dapat digunakan jika fokus jelas dan ukuran berkas tidak membuat halaman lambat.'] },
       { h: 'Minta izin dan hindari informasi sensitif', p: ['Jelaskan di mana foto akan dipasang dan minta persetujuan orang yang terlihat. Jangan memasukkan pelanggan, anak, nomor dokumen, atau layar berisi data pribadi tanpa izin yang sesuai.', 'Beri keterangan nama dan peran hanya jika orang tersebut menginginkannya. Tidak semua anggota tim perlu diperkenalkan secara lengkap.'] },
@@ -89,7 +89,7 @@ const entries = [
     title: 'Sertifikat dan Penghargaan di Website: Tampilkan Konteksnya',
     description: 'Cantumkan pemberi, tahun, ruang lingkup, dan masa berlaku dokumen agar pengunjung tidak salah memahami klaim.',
     intro: 'Logo atau foto sertifikat saja tidak selalu menjelaskan maknanya. Pengunjung perlu tahu siapa yang menerbitkan, apa yang dinilai, dan apakah pengakuan itu masih berlaku.',
-    image: { src: '/images/artikel/info-wajib.webp', alt: 'Dokumen sertifikat usaha yang sedang diperiksa' },
+    image: { src: '/images/artikel/sertifikat-halal.webp', alt: 'Ilustrasi sertifikat halal gratis untuk usaha mikro dan kecil' },
     sections: [
       { h: 'Periksa dokumen sebelum mengunggah', p: ['Pastikan nama usaha, nomor atau kode, tanggal, dan pihak penerbit terbaca serta sesuai dokumen. Jika sertifikat memiliki masa berlaku, cantumkan tanggal dan periksa status terkini.', 'Tutup informasi pribadi yang tidak diperlukan, seperti alamat rumah atau nomor identitas. Simpan salinan asli dengan aman dan unggah gambar yang cukup jelas.'] },
       { h: 'Terangkan arti pengakuan secara tepat', p: ['Tuliskan ruang lingkup sertifikat atau penghargaan. Pelatihan yang diikuti seseorang tidak otomatis berarti seluruh produk usaha sudah tersertifikasi.', 'Jangan memakai logo lembaga dengan cara yang mengesankan dukungan resmi jika tidak ada izin atau hubungan tersebut. Ikuti ketentuan penggunaan logo dari penerbit.'] },
@@ -101,7 +101,7 @@ const entries = [
     title: 'Halaman Kontak yang Ramah Memudahkan Pengunjung Memulai Percakapan',
     description: 'Pilih kanal kontak yang aktif, beri tahu waktu respons, dan bantu pelanggan menyertakan informasi yang diperlukan.',
     intro: 'Halaman kontak bukan daftar nomor semata. Sedikit petunjuk tentang pertanyaan yang bisa diajukan dan kapan tim biasanya membalas dapat membuat langkah pertama terasa lebih mudah.',
-    image: { src: '/images/artikel/balas-chat.webp', alt: 'Ponsel menampilkan percakapan pelanggan dengan usaha' },
+    image: { src: '/images/artikel/broadcast-wa.webp', alt: 'Ilustrasi pesan promosi WhatsApp untuk pelanggan' },
     sections: [
       { h: 'Pilih kanal yang benar-benar dipantau', p: ['Tampilkan WhatsApp, telepon, email, atau formulir sesuai kebiasaan kerja tim. Hapus kanal yang sudah tidak digunakan dan uji tautannya setelah halaman diperbarui.', 'Jika satu kanal khusus untuk pesanan dan yang lain untuk dukungan, jelaskan bedanya. Ini membantu pesan masuk ke orang yang tepat.'] },
       { h: 'Jelaskan waktu dan informasi yang dibutuhkan', p: ['Cantumkan jam layanan dan perkiraan waktu balas sebagai kebiasaan, bukan jaminan mutlak. Jika waktu respons berubah ketika libur, arahkan ke pengumuman jadwal terbaru.', 'Untuk pertanyaan harga, beri tahu ukuran, lokasi, atau foto apa yang perlu disiapkan. Hindari meminta data sensitif yang tidak dibutuhkan untuk menjawab.'] },
@@ -113,7 +113,7 @@ const entries = [
     title: 'Kapan Website Usaha Perlu Diperbarui? Mulai dari Informasi yang Keliru',
     description: 'Kenali perubahan usaha, masalah di ponsel, tautan rusak, dan pertanyaan berulang sebagai alasan meninjau website.',
     intro: 'Website tidak harus dirombak setiap tahun. Namun informasi yang salah, layanan yang sudah berubah, atau halaman yang sulit digunakan dapat membuat pengunjung mengambil keputusan berdasarkan keadaan lama.',
-    image: { src: '/images/artikel/website-sepi.webp', alt: 'Pemilik usaha memeriksa website di laptop' },
+    image: { src: '/images/artikel/website-lambat.webp', alt: 'Tulisan loading dengan batang proses di dinding hitam' },
     sections: [
       { h: 'Perbarui fakta yang berubah lebih dahulu', p: ['Periksa harga, stok, jam buka, lokasi, nomor kontak, nama staf, dan cakupan layanan. Tandai informasi yang sudah tidak berlaku dan tentukan siapa yang akan membetulkannya.', 'Jika ada perubahan sementara, seperti tutup beberapa hari, tulis tanggal mulai dan berakhir agar pengumuman tidak tertinggal tanpa batas.'] },
       { h: 'Cari hambatan yang dialami pengunjung', p: ['Coba alur utama dari ponsel: temukan layanan, baca harga, dan kirim pertanyaan. Catat tombol yang tidak bekerja, teks yang sulit dibaca, serta bagian yang membuat orang mengulang langkah.', 'Periksa beberapa ukuran layar dan koneksi yang tidak terlalu cepat. Foto besar atau elemen yang menutupi tombol dapat menyulitkan calon pelanggan.'] },
@@ -127,7 +127,7 @@ const entries = [
     title: 'Kalender Konten Website Sebulan yang Bisa Dijalankan Tim Kecil',
     description: 'Susun jadwal konten berdasarkan pertanyaan pelanggan, kapasitas tim, dan tujuan halaman.',
     intro: 'Kalender konten tidak perlu penuh setiap hari. Untuk usaha kecil, jadwal yang realistis dan rutin ditinjau lebih berguna daripada daftar ide yang tidak sempat dikerjakan.',
-    image: { src: '/images/artikel/catatan-keuangan.webp', alt: 'Catatan jadwal konten bulanan usaha' },
+    image: { src: '/images/artikel/ikut-bazar.webp', alt: 'Visual pendukung untuk artikel Kalender Konten' },
     sections: [
       { h: 'Pilih tema dari percakapan nyata', p: ['Kumpulkan pertanyaan yang masuk lewat chat, telepon, bazar, dan kunjungan. Kelompokkan menjadi tema seperti cara memilih, proses pemesanan, perawatan, atau perbandingan layanan.', 'Satu pertanyaan yang sering berulang biasanya cukup untuk satu artikel singkat. Jangan memilih topik hanya karena ramai dibicarakan jika tidak berkaitan dengan pelanggan Anda.'] },
       { h: 'Beri setiap konten tujuan dan penanggung jawab', p: ['Tentukan apakah konten membantu menjelaskan produk, menjawab kebingungan, atau mengarahkan ke layanan. Catat penulis, bahan yang dibutuhkan, tanggal tinjau fakta, dan tanggal terbit.', 'Sisakan ruang untuk perubahan jadwal. Foto produk baru atau informasi harga yang belum pasti dapat membuat konten perlu ditunda.'] },
@@ -139,7 +139,7 @@ const entries = [
     title: 'Pertanyaan Calon Pelanggan Bisa Menjadi Ide Artikel Blog yang Berguna',
     description: 'Ubah pertanyaan berulang menjadi artikel informatif dengan jawaban, contoh, dan batas yang jelas.',
     intro: 'Artikel yang menjawab kebingungan nyata lebih dekat dengan kebutuhan pembaca daripada tulisan yang hanya mengejar kata kunci. Mulailah dari pertanyaan yang benar-benar sering Anda dengar.',
-    image: { src: '/images/artikel/balas-chat.webp', alt: 'Percakapan pelanggan menjadi catatan ide artikel' },
+    image: { src: '/images/artikel/komplain.webp', alt: 'Pelanggan berbicara dengan kasir di meja layanan' },
     sections: [
       { h: 'Catat kata-kata pelanggan, lalu kelompokkan', p: ['Simpan pertanyaan tanpa nama, nomor telepon, atau detail pribadi. Kelompokkan pertanyaan serupa meskipun pelanggan memakai kalimat berbeda.', 'Pilih topik yang cukup sering muncul atau berdampak pada keputusan penting. Pertanyaan yang hanya berlaku pada satu kasus mungkin lebih baik dijawab secara langsung.'] },
       { h: 'Tulis jawaban yang bisa dipakai pembaca', p: ['Jelaskan jawaban singkat di awal, kemudian tambahkan langkah, contoh, dan keadaan ketika jawabannya dapat berbeda. Bila biaya bergantung pada lokasi atau bahan, terangkan faktor tersebut.', 'Gunakan istilah yang dipakai pelanggan dan jelaskan istilah teknis seperlunya. Jangan mengubah pertanyaan umum menjadi janji bahwa semua orang pasti mendapat hasil sama.'] },
@@ -151,7 +151,7 @@ const entries = [
     title: 'Halaman Promo yang Jelas Menyebutkan Manfaat, Syarat, dan Batas Waktu',
     description: 'Rancang halaman promosi dengan penawaran, syarat, tanggal, ketersediaan, dan tindakan pembelian yang mudah dipahami.',
     intro: 'Pengunjung perlu memahami apa yang ditawarkan dan apakah mereka memenuhi syarat. Promo yang ramai visual tetapi menyembunyikan ketentuan penting sering memicu pertanyaan atau salah paham.',
-    image: { src: '/images/artikel/iklan-berbayar.webp', alt: 'Rancangan promosi usaha dengan informasi harga' },
+    image: { src: '/images/artikel/promo-usaha.webp', alt: 'Pemilik toko berdiri di dalam tokonya' },
     sections: [
       { h: 'Tulis penawaran dalam satu kalimat', p: ['Sebutkan produk atau layanan, manfaat atau potongan yang diberikan, dan siapa yang dapat menggunakannya. Jelaskan harga akhir bila ada biaya lain yang perlu diketahui.', 'Jangan memakai angka potongan yang tidak cocok dengan harga acuan sebenarnya. Jika ada kuota, tulis cara usaha menentukan dan memperbarui ketersediaannya.'] },
       { h: 'Letakkan ketentuan dekat penawaran', p: ['Cantumkan tanggal berlaku, minimum pembelian, wilayah, pilihan produk, batas penggunaan, serta apakah promo dapat digabungkan. Gunakan kalimat yang mudah dibaca di ponsel.', 'Jika syaratnya panjang, ringkas poin utama di halaman dan sediakan rincian tambahan yang mudah dibuka. Jangan mengandalkan catatan sangat kecil untuk ketentuan penting.'] },
@@ -163,7 +163,7 @@ const entries = [
     title: 'Mengumumkan Produk Baru di Website dengan Informasi yang Siap Dibeli',
     description: 'Susun pengumuman produk baru dengan foto, spesifikasi, stok, tanggal tersedia, dan jalur pemesanan.',
     intro: 'Pengumuman produk baru sebaiknya menjawab pertanyaan pembeli, bukan hanya memberi tahu bahwa ada sesuatu yang datang. Pastikan detail yang membuat orang bisa menilai produk sudah tersedia.',
-    image: { src: '/images/artikel/foto-produk.webp', alt: 'Produk baru sedang disiapkan untuk difoto' },
+    image: { src: '/images/artikel/titip-jual.webp', alt: 'Visual pendukung untuk artikel Produk Baru' },
     sections: [
       { h: 'Siapkan detail sebelum mengumumkan', p: ['Pastikan nama, ukuran, bahan, pilihan, harga, status stok, dan waktu pemrosesan sudah ditinjau. Jika sebagian detail belum pasti, tunggu atau jelaskan dengan terbuka apa yang masih disiapkan.', 'Foto perlu menunjukkan bentuk dan detail produk. Gunakan gambar asli bila memungkinkan dan beri label pada gambar contoh atau visual konsep.'] },
       { h: 'Jelaskan perubahan dari produk yang sudah ada', p: ['Jika produk merupakan varian baru, tunjukkan perbedaannya seperti ukuran, bahan, atau cara pakai. Ini membantu pelanggan memahami apakah mereka melihat barang yang benar-benar baru atau pilihan tambahan.', 'Berikan konteks penggunaan dengan contoh yang relevan, tanpa mengklaim manfaat yang belum diperiksa.'] },
@@ -175,7 +175,7 @@ const entries = [
     title: 'Mengubah Pertanyaan Pelanggan Menjadi Konten Tanpa Membuka Data Pribadi',
     description: 'Gunakan pola pertanyaan pelanggan untuk membuat panduan publik sambil menghapus identitas dan konteks sensitif.',
     intro: 'Pertanyaan pelanggan memberi petunjuk bagian mana yang belum jelas. Namun percakapan pribadi tidak boleh dipindahkan ke website begitu saja.',
-    image: { src: '/images/artikel/catatan-keuangan.webp', alt: 'Catatan pertanyaan umum untuk bahan konten' },
+    image: { src: '/images/artikel/bon-pelanggan.webp', alt: 'Visual pendukung untuk artikel Konten dari Pelanggan' },
     sections: [
       { h: 'Catat topik, bukan identitas orang', p: ['Simpan inti pertanyaan secara umum, lalu hapus nama, nomor, alamat, pesanan, atau detail lain yang dapat mengenali orang tersebut. Jangan mengunggah tangkapan layar chat sebagai bukti konten.', 'Jika cerita pelanggan diperlukan, minta izin yang jelas dan terpisah. Persetujuan untuk membeli atau memberi ulasan tidak otomatis berarti setuju ceritanya dipakai di materi lain.'] },
       { h: 'Jawab pola yang berulang', p: ['Perhatikan pertanyaan tentang harga, ukuran, syarat, waktu, dan cara memakai produk. Tulis jawaban berdasarkan informasi yang sudah dipastikan tim.', 'Bila jawabannya berbeda tiap pelanggan, jelaskan faktor pembeda. Contohnya, waktu pengerjaan dapat tergantung pada jumlah pesanan dan ketersediaan bahan.'] },
@@ -187,7 +187,7 @@ const entries = [
     title: 'Judul Halaman Website yang Jelas Membantu Pengunjung Cepat Memilih',
     description: 'Buat judul yang menyebut topik atau layanan secara spesifik, bukan slogan yang tidak memberi petunjuk.',
     intro: 'Judul seperti “Solusi Terbaik untuk Anda” tidak memberi tahu isi halaman. Judul yang jelas membantu pembaca memutuskan apakah halaman tersebut menjawab kebutuhannya.',
-    image: { src: '/images/artikel/website-instagram.webp', alt: 'Contoh halaman website dengan judul layanan' },
+    image: { src: '/images/artikel/daftar-harga.webp', alt: 'Ruang kafe dengan deretan meja dan kursi' },
     sections: [
       { h: 'Sebutkan isi halaman dengan bahasa pelanggan', p: ['Mulai dari nama produk, jasa, lokasi, atau kebutuhan yang dibahas. Tambahkan pembeda yang benar-benar penting, seperti ukuran khusus atau layanan konsultasi.', 'Hindari menumpuk kata kunci dan tanda seru. Judul tetap harus terdengar seperti kalimat yang membantu manusia, bukan daftar frasa pencarian.'] },
       { h: 'Jangan menjanjikan lebih dari isi', p: ['Jika judul menyebut panduan lengkap, pastikan halaman memang mencakup langkah utama dan batasnya. Jika hanya memperkenalkan layanan, pilih kata yang tidak memberi kesan semua pertanyaan sudah dijawab.', 'Pisahkan judul halaman dari slogan. Slogan bisa memberi karakter, sedangkan judul menjelaskan apa yang akan ditemukan pembaca.'] },
@@ -199,7 +199,7 @@ const entries = [
     title: 'Cerita Proses Pembuatan Produk yang Menambah Konteks, Bukan Klaim Kosong',
     description: 'Ceritakan tahapan produksi, bahan, peran pembuat, dan variasi produk berdasarkan keterangan yang dapat diperiksa.',
     intro: 'Cerita proses dapat membuat produk lebih mudah dipahami, terutama jika ada tahapan atau variasi yang tidak terlihat pada foto. Cerita yang baik berangkat dari proses sungguhan.',
-    image: { src: '/images/artikel/kemasan.webp', alt: 'Tahapan pengerjaan produk kriya' },
+    image: { src: '/images/artikel/rawat-peralatan.webp', alt: 'Visual pendukung untuk artikel Cerita Proses Produk' },
     sections: [
       { h: 'Amati urutan kerja yang sebenarnya', p: ['Catat bahan masuk, tahapan pengerjaan, pemeriksaan, dan pengemasan. Tanyakan kepada pembuat bagian mana yang paling penting dan apa yang biasanya membuat hasil berbeda.', 'Jangan menyebut proses sebagai buatan tangan, lokal, atau minim limbah tanpa memastikan setiap klaim berlaku pada produk yang ditampilkan.'] },
       { h: 'Pilih detail yang membantu pembeli', p: ['Terangkan waktu pengerjaan, bahan, variasi, dan cara perawatan. Foto dapat menunjukkan detail seperti sambungan atau pola yang sulit dijelaskan dalam kalimat.', 'Jika sebagian langkah dilakukan mesin atau mitra, jelaskan perannya dengan wajar. Cerita tidak perlu menghilangkan kontribusi pihak lain agar terdengar menarik.'] },
@@ -211,7 +211,7 @@ const entries = [
     title: 'Menghubungkan Artikel Blog ke Halaman Layanan dengan Alur yang Wajar',
     description: 'Pilih tautan internal yang relevan supaya artikel memberi jalan lanjut tanpa terasa memaksa.',
     intro: 'Artikel informatif dapat membantu pembaca memahami suatu masalah. Setelah itu, tautan menuju halaman layanan yang memang berhubungan bisa memberi pilihan langkah selanjutnya.',
-    image: { src: '/images/artikel/website-instagram.webp', alt: 'Artikel website terhubung ke informasi layanan usaha' },
+    image: { src: '/images/artikel/sampul-google.webp', alt: 'Seseorang mengetik di laptop dengan halaman pencarian Google terbuka' },
     sections: [
       { h: 'Tautkan hanya ketika pembaca akan terbantu', p: ['Pilih halaman produk, layanan, atau kontak yang menjawab kebutuhan berikutnya dari topik artikel. Tautan yang tidak berkaitan mengganggu alur dan membuat pembaca sulit mempercayai rekomendasi.', 'Gunakan teks tautan yang menjelaskan tujuan, misalnya “lihat pilihan ukuran” alih-alih “klik di sini”.'] },
       { h: 'Jaga batas antara edukasi dan promosi', p: ['Berikan jawaban artikel sebelum mengajak pembaca melihat layanan. Jangan menahan informasi dasar agar orang harus menghubungi usaha.', 'Jika produk Anda bukan satu-satunya solusi, tulis batasnya. Pembaca akan lebih mudah memilih dengan informasi yang seimbang.'] },
@@ -223,7 +223,7 @@ const entries = [
     title: 'Halaman Kampanye Musiman yang Tetap Berguna Setelah Promo Selesai',
     description: 'Siapkan halaman kampanye dengan tanggal, stok, persyaratan, jalur pemesanan, dan rencana setelah periode promo.',
     intro: 'Kampanye musiman biasanya memiliki waktu singkat dan permintaan yang berubah. Halaman yang disiapkan lebih awal membantu tim memeriksa informasi sebelum promosi dibagikan.',
-    image: { src: '/images/artikel/akhir-tahun.webp', alt: 'Perencanaan promosi musiman usaha' },
+    image: { src: '/images/artikel/giveaway.webp', alt: 'Kotak hadiah berbungkus kertas cokelat dengan pita merah muda' },
     sections: [
       { h: 'Susun informasi sebelum kampanye dimulai', p: ['Pastikan produk, harga, jumlah, pilihan pengiriman, dan tanggal pemesanan sudah sesuai kemampuan stok dan tim. Tetapkan siapa yang berwenang memperbarui halaman.', 'Sertakan batas waktu secara spesifik dan gunakan zona waktu bila melayani pembeli dari berbagai wilayah. Jangan menjanjikan pengiriman tiba pada tanggal tertentu jika bergantung pada kurir.'] },
       { h: 'Buat jalur pesan yang tidak membingungkan', p: ['Tombol utama harus menuju formulir atau chat yang dapat menangani pesanan kampanye. Sertakan nama paket atau kode promo otomatis jika membantu tim mengenali permintaan.', 'Bila stok habis, ubah status dengan segera dan tawarkan opsi yang benar-benar tersedia. Jangan membiarkan tombol menerima pesanan untuk barang yang tidak dapat dipenuhi.'] },
@@ -235,7 +235,7 @@ const entries = [
     title: 'Artikel Lama Perlu Diperbarui saat Fakta dan Cara Kerja Usaha Berubah',
     description: 'Tinjau tanggal, harga, tautan, kebijakan, dan contoh pada artikel lama sebelum membagikannya kembali.',
     intro: 'Artikel lama masih dapat bermanfaat, tetapi informasi yang berubah dapat membuat pembaca salah mengambil langkah. Pemeriksaan berkala membantu menjaga konten tetap bertanggung jawab.',
-    image: { src: '/images/artikel/website-sepi.webp', alt: 'Pemilik usaha meninjau kembali artikel di website' },
+    image: { src: '/images/artikel/teknologi-dunia.webp', alt: 'Robot humanoid berwarna putih' },
     sections: [
       { h: 'Mulai dari informasi yang mudah kedaluwarsa', p: ['Periksa harga, kontak, jam, tautan, kebijakan, nama produk, dan angka yang disebut dalam artikel. Jika tulisan membahas berita, pastikan tanggal dan konteksnya masih tepat.', 'Bedakan koreksi fakta dari tambahan baru. Jika perubahan besar mengubah kesimpulan artikel, tulis catatan pembaruan atau susun ulang bagian tersebut.'] },
       { h: 'Periksa sumber dan contoh', p: ['Buka kembali rujukan, pastikan tautan hidup, dan periksa apakah sumber memang mendukung kalimat yang dikutip. Hapus pernyataan yang tidak dapat dikonfirmasi.', 'Contoh fiktif harus tetap diberi label contoh. Jangan mengganti nama saja pada cerita pelanggan nyata tanpa izin.'] },
@@ -249,7 +249,7 @@ const entries = [
     title: 'Checklist Sebelum Mengubah Konten Website Usaha',
     description: 'Periksa fakta, tautan, tampilan ponsel, persetujuan, dan langkah pemesanan sebelum menerbitkan perubahan.',
     intro: 'Perubahan kecil pada website dapat memengaruhi banyak halaman. Checklist singkat membantu tim menangkap kesalahan sebelum pengunjung menemukannya.',
-    image: { src: '/images/artikel/catatan-keuangan.webp', alt: 'Daftar periksa untuk pembaruan website' },
+    image: { src: '/images/artikel/listrik-padam.webp', alt: 'Visual pendukung untuk artikel Checklist Konten' },
     sections: [
       { h: 'Cocokkan isi dengan kondisi usaha', p: ['Periksa nama produk, harga, stok, wilayah, kontak, dan waktu layanan. Pastikan orang yang memberi informasi terbaru memang bertanggung jawab atas fakta tersebut.', 'Jika perubahan menyangkut kebijakan, minta pihak yang menjalankan proses memeriksa apakah janji di halaman dapat dipenuhi.'] },
       { h: 'Uji jalur yang akan digunakan pembaca', p: ['Klik tombol, kirim formulir percobaan, buka tautan, dan pastikan pesan masuk ke kanal yang benar. Coba juga tautan telepon dan peta dari ponsel.', 'Periksa judul, teks alternatif gambar, dan keterbacaan. Foto yang berganti mungkin membuat keterangan lama tidak lagi sesuai.'] },
@@ -261,7 +261,7 @@ const entries = [
     title: 'Materi yang Perlu Disiapkan Sebelum Meminta Desainer Membuat Website',
     description: 'Siapkan tujuan, audiens, layanan, foto, kontak, contoh, dan orang yang memberi persetujuan sebelum proyek dimulai.',
     intro: 'Desainer dapat menyusun tampilan, tetapi informasi usaha tetap perlu datang dari pemiliknya. Persiapan awal membantu percakapan fokus pada kebutuhan, bukan mencari bahan satu per satu.',
-    image: { src: '/images/artikel/rapat-singkat.webp', alt: 'Pemilik usaha menyiapkan bahan untuk proyek website' },
+    image: { src: '/images/artikel/nib-usaha.webp', alt: 'Visual pendukung untuk artikel Materi untuk Desainer' },
     sections: [
       { h: 'Tentukan tujuan utama dan pengunjung', p: ['Tulis tindakan yang diharapkan, seperti melihat katalog, meminta penawaran, atau membuat janji. Gambarkan siapa yang biasanya membutuhkan layanan dan pertanyaan apa yang mereka ajukan.', 'Jika ada beberapa tujuan, urutkan prioritasnya. Ini membantu tim menyepakati bagian yang harus paling mudah ditemukan.'] },
       { h: 'Kumpulkan bahan yang benar-benar dimiliki', p: ['Siapkan logo, foto produk, deskripsi, harga atau kisarannya, alamat, jam, dan kontak. Tandai mana yang masih perlu dibuat atau diperiksa.', 'Pastikan foto dan tulisan boleh digunakan. Beri tahu sumber bahan serta orang yang perlu memberi persetujuan sebelum publikasi.'] },
@@ -273,7 +273,7 @@ const entries = [
     title: 'Tentukan Penanggung Jawab agar Isi Website Tidak Terlantar',
     description: 'Bagi tugas penulis, pemeriksa fakta, pemberi persetujuan, dan pengelola akses dengan jelas.',
     intro: 'Website dapat berisi informasi lama ketika setiap orang mengira orang lain akan memperbaruinya. Pembagian tanggung jawab tidak harus rumit, tetapi perlu diketahui seluruh tim.',
-    image: { src: '/images/artikel/rapat-singkat.webp', alt: 'Tim usaha membagi tugas pembaruan website' },
+    image: { src: '/images/artikel/karyawan-keluar.webp', alt: 'Visual pendukung untuk artikel Tanggung Jawab Konten' },
     sections: [
       { h: 'Pisahkan tugas membuat dan memastikan fakta', p: ['Satu orang dapat menulis, sementara pemilik layanan memeriksa harga, jadwal, dan batas kerja. Orang yang mengenal produk perlu meninjau spesifikasi sebelum diterbitkan.', 'Untuk tim kecil, satu orang boleh memegang beberapa peran. Yang penting tiap jenis informasi punya orang yang dapat dimintai kepastian.'] },
       { h: 'Tentukan siapa yang boleh menerbitkan', p: ['Batasi akun editor sesuai kebutuhan dan gunakan akun masing-masing jika sistem mendukungnya. Hindari berbagi satu kata sandi di banyak percakapan.', 'Tetapkan cara meminta perubahan, misalnya formulir internal atau catatan bersama. Cantumkan halaman, teks sekarang, perubahan yang diinginkan, dan alasan.'] },
@@ -285,7 +285,7 @@ const entries = [
     title: 'Catat Pesanan dari Website agar Permintaan Tidak Hilang di Banyak Kanal',
     description: 'Gunakan satu catatan kerja untuk status pesanan, tanggal, tindak lanjut, dan informasi minimum yang dibutuhkan.',
     intro: 'Pesanan dapat masuk dari formulir, WhatsApp, media sosial, dan telepon. Tanpa cara mencatat yang konsisten, tim mudah melewatkan balasan atau mengerjakan permintaan yang sama dua kali.',
-    image: { src: '/images/artikel/catatan-keuangan.webp', alt: 'Buku pencatatan status pesanan pelanggan' },
+    image: { src: '/images/artikel/pesanan-whatsapp.webp', alt: 'Seporsi nasi dengan lauk di atas piring' },
     sections: [
       { h: 'Catat inti yang diperlukan untuk menindaklanjuti', p: ['Gunakan nomor atau kode pesanan, produk atau layanan, tanggal masuk, status, dan kanal komunikasi. Ambil hanya data pelanggan yang memang dibutuhkan untuk prosesnya.', 'Jangan menyimpan kata sandi pembayaran, kode OTP, atau data sensitif dalam tabel pesanan. Catatan operasional tidak perlu memuat semua isi percakapan.'] },
       { h: 'Gunakan status yang dipahami seluruh tim', p: ['Contoh status sederhana: baru, menunggu detail, disetujui, diproses, dikirim, dan selesai. Tambahkan penanggung jawab serta waktu tindak lanjut.', 'Buat aturan kapan status dipindah. Jika tiap orang memakai arti berbeda, laporan akan sulit membantu pekerjaan.'] },
@@ -297,7 +297,7 @@ const entries = [
     title: 'Samakan Nama Produk dan Layanan di Website, Katalog, dan Chat',
     description: 'Buat daftar nama resmi dan padanan istilah agar pelanggan serta tim tidak bingung saat memesan.',
     intro: 'Satu layanan kadang disebut dengan tiga nama berbeda di katalog, media sosial, dan percakapan. Perbedaan itu bisa membuat pelanggan mengira ada paket atau produk yang berbeda.',
-    image: { src: '/images/artikel/deskripsi-produk.webp', alt: 'Daftar nama produk dan detail katalog' },
+    image: { src: '/images/artikel/stok-barang.webp', alt: 'Barang tersusun di rak untuk pencatatan stok' },
     sections: [
       { h: 'Buat daftar nama yang menjadi acuan', p: ['Catat nama resmi, variasi, kode internal bila perlu, serta deskripsi singkat. Tandai nama lama yang sudah tidak digunakan agar tidak muncul lagi di materi baru.', 'Gunakan bahasa yang mudah dipahami pelanggan untuk nama publik. Istilah internal dapat tetap disimpan pada sistem kerja tim.'] },
       { h: 'Selaraskan halaman yang paling sering dibuka', p: ['Mulai dari katalog, halaman layanan, formulir, pesan otomatis, dan daftar harga. Periksa apakah nama serta spesifikasi merujuk pada barang atau paket yang sama.', 'Jika ada nama lama yang masih dipakai pelanggan, tambahkan penjelasan singkat pada masa transisi agar mereka mengenali padanannya.'] },
@@ -309,7 +309,7 @@ const entries = [
     title: 'Cara Mengelola Permintaan Perubahan Konten Website dengan Rapi',
     description: 'Kumpulkan permintaan, nilai urgensi dan dampak, lalu catat persetujuan serta hasil pemeriksaan.',
     intro: 'Perubahan website bisa datang dari banyak orang dan lewat percakapan yang berbeda. Satu daftar permintaan membantu tim melihat mana yang mendesak dan mana yang masih perlu informasi.',
-    image: { src: '/images/artikel/rapat-singkat.webp', alt: 'Tim meninjau daftar perubahan website' },
+    image: { src: '/images/artikel/pindah-lokasi.webp', alt: 'Ilustrasi pin peta untuk pembaruan lokasi toko' },
     sections: [
       { h: 'Minta detail yang bisa ditindaklanjuti', p: ['Catat halaman, bagian yang berubah, teks atau aset pengganti, alasan, waktu dibutuhkan, dan siapa yang menyetujui fakta. Permintaan “tolong rapikan” perlu ditanya lagi sebelum dikerjakan.', 'Jika perubahan berkaitan dengan harga atau kebijakan, minta sumber informasi yang terbaru. Jangan menebak dari percakapan yang sudah lama.'] },
       { h: 'Urutkan berdasarkan dampak', p: ['Perbaiki nomor kontak yang salah atau jadwal yang sudah berubah lebih dahulu. Perubahan gaya visual bisa dijadwalkan setelah informasi penting akurat.', 'Periksa apakah permintaan memengaruhi halaman lain, formulir, atau pesan otomatis. Satu perubahan nama paket mungkin perlu diperbarui di beberapa tempat.'] },
@@ -321,7 +321,7 @@ const entries = [
     title: 'Membuat FAQ dari Pertanyaan yang Berulang di Chat Pelanggan',
     description: 'Kelompokkan pertanyaan, tulis jawaban yang akurat, dan perbarui FAQ saat proses usaha berubah.',
     intro: 'FAQ yang baik mengurangi pencarian jawaban berulang karena isinya berasal dari kebingungan pelanggan yang nyata. Tidak semua chat harus menjadi FAQ; pilih pertanyaan yang berlaku untuk banyak orang.',
-    image: { src: '/images/artikel/balas-chat.webp', alt: 'Percakapan pelanggan yang menjadi bahan FAQ' },
+    image: { src: '/images/artikel/aturan-retur.webp', alt: 'Visual pendukung untuk artikel Pertanyaan Umum' },
     sections: [
       { h: 'Cari pertanyaan yang sering muncul', p: ['Tinjau chat dan catatan staf secara berkala. Simpan topiknya tanpa nama, nomor, atau isi percakapan yang dapat mengidentifikasi pelanggan.', 'Gabungkan pertanyaan dengan maksud serupa, seperti cara pesan dan pilihan pembayaran. Urutkan dari yang paling sering menghambat keputusan.'] },
       { h: 'Jawab langsung dan sebutkan pengecualian', p: ['Mulai dengan jawaban inti, lalu tambahkan syarat, langkah, atau batas waktu. Hindari jawaban panjang yang baru menyebut inti di akhir.', 'Jika jawabannya bergantung pada produk atau lokasi, tulis kondisi tersebut dan berikan jalur untuk mendapatkan kepastian. Jangan menyamaratakan pengecualian.'] },
@@ -333,7 +333,7 @@ const entries = [
     title: 'Langkah Dasar Memeriksa Tautan Website yang Sudah Tidak Berfungsi',
     description: 'Periksa tautan penting, rute formulir, tombol telepon, peta, dan tujuan internal secara berkala.',
     intro: 'Tautan rusak dapat membuat pengunjung berhenti tepat sebelum menghubungi atau membeli. Pemeriksaan manual pada jalur penting dapat menangkap banyak masalah sederhana.',
-    image: { src: '/images/artikel/website-sepi.webp', alt: 'Pemilik usaha memeriksa tautan di website' },
+    image: { src: '/images/artikel/wifi-lemot.webp', alt: 'Visual pendukung untuk artikel Tautan Website' },
     sections: [
       { h: 'Mulai dari jalur yang menghasilkan tindakan', p: ['Buka tombol pesan, formulir kontak, nomor telepon, peta, dan tautan katalog. Kirim percobaan ke formulir untuk memastikan pesannya benar-benar sampai.', 'Pastikan tautan eksternal menuju halaman yang tepat dan tidak meminta pengunjung masuk ke akun pribadi yang tidak dapat mereka akses.'] },
       { h: 'Periksa halaman penting dari dua perangkat', p: ['Tautan yang bekerja di desktop bisa tertutup elemen lain pada ponsel. Coba menu, tombol, dan tautan di layar kecil serta beberapa browser yang umum dipakai pelanggan.', 'Jangan hanya melihat ikon tautan. Pastikan labelnya menjelaskan tujuan dan keadaan setelah diklik tidak mengejutkan.'] },
@@ -345,7 +345,7 @@ const entries = [
     title: 'Arsip Logo dan Foto Usaha agar Materi Website Tidak Tertukar',
     description: 'Susun file berdasarkan jenis, tanggal, hak penggunaan, dan versi agar tim menemukan aset yang benar.',
     intro: 'Logo dan foto yang tersebar di ponsel, chat, dan laptop mudah tertukar. Arsip sederhana mengurangi risiko memakai versi lama atau foto yang belum mendapat izin.',
-    image: { src: '/images/artikel/backup-hp.webp', alt: 'Laptop dan ponsel untuk merapikan arsip foto usaha' },
+    image: { src: '/images/artikel/memori-hp.webp', alt: 'Visual pendukung untuk artikel Arsip Aset Usaha' },
     sections: [
       { h: 'Buat folder dan nama file yang konsisten', p: ['Pisahkan logo, produk, tim, lokasi, dan materi kampanye. Gunakan nama yang menjelaskan isi serta tanggal bila membantu pencarian.', 'Simpan versi master logo dan salinan untuk publikasi secara terpisah. Hindari mengedit satu-satunya file sumber.'] },
       { h: 'Catat izin dan konteks foto', p: ['Tulis siapa yang memotret, siapa yang terlihat, kapan foto boleh digunakan, dan kanal yang disepakati. Simpan izin bersama arsip tanpa membuka akses untuk orang yang tidak memerlukannya.', 'Tandai foto produk yang sudah tidak dijual atau yang spesifikasinya berubah. Ini mencegah gambar lama dipakai kembali tanpa sadar.'] },
@@ -357,7 +357,7 @@ const entries = [
     title: 'Uji Formulir Website sebelum Perubahan Dipublikasikan',
     description: 'Cek kolom, pesan kesalahan, notifikasi, privasi, dan penerimaan formulir dari ponsel.',
     intro: 'Formulir yang terlihat rapi belum tentu mengirim pesan. Uji seluruh alurnya sebelum membagikan halaman agar permintaan pelanggan tidak berhenti di tengah jalan.',
-    image: { src: '/images/artikel/website-sepi.webp', alt: 'Formulir kontak website yang sedang diuji' },
+    image: { src: '/images/artikel/qris-usaha.webp', alt: 'Ponsel memindai kode QR' },
     sections: [
       { h: 'Coba data yang valid dan tidak lengkap', p: ['Isi formulir seperti pelanggan biasa lalu kirim. Periksa apakah kolom wajib, format email, dan nomor telepon memberi petunjuk yang jelas ketika ada kesalahan.', 'Coba juga kondisi kosong atau pilihan yang tidak lengkap. Pesan kesalahan sebaiknya menunjukkan bagian yang perlu diperbaiki tanpa menghapus semua jawaban.'] },
       { h: 'Pastikan notifikasi masuk ke tujuan yang benar', p: ['Periksa inbox, folder spam, atau dasbor penerima setelah formulir dikirim. Pastikan alamat email atau nomor tujuan masih aktif dan ada orang yang memeriksanya.', 'Tampilkan pesan berhasil setelah data benar-benar diterima. Jangan memberi kesan formulir terkirim jika layanan sedang gagal.'] },
@@ -371,7 +371,7 @@ const entries = [
     title: 'Tentukan Satu Tujuan Utama agar Website Usaha Lebih Terarah',
     description: 'Pilih tindakan utama pengunjung dan susun halaman untuk mendukung tujuan tersebut.',
     intro: 'Website dapat mengenalkan usaha, menampilkan katalog, menerima permintaan penawaran, dan memberi dukungan. Namun pengunjung perlu melihat langkah utama yang paling relevan dengan kebutuhan bisnis saat ini.',
-    image: { src: '/images/artikel/website-instagram.webp', alt: 'Website usaha dengan ajakan bertindak yang jelas' },
+    image: { src: '/images/artikel/toko-sepi.webp', alt: 'Visual pendukung untuk artikel Tujuan Website' },
     sections: [
       { h: 'Pilih tindakan yang ingin dipermudah', p: ['Tentukan apakah tujuan utamanya melihat produk, menghubungi tim, membuat janji, atau memahami layanan. Pilih berdasarkan cara usaha melayani pelanggan, bukan sekadar meniru situs lain.', 'Tujuan utama dapat disertai tindakan sekunder, tetapi jangan membuat semua tombol terlihat sama penting.'] },
       { h: 'Bangun halaman dari kebutuhan pengunjung', p: ['Tuliskan informasi yang perlu dibaca sebelum tindakan itu: manfaat, harga atau faktor biaya, wilayah, proses, dan pertanyaan umum.', 'Letakkan tombol di dekat informasi yang mendukung keputusan. Hindari tombol yang menjanjikan hasil berbeda dari proses usaha sebenarnya.'] },
@@ -383,7 +383,7 @@ const entries = [
     title: 'Memilih Halaman Website Berdasarkan Pertanyaan Pelanggan',
     description: 'Gunakan pertanyaan, layanan, dan langkah transaksi untuk menentukan halaman yang benar-benar perlu dibuat.',
     intro: 'Jumlah halaman yang tepat bukan angka tetap. Struktur mengikuti apa yang perlu diketahui pelanggan dan apakah tiap layanan membutuhkan penjelasan yang berbeda.',
-    image: { src: '/images/artikel/website-instagram.webp', alt: 'Susunan halaman website berdasarkan kebutuhan pengunjung' },
+    image: { src: '/images/artikel/instagram.webp', alt: 'Visual pendukung untuk artikel Struktur Website' },
     sections: [
       { h: 'Daftar pertanyaan sebelum membuat menu', p: ['Kumpulkan pertanyaan tentang pilihan, harga, lokasi, waktu, dan cara pemesanan. Kelompokkan menjadi topik yang bisa dijawab bersama.', 'Jika satu layanan punya proses, audiens, atau syarat yang berbeda, halaman tersendiri mungkin lebih mudah dipakai. Jika informasinya sangat singkat, bagian pada satu halaman mungkin cukup.'] },
       { h: 'Beri setiap halaman satu pekerjaan', p: ['Tulis siapa yang membaca dan informasi apa yang harus mereka temukan. Hindari halaman yang hanya mengulang isi halaman lain dengan judul berbeda.', 'Susun menu dengan kata yang dimengerti pembeli. Istilah internal tim belum tentu cocok menjadi label navigasi.'] },
@@ -395,7 +395,7 @@ const entries = [
     title: 'Menghubungkan Website dengan Kanal Penjualan yang Sudah Dipakai',
     description: 'Tentukan peran website, marketplace, chat, dan media sosial supaya pelanggan tidak menemukan informasi berbeda.',
     intro: 'Website tidak harus mengganti semua kanal. Ia dapat menjadi tempat informasi utama, sementara pelanggan tetap memilih membeli lewat marketplace atau bertanya lewat chat.',
-    image: { src: '/images/artikel/website-instagram.webp', alt: 'Website dan kanal penjualan usaha pada perangkat digital' },
+    image: { src: '/images/artikel/reseller-usaha.webp', alt: 'Ilustrasi jaringan kemitraan reseller dan dropshipper' },
     sections: [
       { h: 'Tentukan sumber informasi yang menjadi acuan', p: ['Pilih tempat untuk memastikan harga, stok, jam, dan kebijakan terbaru. Tetapkan siapa yang memperbarui tiap kanal setelah ada perubahan.', 'Jika stok berbeda karena kanal memakai sistem terpisah, jelaskan bahwa ketersediaan perlu dikonfirmasi. Jangan menampilkan jumlah yang tidak dapat dipercaya.'] },
       { h: 'Buat perpindahan kanal terasa mulus', p: ['Tautkan tombol menuju profil toko yang benar atau chat resmi. Sertakan nama produk dan variasi pada pesan awal bila memungkinkan.', 'Jelaskan apa yang terjadi setelah pengunjung berpindah, termasuk apakah pembayaran berlangsung di platform lain dan siapa yang menangani dukungan.'] },
@@ -407,7 +407,7 @@ const entries = [
     title: 'Periksa Apakah Halaman Layanan Menjelaskan Manfaat dan Batas Pekerjaan',
     description: 'Tinjau kebutuhan pelanggan, hasil, cakupan, proses, waktu, biaya, dan langkah berikutnya di halaman layanan.',
     intro: 'Nama layanan saja belum cukup untuk membantu calon klien memutuskan. Mereka perlu tahu hasil yang ditawarkan, pekerjaan yang termasuk, dan hal yang perlu dibicarakan lebih lanjut.',
-    image: { src: '/images/artikel/biaya-website.webp', alt: 'Catatan cakupan layanan dan perkiraan biaya' },
+    image: { src: '/images/artikel/harga-9900.webp', alt: 'Deretan kain batik berwarna yang dipajang' },
     sections: [
       { h: 'Jelaskan kebutuhan yang dilayani', p: ['Mulai dari situasi pelanggan yang biasanya memakai layanan, lalu jelaskan hasil yang dapat Anda kerjakan. Jangan mengklaim layanan cocok untuk semua orang.', 'Gunakan contoh yang benar-benar mewakili pekerjaan Anda. Jika contoh bersifat simulasi, beri label agar tidak disangka proyek klien.'] },
       { h: 'Tuliskan ruang lingkup dan proses', p: ['Sebutkan apa yang termasuk, apa yang perlu disediakan klien, berapa tahapan utama, dan kapan perubahan dapat mengubah biaya atau jadwal.', 'Bila hasil bergantung pada kondisi awal atau keputusan klien, jelaskan faktor tersebut. Ini memberi gambaran realistis sebelum penawaran dibuat.'] },
@@ -419,7 +419,7 @@ const entries = [
     title: 'Mengetahui Halaman Website yang Sering Dikunjungi dan Apa Artinya',
     description: 'Gunakan analitik dasar bersama konteks pertanyaan pelanggan agar angka kunjungan tidak disalahartikan.',
     intro: 'Angka kunjungan dapat menunjukkan halaman yang menarik perhatian, tetapi tidak menjelaskan sendiri apakah pengunjung menemukan jawaban atau melakukan tindakan yang diharapkan.',
-    image: { src: '/images/artikel/website-sepi.webp', alt: 'Dasbor analitik website di layar komputer' },
+    image: { src: '/images/artikel/iklan-berbayar.webp', alt: 'Grafik sederhana untuk mencatat hasil promosi usaha' },
     sections: [
       { h: 'Tentukan pertanyaan yang ingin dijawab', p: ['Misalnya, apakah halaman katalog sering dibuka, atau apakah pengunjung memakai tombol kontak. Pilih metrik sederhana yang berkaitan dengan pertanyaan itu.', 'Pastikan pencatatan analitik sudah dipasang dan bekerja sesuai tujuan. Jangan mengumpulkan data lebih banyak dari yang diperlukan untuk mengevaluasi halaman.'] },
       { h: 'Bandingkan angka dengan kondisi bisnis', p: ['Lihat periode yang sebanding dan catat kampanye, musim, atau perubahan konten. Lonjakan kunjungan bisa berasal dari promosi, tautan yang dibagikan, atau kunjungan yang tidak relevan.', 'Periksa apakah halaman yang ramai juga menghasilkan pertanyaan yang sesuai. Jumlah kunjungan tinggi saja tidak membuktikan penjualan atau kepuasan.'] },
@@ -431,7 +431,7 @@ const entries = [
     title: 'Pilih Ajakan Bertindak yang Cocok dengan Isi Setiap Halaman',
     description: 'Sesuaikan tombol utama dengan kesiapan pengunjung dan pastikan janji tombol sesuai tujuan tautan.',
     intro: 'Tombol “Beli Sekarang” tidak cocok di setiap halaman. Pengunjung yang baru mengenal layanan mungkin memerlukan penjelasan, sementara pelanggan katalog mungkin sudah siap memilih produk.',
-    image: { src: '/images/artikel/website-instagram.webp', alt: 'Tombol tindakan utama pada halaman website' },
+    image: { src: '/images/artikel/pesan-antar.webp', alt: 'Pengendara motor membawa keranjang barang di jalan kota' },
     sections: [
       { h: 'Cocokkan tombol dengan niat pembaca', p: ['Halaman produk dapat mengajak memilih variasi atau bertanya stok. Halaman layanan dapat menawarkan konsultasi atau formulir kebutuhan.', 'Tombol yang lebih ringan tetap perlu jelas. “Pelajari pilihan” harus membawa pembaca ke informasi pilihan, bukan langsung ke halaman pembayaran.'] },
       { h: 'Gunakan satu tindakan utama yang terlihat', p: ['Terlalu banyak tombol dengan bobot sama membuat pengunjung bingung. Pilih tindakan utama dan letakkan pilihan lain sebagai tautan sekunder.', 'Tuliskan apa yang terjadi setelah diklik, misalnya membuka chat atau mengirim formulir. Hindari kalimat yang menjanjikan waktu respons yang tidak selalu bisa dipenuhi.'] },
@@ -443,7 +443,7 @@ const entries = [
     title: 'Kapan Usaha Perlu Menambah Halaman Baru di Website?',
     description: 'Buat halaman tambahan saat ada kebutuhan pembaca berbeda dan informasi yang cukup untuk menjawabnya.',
     intro: 'Menu panjang bukan tanda website lebih matang. Halaman baru berguna ketika ada kelompok informasi yang memiliki tujuan dan kebutuhan pembaca tersendiri.',
-    image: { src: '/images/artikel/website-instagram.webp', alt: 'Peta struktur halaman website usaha' },
+    image: { src: '/images/artikel/pesaing-baru.webp', alt: 'Visual pendukung untuk artikel Tambah Halaman' },
     sections: [
       { h: 'Cari pola pertanyaan yang belum tertampung', p: ['Tinjau pertanyaan pelanggan, permintaan pencarian, dan percakapan penjualan. Jika satu topik berulang tetapi tersebar di banyak halaman, pertimbangkan halaman khusus.', 'Pastikan topiknya cukup penting dan bukan variasi kata dari informasi yang sudah tersedia. Halaman duplikat bisa menambah beban perawatan tanpa membantu pembaca.'] },
       { h: 'Pastikan ada materi yang benar-benar berbeda', p: ['Halaman baru perlu contoh, proses, syarat, atau informasi spesifik. Jangan hanya mengganti nama kota atau layanan pada paragraf yang sama.', 'Tentukan tindakan yang diharapkan pembaca halaman itu. Jika tidak ada jawaban atau langkah yang berbeda, bagian tambahan mungkin sudah cukup.'] },
@@ -455,7 +455,7 @@ const entries = [
     title: 'Menyusun Prioritas Website saat Anggaran Usaha Terbatas',
     description: 'Dahulukan akurasi informasi, jalur kontak, halaman inti, dan perbaikan yang menghambat pelanggan.',
     intro: 'Anggaran terbatas membuat usaha perlu memilih pekerjaan yang paling penting. Mulailah dari hambatan yang nyata bagi pelanggan dan risiko informasi keliru.',
-    image: { src: '/images/artikel/biaya-website.webp', alt: 'Catatan prioritas dan biaya pengembangan website' },
+    image: { src: '/images/artikel/uang-usaha-pribadi.webp', alt: 'Visual pendukung untuk artikel Prioritas Website' },
     sections: [
       { h: 'Perbaiki dasar yang memengaruhi keputusan', p: ['Pastikan nama, harga, layanan, kontak, jam, dan tautan pemesanan akurat. Perbaikan ini sering lebih mendesak daripada menambah animasi atau halaman yang belum dibutuhkan.', 'Tanyakan kepada pelanggan baru di bagian mana mereka sempat ragu. Gabungkan jawaban dengan masalah yang dilaporkan tim.'] },
       { h: 'Bagi pekerjaan menjadi tahap kecil', p: ['Susun daftar menjadi kebutuhan segera, peningkatan berikutnya, dan gagasan nanti. Minta perkiraan biaya serta hasil yang akan diterima untuk setiap tahap.', 'Hindari memilih hanya berdasarkan harga terendah. Pertimbangkan cakupan, bahan yang perlu disiapkan, waktu, perawatan, serta biaya berulang.'] },
@@ -467,7 +467,7 @@ const entries = [
     title: 'Gunakan Masukan Pelanggan untuk Memperbaiki Website dengan Terarah',
     description: 'Kumpulkan hambatan yang spesifik, cari pola, dan uji perubahan tanpa menganggap satu komentar mewakili semua pelanggan.',
     intro: 'Masukan pelanggan dapat menunjukkan hal yang sulit ditemukan oleh pemilik usaha sendiri. Namun satu komentar belum tentu mewakili semua pengunjung, jadi cari pola sebelum membuat perubahan besar.',
-    image: { src: '/images/artikel/balas-chat.webp', alt: 'Pemilik usaha membaca masukan pelanggan tentang website' },
+    image: { src: '/images/artikel/ulasan-bintang-satu.webp', alt: 'Visual pendukung untuk artikel Masukan Pelanggan' },
     sections: [
       { h: 'Tanyakan pengalaman yang konkret', p: ['Minta pelanggan menceritakan bagian mana yang mereka cari, apa yang membuat mereka berhenti, dan langkah apa yang akhirnya dilakukan. Pertanyaan spesifik menghasilkan masukan yang bisa ditindaklanjuti.', 'Jangan meminta informasi pribadi yang tidak diperlukan. Catat inti masukan secara anonim kecuali ada izin untuk mengutipnya.'] },
       { h: 'Cari pola lintas pelanggan dan kanal', p: ['Bandingkan masukan dari chat, telepon, kunjungan, dan perilaku halaman. Keluhan yang berulang lebih kuat sebagai petunjuk daripada satu pendapat tentang warna.', 'Bedakan preferensi desain dari hambatan fungsi, seperti tombol tidak bekerja atau harga tidak ditemukan. Hambatan fungsi biasanya perlu ditangani lebih dahulu.'] },
@@ -479,7 +479,7 @@ const entries = [
     title: 'Rencana Pengembangan Website Usaha untuk Tiga Bulan',
     description: 'Buat sasaran, prioritas bulanan, pemilik tugas, dan cara meninjau hasil yang realistis.',
     intro: 'Rencana tiga bulan memberi waktu untuk memperbaiki dasar, menerbitkan peningkatan, dan melihat apakah perubahan membantu. Rencana ini tetap perlu disesuaikan dengan waktu tim dan musim usaha.',
-    image: { src: '/images/artikel/rapat-singkat.webp', alt: 'Tim usaha menyusun rencana pengembangan website' },
+    image: { src: '/images/artikel/pemilik-lelah.webp', alt: 'Visual pendukung untuk artikel Rencana Website' },
     sections: [
       { h: 'Bulan pertama: temukan masalah utama', p: ['Periksa informasi, formulir, tautan, tampilan ponsel, serta pertanyaan pelanggan. Pilih satu atau dua hambatan yang paling memengaruhi keputusan atau layanan.', 'Tentukan kondisi awal yang dapat diamati, seperti jumlah pertanyaan yang tidak lengkap atau bagian yang sering membuat pelanggan kembali bertanya.'] },
       { h: 'Bulan kedua: terbitkan perbaikan yang terukur', p: ['Tetapkan pemilik tugas, bahan yang diperlukan, waktu tinjau, dan definisi selesai. Perbaikan dapat berupa deskripsi produk, struktur halaman, atau jalur kontak.', 'Uji perubahan sebelum dibagikan luas. Periksa semua tautan dan minta orang yang belum terlibat mencoba halaman.'] },
@@ -493,7 +493,7 @@ const entries = [
     title: 'Riset AI dan Kriptografi: Apa yang Diketahui dan Apa yang Belum Terbukti',
     description: 'Memahami laporan tentang penggunaan AI dalam riset matematika kriptografi, serta membedakan temuan penelitian dari kemampuan membobol enkripsi.',
     intro: 'Axios melaporkan pada 23 Desember bahwa seorang peneliti menggunakan model AI terbaru dalam pendekatan untuk persoalan matematika yang berkaitan dengan kriptografi. Kabar ini menarik, tetapi tidak sama dengan bukti bahwa sistem enkripsi umum sudah berhasil dibobol.',
-    image: { src: '/images/artikel/sandi-usaha.webp', alt: 'Ilustrasi kunci dan keamanan informasi digital' },
+    image: { src: '/images/artikel/ai-usaha.webp', alt: 'Ilustrasi grafik batang yang menanjak' },
     sections: [
       { h: 'Apa konteks beritanya?', p: ['Kriptografi memakai persoalan matematika untuk melindungi komunikasi, autentikasi, dan data. Laporan tersebut membahas riset yang dapat mempercepat eksplorasi matematika, bukan demonstrasi serangan praktis terhadap seluruh layanan digital.', 'Axios mengutip kekhawatiran para pemimpin keamanan tentang waktu persiapan untuk memperbarui sistem. Itu adalah penilaian dan kewaspadaan, bukan bukti bahwa ancaman sudah dapat dilakukan secara luas.'] },
       { h: 'Bedakan temuan riset dan serangan yang berhasil', p: ['Untuk menyatakan suatu enkripsi telah dipecahkan, perlu bukti teknis yang dapat diperiksa: metode, kondisi, skala, dan hasil uji. Menemukan pendekatan matematis yang menarik belum otomatis menghasilkan cara mengambil data orang.', 'Pernyataan bersama pemerintah AS dan perusahaan teknologi pada awal Desember juga mengatakan bahwa kemampuan AI terbaru belum menjadi ancaman langsung dan meluas terhadap kriptografi saat ini, sambil mendorong persiapan keamanan.'] },
@@ -505,7 +505,7 @@ const entries = [
     title: 'Apa Itu Post-Quantum Cryptography dan Mengapa Organisasi Mulai Bersiap?',
     description: 'Penjelasan dasar kriptografi pascakuantum setelah pemerintah dan perusahaan teknologi mendorong peralihan standar keamanan.',
     intro: 'Pemerintah AS dan sejumlah perusahaan teknologi mendukung percepatan penerapan standar kriptografi pascakuantum. Istilah ini merujuk pada metode enkripsi yang dirancang untuk bertahan terhadap kemampuan komputer kuantum di masa depan.',
-    image: { src: '/images/artikel/sandi-usaha.webp', alt: 'Ilustrasi perlindungan data dan enkripsi' },
+    image: { src: '/images/artikel/akun-diretas.webp', alt: 'Visual pendukung untuk artikel Berita Teknologi · Enkripsi Pascakuantum' },
     sections: [
       { h: 'Apa yang dimaksud dengan enkripsi pascakuantum?', p: ['Enkripsi membantu membuat informasi hanya dapat dibaca pihak yang memiliki kunci yang sesuai. Post-quantum cryptography (PQC) adalah keluarga metode kriptografi yang dikembangkan untuk menghadapi ancaman dari komputer kuantum yang cukup mampu.', 'PQC tidak sama dengan komputer kuantum dan bukan tombol yang membuat semua sistem aman. Organisasi perlu memilih standar, memperbarui perangkat lunak, menguji kompatibilitas, dan mengelola kunci serta sertifikat.'] },
       { h: 'Mengapa pembaruan membutuhkan waktu?', p: ['Sistem digital memakai kriptografi di banyak tempat: koneksi web, perangkat, aplikasi, sertifikat, dan layanan pihak ketiga. Mengetahui komponen mana yang digunakan adalah langkah awal sebelum mengganti atau menggabungkan metode.', 'Migrasi perlu diuji agar tidak merusak layanan lama. Pemerintah AS menyatakan bahwa kemampuan AI terbaru belum menimbulkan ancaman langsung dan meluas, tetapi mendorong pembaruan sebagai persiapan jangka panjang.'] },
@@ -517,7 +517,7 @@ const entries = [
     title: 'Rancangan Kontrol Ekspor Chip AI: Belajar Hubungan Chip dan Kebijakan',
     description: 'Konteks berita tentang persetujuan Senat AS atas rancangan aturan chip AI dan bagaimana chip mendukung komputasi model.',
     intro: 'Associated Press melaporkan bahwa Senat AS menyetujui rancangan kontrol ekspor chip AI pada 20 Desember. Ini merupakan perkembangan legislatif di Amerika Serikat; persetujuan Senat tidak dengan sendirinya berarti aturan sudah berlaku sebagai undang-undang.',
-    image: { src: '/images/artikel/website-sepi.webp', alt: 'Komputer yang digunakan untuk pemrosesan data dan AI' },
+    image: { src: '/images/artikel/apa-itu-ai.webp', alt: 'Ponsel menampilkan halaman aplikasi ChatGPT' },
     sections: [
       { h: 'Mengapa chip penting untuk AI?', p: ['Chip pemroses menjalankan operasi matematika dalam pelatihan dan penggunaan model AI. Jenis, jumlah, memori, dan sambungan antarchip dapat memengaruhi seberapa besar pekerjaan komputasi yang dapat dilakukan.', 'Model AI tidak hanya membutuhkan chip. Data, perangkat lunak, listrik, pusat data, dan orang yang mengoperasikan sistem juga berperan. Karena itu, berita ekspor chip berkaitan dengan rantai pasok teknologi yang lebih luas.'] },
       { h: 'Apa yang diberitakan AP?', p: ['AP menyebut rancangan tersebut memperoleh persetujuan Senat AS dan diarahkan untuk memperketat kontrol terkait aliran chip AI canggih. Proses legislasi masih perlu dibedakan dari aturan final yang sudah berlaku.', 'Berita ini adalah konteks kebijakan AS. Dampaknya bagi produk atau layanan di negara lain bergantung pada isi akhir, aturan pelaksanaan, dan rantai pasok masing-masing perusahaan.'] },
@@ -529,7 +529,7 @@ const entries = [
     title: 'Memo Pemerintah AS tentang AI: Bedakan Hukum yang Ada dan Aturan Baru',
     description: 'Membaca memo tentang penerapan hukum yang sudah ada terhadap risiko AI tanpa menyamakannya dengan undang-undang baru.',
     intro: 'AP melaporkan pada 22 Desember bahwa sebuah gugus tugas pemerintah AS menerbitkan memo yang menguraikan hukum federal yang sudah ada dan dapat digunakan untuk melindungi masyarakat dari risiko AI. Memo itu bukan dengan sendirinya undang-undang baru.',
-    image: { src: '/images/artikel/website-instagram.webp', alt: 'Tampilan berita teknologi tentang kebijakan AI' },
+    image: { src: '/images/artikel/suara-ai.webp', alt: 'Seseorang berkacamata sedang menerima telepon' },
     sections: [
       { h: 'Apa fungsi memo tersebut?', p: ['Menurut laporan AP, memo itu memaparkan sejumlah hukum yang sudah tersedia untuk ditegakkan ketika AI menimbulkan dampak yang termasuk dalam cakupan hukum tersebut. Isi memo juga menggambarkan pandangan pemerintah tentang manfaat dan risiko teknologi.', 'Memo kebijakan, peraturan lembaga, dan undang-undang memiliki status berbeda. Pembaca perlu memeriksa dokumen asli dan proses resmi sebelum menyimpulkan kewajiban baru.'] },
       { h: 'Mengapa ini menjadi materi belajar?', p: ['AI dapat dipakai dalam banyak bidang, sehingga dampaknya bisa berkaitan dengan aturan yang berbeda. Contohnya, penggunaan data, iklan, atau keputusan otomatis mungkin memunculkan pertanyaan yang perlu dinilai berdasarkan konteks.', 'Berita kebijakan tidak otomatis menjadi panduan hukum untuk usaha di Indonesia. Peraturan dan lembaga yang berwenang berbeda antarnegara.'] },
@@ -541,7 +541,7 @@ const entries = [
     title: 'Ajakan Pengawasan AI: Mengapa Uji Keselamatan dan Aturan Dibahas?',
     description: 'Konteks perdebatan pengawasan AI, uji model, dan perbedaan antara seruan kebijakan dengan ketentuan yang sudah berlaku.',
     intro: 'Perusahaan dan pemerintah sedang membahas bagaimana sistem AI yang makin mampu perlu diuji dan diawasi. Seruan untuk memperkuat pengawasan adalah bagian dari perdebatan kebijakan, bukan bukti bahwa satu standar global sudah disepakati.',
-    image: { src: '/images/artikel/website-sepi.webp', alt: 'Ilustrasi pembelajaran dan evaluasi kecerdasan buatan' },
+    image: { src: '/images/artikel/amankan-whatsapp.webp', alt: 'Ponsel dengan logo WhatsApp di atas meja kayu' },
     sections: [
       { h: 'Apa yang dimaksud pengawasan AI?', p: ['Pengawasan dapat mencakup pengujian sebelum peluncuran, pemantauan setelah dipakai, pembatasan akses, dokumentasi, serta proses menanggapi masalah. Bentuknya bergantung pada jenis sistem dan risikonya.', 'Menguji model bukan jaminan bahwa semua kesalahan akan hilang. Hasil uji perlu menjelaskan skenario, batas, dan siapa yang melakukan evaluasi.'] },
       { h: 'Apa fakta dari laporan terbaru?', p: ['AP melaporkan bahwa pimpinan OpenAI menyerukan pengawasan federal yang lebih kuat dan menyebut perusahaan mengubah fokusnya untuk keselamatan serta keamanan. Pernyataan tersebut adalah klaim dan posisi perusahaan yang dilaporkan media, bukan evaluasi independen bahwa sistem sudah aman.', 'Perdebatan ini terjadi ketika perusahaan, peneliti, dan pemerintah berbeda pandangan tentang kecepatan pengembangan serta bentuk aturan yang diperlukan.'] },
@@ -553,7 +553,7 @@ const entries = [
     title: 'Microsoft Memajukan Target Keamanan Pascakuantum: Apa Arti Target Waktu?',
     description: 'Memahami laporan perubahan target Microsoft untuk melindungi produk dan layanan penting dengan kriptografi pascakuantum.',
     intro: 'TechRadar melaporkan Microsoft memajukan sasaran produk dan layanan penting yang siap menghadapi kriptografi pascakuantum ke akhir 2027, dari sasaran sebelumnya pada 2029. Ini adalah target perusahaan, bukan klaim bahwa seluruh layanannya sudah selesai diperbarui.',
-    image: { src: '/images/artikel/sandi-usaha.webp', alt: 'Kunci keamanan digital dan perlindungan akun' },
+    image: { src: '/images/artikel/hp-hilang.webp', alt: 'Visual pendukung untuk artikel Berita Teknologi · Microsoft dan PQC' },
     sections: [
       { h: 'Apa arti target perusahaan?', p: ['Target waktu memberi arah bagi inventarisasi sistem, pengujian algoritma, pembaruan pustaka, dan migrasi layanan. Jadwal tetap perlu dibedakan dari penyelesaian yang sudah diverifikasi.', 'Perusahaan besar memiliki banyak produk dan ketergantungan teknis. Pengumuman rencana tidak berarti pengguna perlu mengubah pengaturan sendiri saat ini.'] },
       { h: 'Mengapa disebut quantum-safe?', p: ['PQC dirancang untuk menghadapi kemampuan komputer kuantum yang suatu hari dapat mengancam sebagian metode kriptografi saat ini. Komputer kuantum yang mampu memecahkan enkripsi luas belum menjadi kondisi yang dilaporkan dalam berita ini.', 'Migrasi keamanan dapat memerlukan kriptografi hibrida, pembaruan sertifikat dan perangkat lunak, serta pemeriksaan ketergantungan. Rincian teknis perlu mengikuti dokumentasi vendor dan standar yang berlaku.'] },
@@ -565,7 +565,7 @@ const entries = [
     title: 'AI Rekomendasi Belanja: Belajar Cara Kerja dan Pertanyaan Privasinya',
     description: 'Membahas laporan penggunaan AI untuk rekomendasi belanja dan hal yang perlu dipahami tentang data serta keputusan pengguna.',
     intro: 'The Atlantic mengutip angka Salesforce tentang porsi belanja Cyber Week yang dipengaruhi rekomendasi AI, termasuk melalui layanan ritel dan alat pihak ketiga. Angka tersebut adalah estimasi Salesforce yang dikutip media, jadi pembaca perlu melihat definisi dan metode pengukurannya.',
-    image: { src: '/images/artikel/iklan-berbayar.webp', alt: 'Rekomendasi produk digital saat berbelanja online' },
+    image: { src: '/images/artikel/jualan-live.webp', alt: 'Visual pendukung untuk artikel Berita Teknologi · AI Belanja' },
     sections: [
       { h: 'Bagaimana rekomendasi dapat muncul?', p: ['Sistem rekomendasi dapat memakai informasi seperti barang yang dilihat, kategori yang diminati, atau konteks pencarian untuk mengurutkan pilihan. Cara kerjanya berbeda antara toko, platform, dan asisten AI.', 'Rekomendasi tidak selalu netral atau paling cocok. Hasil dapat dipengaruhi data yang tersedia, tujuan layanan, sponsor, dan batasan katalog.'] },
       { h: 'Apa yang dilaporkan dan apa batasnya?', p: ['Artikel The Atlantic menyebut estimasi Salesforce bahwa AI berperan dalam sebagian belanja global saat Cyber Week. Angka itu tidak berarti setiap rekomendasi akurat atau semua pembeli memakai AI.', 'Untuk menilai klaim, periksa siapa yang mengumpulkan data, apa arti “dipengaruhi AI”, dan apakah angka tersebut merupakan pengukuran transaksi langsung atau estimasi.'] },
@@ -577,7 +577,7 @@ const entries = [
     title: 'Perusahaan Teknologi Mendukung Pembaruan Keamanan Digital: Inti Beritanya',
     description: 'Pelajari pernyataan bersama mengenai standar kriptografi pascakuantum dan cara memahami urgensi tanpa kepanikan.',
     intro: 'AP melaporkan bahwa sejumlah perusahaan teknologi mendukung panduan pemerintah AS untuk mulai beralih ke standar kriptografi pascakuantum. Dalam pernyataan pemerintah, penilaian saat itu menyebut belum ada ancaman langsung dan meluas terhadap kriptografi saat ini.',
-    image: { src: '/images/artikel/sandi-usaha.webp', alt: 'Ilustrasi standar keamanan untuk layanan digital' },
+    image: { src: '/images/artikel/bukti-transfer.webp', alt: 'Sanggar batik tempat perajin bekerja' },
     sections: [
       { h: 'Apa yang dimaksud pernyataan bersama?', p: ['Perusahaan seperti OpenAI, Anthropic, Google, Amazon, Apple, Cloudflare, Microsoft, dan Oracle disebut mendukung arah pembaruan. Dukungan itu menunjukkan prioritas industri, tetapi tidak berarti setiap produk telah menyelesaikan migrasi.', 'Panduan pemerintah dan pernyataan perusahaan tidak otomatis menjadi aturan yang berlaku bagi seluruh usaha di semua negara. Periksa lembaga, wilayah, dan cakupan kebijakannya.'] },
       { h: 'Mengapa beralih sebelum ada krisis?', p: ['Sistem besar membutuhkan waktu untuk menemukan penggunaan kriptografi, mengganti komponen, menguji kompatibilitas, dan memperbarui perangkat. Persiapan dini dapat mengurangi pekerjaan mendadak jika standar atau risiko berubah.', 'Pernyataan resmi juga menegaskan bahwa kekhawatiran masa depan tidak sama dengan serangan umum yang sedang terjadi. Ini membantu pembaca menjaga perspektif.'] },
@@ -589,7 +589,7 @@ const entries = [
     title: 'Serangan Skrip Pihak Ketiga di Situs Belanja: Pelajaran Keamanan Rantai Pasok',
     description: 'Memahami laporan pencurian data pembayaran melalui skrip pihak ketiga dan langkah dasar mengurangi paparan.',
     intro: 'TechRadar melaporkan kampanye yang menurut peneliti Sansec menambahkan skrip pencuri data pada sejumlah situs belanja setelah kompromi pada proyek atau layanan web pihak ketiga. Laporan menyebut insiden dan dugaan cara masuk; tiap klaim teknis perlu merujuk pada temuan peneliti, bukan diasumsikan berlaku pada semua toko.',
-    image: { src: '/images/artikel/sandi-usaha.webp', alt: 'Ilustrasi keamanan situs belanja dan pembayaran online' },
+    image: { src: '/images/artikel/penipuan-apk.webp', alt: 'Tangan memegang ponsel dengan pesan di layar' },
     sections: [
       { h: 'Apa itu risiko rantai pasok software?', p: ['Website dapat memuat kode dari vendor, pustaka, atau layanan luar. Jika salah satu komponen tersebut dikompromikan, perubahan kode dapat memengaruhi situs yang menggunakannya.', 'Skrip yang berjalan pada halaman pembayaran berisiko karena dapat berinteraksi dengan informasi yang diketik pengguna. Karena itu, pemilik situs perlu mengetahui komponen eksternal yang dipasang.'] },
       { h: 'Apa yang dilaporkan dalam berita?', p: ['TechRadar mengutip Sansec tentang dugaan penyisipan skrip berbahaya pada proyek web dan dampak terhadap beberapa situs. Ini adalah laporan insiden tertentu, bukan bukti semua platform pembayaran memiliki kelemahan yang sama.', 'Penyedia pembayaran dan toko online perlu meninjau log, akses vendor, pembaruan, serta integritas skrip. Detail tindakan harus mengikuti advisori resmi pihak terdampak.'] },
@@ -601,7 +601,7 @@ const entries = [
     title: 'AI, Komputer Kuantum, dan Enkripsi: Tiga Hal yang Sering Tercampur',
     description: 'Bedakan kemampuan AI, ancaman teoritis komputer kuantum, dan metode kriptografi yang sedang disiapkan.',
     intro: 'Berita terbaru tentang AI dan keamanan sering menyebut matematika, kriptografi, serta komputer kuantum dalam satu cerita. Ketiganya saling berkaitan, tetapi bukan teknologi yang sama.',
-    image: { src: '/images/artikel/sandi-usaha.webp', alt: 'Ilustrasi keamanan dan teknologi komputasi' },
+    image: { src: '/images/artikel/baterai-hp.webp', alt: 'Visual pendukung untuk artikel Berita Teknologi · Dasar Enkripsi' },
     sections: [
       { h: 'AI membantu mencari pola, tetapi tidak otomatis memecahkan sandi', p: ['Model AI dapat membantu pekerjaan analisis dan pemrograman. Hasilnya bergantung pada masalah, data, metode, serta kemampuan untuk memverifikasi jawaban.', 'Klaim tentang penemuan matematika perlu diperiksa secara ilmiah. Menemukan pendekatan tidak sama dengan melakukan serangan yang dapat digunakan terhadap layanan nyata.'] },
       { h: 'Komputer kuantum adalah kategori komputasi berbeda', p: ['Komputer kuantum memakai prinsip mekanika kuantum dan berpotensi mempercepat kelas perhitungan tertentu. Keberadaan komputer kuantum tidak berarti semua enkripsi saat ini sudah dapat dibobol.', 'Post-quantum cryptography adalah algoritma yang dirancang agar tetap aman terhadap jenis ancaman kuantum yang dipelajari. Standar dan migrasi sedang dikerjakan secara bertahap.'] },
@@ -613,7 +613,7 @@ const entries = [
     title: 'Pembaruan Android Desember: Pelajari Fitur Keamanan Wi-Fi dan USB',
     description: 'Ringkasan fitur keamanan Android 17 yang diumumkan Google pada pembaruan Desember dan cara memahami ketersediaannya.',
     intro: 'Google mengumumkan pembaruan Android 17 bulan Desember dengan opsi keamanan terkait Wi-Fi publik dan koneksi USB. Google menyatakan pembaruan digulirkan ke perangkat yang didukung secara bertahap, sehingga waktu dan fitur yang tersedia dapat berbeda menurut perangkat.',
-    image: { src: '/images/artikel/backup-hp.webp', alt: 'Ponsel yang menerima pembaruan sistem keamanan' },
+    image: { src: '/images/artikel/backup-hp.webp', alt: 'Ponsel dan laptop untuk menyimpan berkas foto usaha' },
     sections: [
       { h: 'Apa yang diumumkan Google?', p: ['Tulisan resmi Google menyebut perlindungan baru untuk Wi-Fi publik, termasuk pilihan menonaktifkan sambung ulang otomatis ke jaringan Wi-Fi yang tidak aman, serta perlindungan USB. Pengaturan persisnya perlu dilihat pada versi dan perangkat yang didukung.', 'Pembaruan itu juga berisi fitur aksesibilitas dan kustomisasi. Tidak semua fitur tersedia serentak pada semua ponsel atau wilayah.'] },
       { h: 'Mengapa Wi-Fi publik perlu diperiksa?', p: ['Jaringan publik dapat memiliki konfigurasi berbeda dan nama yang meniru jaringan lain. Pengguna sebaiknya memastikan jaringan yang dipilih benar dan menghindari aktivitas sensitif pada sambungan yang tidak dipercaya.', 'Fitur keamanan membantu mengurangi risiko, tetapi bukan jaminan bahwa setiap ancaman hilang. Pengguna tetap perlu menjaga software terbaru dan berhati-hati dengan tautan serta permintaan login.'] },
@@ -625,7 +625,7 @@ const entries = [
     title: 'Auracast di Android: Cara Memahami Siaran Audio ke Banyak Pendengar',
     description: 'Penjelasan dasar fitur Auracast yang masuk pratinjau pada pembaruan Android dan perangkat yang perlu kompatibel.',
     intro: 'Google menyebut fitur siaran suara melalui Auracast dalam pratinjau pada rilis Android Desember. Pengumuman ini menjelaskan fitur yang mulai tersedia pada perangkat yang kompatibel, bukan jaminan semua ponsel dan headphone dapat langsung memakainya.',
-    image: { src: '/images/artikel/website-sepi.webp', alt: 'Ponsel dan perangkat audio yang terhubung nirkabel' },
+    image: { src: '/images/artikel/website-instagram.webp', alt: 'Tampilan website usaha pada laptop dan ponsel' },
     sections: [
       { h: 'Apa konsep Auracast?', p: ['Auracast merupakan teknologi siaran audio Bluetooth yang memungkinkan perangkat kompatibel menerima siaran di sekitar. Dalam contoh Google, ponsel dapat memakai mikrofon untuk menyiarkan suara dan pendengar memakai perangkat yang mendukung.', 'Perangkat pengirim dan penerima harus mendukung fitur yang sesuai. Ketersediaan juga dapat bergantung pada model, software, dan pengaturan.'] },
       { h: 'Untuk situasi apa fitur ini dapat membantu?', p: ['Siaran audio bisa berguna untuk berbagi suara dengan beberapa pendengar pada ruang atau kegiatan tertentu. Kegunaan tepatnya bergantung pada perangkat dan lingkungan.', 'Jangan menganggap siaran bersifat pribadi. Periksa siapa yang dapat bergabung dan atur penggunaan mikrofon dengan hati-hati, terutama saat membicarakan informasi pribadi.'] },
@@ -637,7 +637,7 @@ const entries = [
     title: 'Tap to Share Android: Belajar Cara Berbagi Konten dengan Menyentuhkan Ponsel',
     description: 'Google memperluas fitur tap-to-share ke perangkat tertentu; pahami fungsi, dukungan perangkat, dan kebiasaan aman.',
     intro: 'Google menyebut fitur tap-to-share yang diperluas dari Pixel ke sejumlah perangkat Android yang didukung pada Android Drop Desember. Daftar perangkat dan ketersediaan dapat berubah, jadi fitur ini perlu diperiksa pada model yang digunakan.',
-    image: { src: '/images/artikel/website-instagram.webp', alt: 'Dua ponsel Android digunakan untuk berbagi foto' },
+    image: { src: '/images/artikel/foto-produk.webp', alt: 'Contoh hasil pekerjaan yang disusun untuk portofolio' },
     sections: [
       { h: 'Apa yang dilakukan fitur ini?', p: ['Menurut Google, pengguna dapat mendekatkan dua ponsel yang mendukung untuk berbagi foto, video, kontak, dan konten lain. Tujuannya mengurangi langkah mencari menu dan penerima secara manual.', 'Fitur memerlukan perangkat dan software yang kompatibel. Dukungan satu seri tidak otomatis berarti seluruh model dari produsen yang sama memilikinya.'] },
       { h: 'Periksa penerima sebelum mengirim', p: ['Sebelum berbagi, lihat konten dan penerima yang dipilih. Jangan mengirim dokumen kerja, data pelanggan, atau foto pribadi ke perangkat yang tidak dikenali.', 'Saat menerima konten dari orang lain, tetap periksa tautan dan file sebelum membukanya. Cara transfer yang mudah tidak membuat semua file otomatis aman.'] },
@@ -649,7 +649,7 @@ const entries = [
     title: 'Google Photos Menambah Cara Membuat Video: Pelajari Batas Otomatisasi',
     description: 'Mengenal fitur pembuatan video yang diumumkan Google dan cara memeriksa hasil sebelum membagikannya.',
     intro: 'Dalam Android Drop Desember, Google mengumumkan pembaruan alat video di Google Photos untuk membantu pengguna menyusun video dengan lebih cepat. Fitur dan ketersediaannya dapat berbeda berdasarkan perangkat, akun, dan wilayah.',
-    image: { src: '/images/artikel/foto-produk.webp', alt: 'Foto dan video yang disusun menjadi konten pendek' },
+    image: { src: '/images/artikel/kemasan.webp', alt: 'Produk kerajinan dan bahan yang digunakan pembuatnya' },
     sections: [
       { h: 'Apa manfaat alat otomatis?', p: ['Alat penyuntingan dapat membantu memilih klip, menyusun potongan, atau menerapkan template sehingga pengguna tidak mulai dari layar kosong. Fitur otomatis menghemat langkah, tetapi hasil tetap perlu diperiksa.', 'Pemilihan klip atau musik belum tentu sesuai dengan cerita yang ingin disampaikan. Pengguna sebaiknya meninjau urutan, potongan, teks, dan audio.'] },
       { h: 'Perhatikan izin dan privasi', p: ['Sebelum mengunggah atau membagikan video, cek orang yang terlihat, lokasi, dan informasi pada latar. Pastikan Anda memiliki izin yang diperlukan dari orang lain.', 'Baca pengaturan berbagi dan penyimpanan akun. Fitur yang bekerja pada foto pribadi tetap perlu digunakan dengan pemahaman tentang siapa yang dapat melihat hasilnya.'] },
@@ -661,7 +661,7 @@ const entries = [
     title: '3M dan AWS Perluas Pemakaian AI: Belajar dari Contoh Transformasi Perusahaan',
     description: 'Membaca pengumuman kolaborasi 3M dan AWS sebagai contoh penggunaan AI perusahaan, dengan membedakan rencana dan hasil terukur.',
     intro: 'Dalam pengumuman 3 Desember, 3M dan AWS menyampaikan kolaborasi untuk memperluas transformasi AI, termasuk rencana menggulirkan AWS Quick kepada 30.000 karyawan. Pengumuman perusahaan menjelaskan rencana dan klaimnya sendiri; hasil jangka panjang perlu dinilai dengan data lanjutan.',
-    image: { src: '/images/artikel/website-sepi.webp', alt: 'Ilustrasi penggunaan layanan cloud dan AI di perusahaan' },
+    image: { src: '/images/artikel/domain-hosting.webp', alt: 'Laptop dan catatan alamat website untuk usaha' },
     sections: [
       { h: 'Apa yang diumumkan?', p: ['3M menyebut penggunaan AWS Quick untuk karyawan serta pembangunan fondasi data dan AI perusahaan. Pengumuman juga menyebut tujuan seperti mendukung operasi dan pengalaman pelanggan.', 'Jumlah karyawan yang menjadi sasaran peluncuran adalah cakupan rencana yang diumumkan, bukan bukti bahwa semua karyawan sudah memakai alat atau bahwa target manfaat telah tercapai.'] },
       { h: 'Apa yang bisa dipelajari usaha kecil?', p: ['AI perusahaan biasanya membutuhkan data yang rapi, akses yang diatur, pelatihan pengguna, dan evaluasi hasil. Membeli aplikasi saja tidak otomatis memperbaiki proses yang masih membingungkan.', 'Usaha kecil dapat mulai dari tugas berulang yang risikonya rendah, seperti mengelompokkan catatan internal, sambil memastikan manusia memeriksa hasil sebelum dikirim ke pelanggan.'] },
@@ -673,7 +673,7 @@ const entries = [
     title: 'Blueprint Keamanan Siber Industri: Mengapa Kerja Sama Lintas Sektor Penting?',
     description: 'Memahami usulan kerja sama keamanan siber untuk infrastruktur penting dan membedakan blueprint dari aturan wajib.',
     intro: 'Cybersecurity Tech Accord menerbitkan blueprint yang mengusulkan langkah kerja sama lintas sektor untuk mengurangi dampak insiden siber. Dokumen tersebut merupakan agenda yang disusun koalisi industri, bukan peraturan pemerintah yang otomatis mengikat semua organisasi.',
-    image: { src: '/images/artikel/sandi-usaha.webp', alt: 'Ilustrasi jaringan layanan digital yang perlu dilindungi' },
+    image: { src: '/images/artikel/sandi-usaha.webp', alt: 'Catatan keamanan akun usaha di samping laptop' },
     sections: [
       { h: 'Apa isi gagasan utamanya?', p: ['Rilis organisasi tersebut membahas perlindungan infrastruktur penting, respons insiden lintas batas, akses pada pertahanan berbantuan AI, dan akuntabilitas. Tujuannya mendorong koordinasi ketika layanan saling terhubung.', 'Blueprint berisi rekomendasi dan agenda. Pembaca perlu membedakannya dari standar teknis yang telah diadopsi atau kewajiban hukum di suatu wilayah.'] },
       { h: 'Mengapa lintas sektor dibutuhkan?', p: ['Layanan listrik, kesehatan, keuangan, transportasi, cloud, dan komunikasi dapat saling bergantung. Gangguan pada satu penyedia berpotensi memengaruhi pelanggan atau layanan lain.', 'Berbagi informasi tentang insiden dapat membantu organisasi memahami ancaman, tetapi informasi perlu dibagikan melalui kanal yang aman dan sesuai aturan.'] },
@@ -685,7 +685,7 @@ const entries = [
     title: 'AI untuk Keamanan Siber: Membantu Deteksi, tetapi Tetap Perlu Pemeriksaan',
     description: 'Belajar bagaimana AI dapat membantu analis keamanan dan mengapa kemampuan otomatis juga membutuhkan kendali.',
     intro: 'Blueprint keamanan siber terbaru dari Cybersecurity Tech Accord mendorong kerja sama dan menyebut perluasan akses pada pertahanan berbantuan AI. Itu adalah arah rekomendasi organisasi; manfaat sistem tertentu harus diperiksa dari dokumentasi dan hasil evaluasinya.',
-    image: { src: '/images/artikel/sandi-usaha.webp', alt: 'Ilustrasi pemantauan keamanan jaringan dengan bantuan AI' },
+    image: { src: '/images/artikel/penipuan-kerja.webp', alt: 'Seseorang mengetik di laptop saat mencari informasi lowongan kerja' },
     sections: [
       { h: 'Bagaimana AI dapat membantu tim keamanan?', p: ['AI dapat membantu mengelompokkan peringatan, merangkum log, atau mencari pola yang perlu ditinjau. Sistem tersebut memberi petunjuk bagi analis, bukan otomatis memastikan setiap aktivitas berbahaya.', 'Peringatan palsu dan ancaman yang terlewat tetap mungkin terjadi. Tim perlu memeriksa bukti, sumber data, dan tindakan yang disarankan.'] },
       { h: 'Apa batasan dan risikonya?', p: ['AI juga dapat digunakan untuk mempercepat pembuatan pesan penipuan atau mencari kelemahan. Penggunaan teknologi untuk pertahanan dan penyalahgunaan dapat berjalan bersamaan.', 'Alat yang terhubung ke sistem penting memerlukan pembatasan akses, pencatatan tindakan, dan persetujuan manusia untuk perubahan yang berdampak besar.'] },
@@ -697,7 +697,7 @@ const entries = [
     title: 'AI Agent untuk Belanja Online: Apa yang Perlu Dipertimbangkan Konsumen?',
     description: 'Mengenal agen AI yang membantu mencari dan memilih produk serta risiko saat keputusan diserahkan ke sistem.',
     intro: 'Laporan The Atlantic tentang rekomendasi AI dalam belanja menggambarkan penggunaan alat yang membantu konsumen memilih barang. Tingkat kemampuan berbeda antarproduk; rekomendasi tidak selalu berarti agen telah menyelesaikan transaksi secara mandiri.',
-    image: { src: '/images/artikel/iklan-berbayar.webp', alt: 'Asisten digital membantu mencari produk di toko online' },
+    image: { src: '/images/artikel/hampers.webp', alt: 'Paket produk yang disusun sebagai bundel hadiah' },
     sections: [
       { h: 'Apa bedanya rekomendasi dan AI agent?', p: ['Rekomendasi menampilkan atau mengurutkan pilihan. AI agent dapat diberi tujuan dan memakai beberapa langkah atau alat untuk membantu mencapainya, bergantung pada izin yang diberikan.', 'Istilah agent digunakan berbeda oleh tiap penyedia. Periksa kemampuan yang benar-benar tersedia, seperti membaca katalog, membuat daftar, atau melakukan tindakan atas nama pengguna.'] },
       { h: 'Apa risiko saat sistem bertindak?', p: ['Kesalahan memahami preferensi, harga, stok, atau syarat pengembalian dapat mendorong pilihan yang tidak sesuai. Jika alat memiliki izin melakukan transaksi, kesalahan dapat berdampak lebih besar.', 'Periksa siapa yang menerima data, apakah ada promosi berbayar, dan bagaimana membatalkan tindakan. Tetapkan batas dan minta konfirmasi sebelum transaksi penting.'] },
@@ -709,7 +709,7 @@ const entries = [
     title: 'Skrip Pihak Ketiga dan Risiko Toko Online: Belajar dari Laporan Insiden',
     description: 'Pelajari risiko kode vendor pada halaman pembayaran dan langkah pengelolaan komponen web yang masuk akal.',
     intro: 'Laporan keamanan terbaru menyoroti bagaimana kompromi pada pihak ketiga dapat berdampak ke situs yang menggunakan kodenya. Insiden yang diberitakan menunjukkan satu pola risiko, tetapi tidak membuktikan setiap toko online mengalami masalah yang sama.',
-    image: { src: '/images/artikel/sandi-usaha.webp', alt: 'Ilustrasi skrip website dan keamanan toko online' },
+    image: { src: '/images/artikel/website-sepi.webp', alt: 'Laptop terbuka untuk mengecek website usaha' },
     sections: [
       { h: 'Mengapa kode pihak ketiga dipakai?', p: ['Situs dapat mengandalkan penyedia eksternal untuk analitik, widget, pembayaran, atau fungsi lain. Integrasi memudahkan pengembangan, tetapi menambah komponen yang perlu dipantau.', 'Jika akses vendor atau file mereka terganggu, kode yang diterima situs dapat berubah. Ini sebabnya inventaris komponen dan pembatasan akses menjadi bagian dari pengelolaan website.'] },
       { h: 'Apa pelajaran dari insiden yang dilaporkan?', p: ['Laporan TechRadar mengutip peneliti tentang dugaan penyisipan skrip pencuri data pada sejumlah proyek web dan situs ritel. Pembaca perlu melihat daftar pihak terdampak dan advisori resmi sebelum menyimpulkan situs tertentu aman atau terkena.', 'Insiden melibatkan beberapa langkah teknis dan dugaan akses; satu artikel tidak cukup untuk mengetahui seluruh detail investigasi.'] },
@@ -721,7 +721,7 @@ const entries = [
     title: 'Pengawasan AI untuk Konsumen: Belajar tentang Transparansi dan Pilihan',
     description: 'Konteks perdebatan perlindungan konsumen ketika AI memberi rekomendasi, membantu belanja, atau bertindak otomatis.',
     intro: 'Berita terbaru tentang AI dalam belanja memunculkan pertanyaan mengenai transparansi, data, dan keputusan yang dibuat atas nama pengguna. Perdebatan kebijakan masih berjalan dan tidak boleh disamakan dengan satu aturan global yang sudah berlaku.',
-    image: { src: '/images/artikel/website-instagram.webp', alt: 'Konsumen menggunakan layanan AI untuk memilih produk' },
+    image: { src: '/images/artikel/info-wajib.webp', alt: 'Catatan informasi usaha yang perlu tersedia untuk pelanggan' },
     sections: [
       { h: 'Apa yang perlu diketahui pengguna?', p: ['Cari tahu apakah layanan hanya memberi rekomendasi atau dapat melakukan tindakan. Periksa apakah hasil dipengaruhi iklan dan data apa yang digunakan untuk personalisasi.', 'Sebelum memberi akses ke email, lokasi, atau pembayaran, pahami alasan akses tersebut dan apakah ada pilihan untuk menolak atau mencabut izin.'] },
       { h: 'Mengapa isu ini masuk pembahasan pengawasan?', p: ['Ketika sistem membantu keputusan atau transaksi, konsumen perlu mengetahui batas sistem dan cara memperbaiki kesalahan. Penjelasan tentang siapa yang bertanggung jawab juga penting.', 'Laporan media dan seruan perusahaan adalah bagian dari diskusi. Kewajiban hukum bergantung pada aturan wilayah dan konteks, sehingga pembaca tidak sebaiknya menarik kesimpulan hukum universal.'] },
