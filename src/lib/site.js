@@ -1,3 +1,5 @@
+import { articleBatch23to26 } from './artikel-23-26';
+
 // Satu-satunya tempat untuk mengubah identitas & kontak Pandoo Studio.
 // Nomor WhatsApp bisnis (format internasional). Bisa ditimpa lewat NEXT_PUBLIC_WA_NUMBER.
 const DEFAULT_WA = '6282326744030';
@@ -43,6 +45,16 @@ export const navLinks = [
 
 // Urutan: terbaru di atas. Kartu pratinjau di menu header memakai artikel pertama.
 export const articleLinks = [
+  ...Object.values(articleBatch23to26)
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .map((article) => ({
+      href: article.path,
+      label: article.label,
+      title: article.title,
+      desc: article.description,
+      date: article.date,
+      image: article.image,
+    })),
   {
     href: '/artikel/paket-bundel-produk',
     label: 'Paket Bundel',
