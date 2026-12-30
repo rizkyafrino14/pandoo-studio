@@ -1,4 +1,5 @@
 import { articleBatch23to26 } from './artikel-23-26';
+import { articleBatch27to01 } from './artikel-27-01';
 
 // Satu-satunya tempat untuk mengubah identitas & kontak Pandoo Studio.
 // Nomor WhatsApp bisnis (format internasional). Bisa ditimpa lewat NEXT_PUBLIC_WA_NUMBER.
@@ -45,6 +46,16 @@ export const navLinks = [
 
 // Urutan: terbaru di atas. Kartu pratinjau di menu header memakai artikel pertama.
 export const articleLinks = [
+  ...Object.values(articleBatch27to01)
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .map((article) => ({
+      href: article.path,
+      label: article.label,
+      title: article.title,
+      desc: article.description,
+      date: article.date,
+      image: article.image,
+    })),
   ...Object.values(articleBatch23to26)
     .sort((a, b) => b.date.localeCompare(a.date))
     .map((article) => ({
