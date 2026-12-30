@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import DemoFrame from './DemoFrame';
 import { featuredProjects as projects } from '@/lib/content';
 
@@ -9,11 +9,9 @@ import { featuredProjects as projects } from '@/lib/content';
 export default function HeroPreview() {
   const [active, setActive] = useState(0);
   const project = projects[active];
-  const previous = () => setActive((current) => (current - 1 + projects.length) % projects.length);
-  const next = () => setActive((current) => (current + 1) % projects.length);
 
   return (
-    <div className="relative" role="region" aria-roledescription="carousel" aria-label="Contoh website Pandoo">
+    <div className="relative">
       <div className="group mr-[7%] overflow-hidden rounded-xl bg-white shadow-[0_40px_80px_-40px_rgb(0_0_0/0.9)]">
         <div className="flex items-center justify-between gap-3 border-b border-line px-4 py-2.5 text-ink">
           <p className="truncate text-sm font-semibold">{project.name}</p>
@@ -37,47 +35,20 @@ export default function HeroPreview() {
         />
       </div>
 
-      <div className="mt-4 mr-[31%] flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.045] p-2.5 shadow-lg shadow-black/10">
-        <button
-          type="button"
-          onClick={previous}
-          aria-label="Lihat contoh website sebelumnya"
-          className="flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-white/10 bg-white/5 text-white/75 transition-colors hover:bg-white/15 hover:text-white focus-visible:outline-white"
-        >
-          <ArrowLeft className="size-4" aria-hidden="true" />
-        </button>
-        <div className="min-w-0 flex-1 px-1">
-          <div className="mb-1.5 flex items-center justify-between gap-2">
-            <p className="truncate text-xs font-semibold text-white">{project.tab}</p>
-            <p className="shrink-0 text-[0.65rem] font-semibold tracking-[0.08em] text-white/50 tabular-nums">
-              {String(active + 1).padStart(2, '0')} <span className="text-white/25">/</span> {String(projects.length).padStart(2, '0')}
-            </p>
-          </div>
-          <div
-            role="progressbar"
-            aria-label="Urutan contoh website"
-            aria-valuemin={1}
-            aria-valuemax={projects.length}
-            aria-valuenow={active + 1}
-            className="h-1 overflow-hidden rounded-full bg-white/10"
+      <div role="group" aria-label="Pilih contoh desain" className="mt-5 flex min-h-24 flex-wrap content-start gap-2 pr-[31%]">
+        {projects.map((p, i) => (
+          <button
+            key={p.id}
+            type="button"
+            aria-pressed={active === i}
+            onClick={() => setActive(i)}
+            className={`min-h-10 cursor-pointer rounded-lg px-3.5 text-sm font-semibold transition-colors ${
+              active === i ? 'bg-white text-ink' : 'text-white/60 hover:bg-white/10 hover:text-white'
+            }`}
           >
-            <span
-              className="block h-full rounded-full bg-gradient-to-r from-live to-accent-soft transition-[width] duration-300"
-              style={{ width: `${((active + 1) / projects.length) * 100}%` }}
-            />
-          </div>
-        </div>
-        <button
-          type="button"
-          onClick={next}
-          aria-label="Lihat contoh website berikutnya"
-          className="flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-lg bg-accent text-white transition-colors hover:bg-[#536cff] focus-visible:outline-white"
-        >
-          <ArrowRight className="size-4" aria-hidden="true" />
-        </button>
-        <span className="sr-only" aria-live="polite" aria-atomic="true">
-          {project.tab}, contoh {active + 1} dari {projects.length}
-        </span>
+            {p.tab}
+          </button>
+        ))}
       </div>
     </div>
   );
