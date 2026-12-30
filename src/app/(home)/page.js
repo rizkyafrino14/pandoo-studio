@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, Check, FileText, Landmark, Plus, QrCode, Wallet } from 'lucide-react';
 import HeroPreview from '@/components/HeroPreview';
+import NataruPromo from '@/components/NataruPromo';
 import Portfolio from '@/components/Portfolio';
 import Pricing from '@/components/Pricing';
 import Testimoni from '@/components/Testimoni';
@@ -52,7 +53,8 @@ export default function HomePage() {
               Jasa pembuatan website profesional untuk bisnis yang ingin dipercaya
             </h1>
             <p className="slide lead max-w-xl" style={delay(120)}>{site.description}</p>
-            <div className="rise mt-9 flex flex-col gap-3 sm:flex-row" style={delay(240)}>
+            <NataruPromo />
+            <div className="rise mt-5 flex flex-col gap-3 sm:flex-row" style={delay(240)}>
               <Link href="/pesan" className="btn btn-primary">
                 Pilih Desain & Pesan <ArrowRight className="size-4" aria-hidden="true" />
               </Link>

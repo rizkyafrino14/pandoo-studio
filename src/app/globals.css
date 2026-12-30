@@ -91,6 +91,93 @@ body {
   mask-image: radial-gradient(ellipse at 60% 30%, #000 20%, transparent 75%);
 }
 
+/* Tema promo Nataru sementara. Lepas blok ini bersama NataruPromo setelah 5 Januari. */
+.nataru-promo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 1.25rem;
+  border: 1px solid rgb(183 245 221 / 16%);
+  border-radius: 0.9rem;
+  background: linear-gradient(110deg, rgb(74 222 180 / 9%), rgb(255 255 255 / 3%));
+  padding: 0.7rem 0.75rem;
+  color: #fff;
+}
+.nataru-promo__icon {
+  display: flex;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(183 245 221 / 20%);
+  border-radius: 0.7rem;
+  background: rgb(183 245 221 / 10%);
+  color: #b7f5dd;
+}
+.nataru-promo__message { min-width: 0; }
+.nataru-promo__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0 0 0.12rem;
+  color: #b7f5dd;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+.nataru-promo__offer {
+  margin: 0;
+  color: rgb(255 255 255 / 82%);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+.nataru-promo__offer strong { color: #fff; }
+.nataru-promo__eyebrow svg {
+  color: #f6d58b;
+  animation: nataru-twinkle 2.4s ease-in-out infinite;
+}
+.nataru-promo__code {
+  border: 1px dashed rgb(246 213 139 / 65%);
+  border-radius: 0.4rem;
+  background: rgb(246 213 139 / 10%);
+  padding: 0.12rem 0.42rem;
+  color: #ffe5a8;
+  font-size: 0.84rem;
+  font-weight: 800;
+  letter-spacing: 0.045em;
+}
+.nataru-promo__expiry {
+  color: rgb(255 255 255 / 66%);
+}
+.nataru-promo__link {
+  display: flex;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.6rem;
+  background: #b7f5dd;
+  color: #10251e;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+.nataru-promo__link:hover {
+  transform: translateY(-1px);
+  background: #d2ffe9;
+}
+@keyframes nataru-twinkle {
+  50% { opacity: 0.5; transform: rotate(18deg) scale(0.88); }
+}
+@media (max-width: 44rem) {
+  .nataru-promo { gap: 0.55rem; padding: 0.6rem; }
+  .nataru-promo__offer { font-size: 0.76rem; }
+  .nataru-promo__expiry { display: block; }
+}
+
 dialog::backdrop {
   background: rgb(7 11 22 / 0.75);
   backdrop-filter: blur(6px);
